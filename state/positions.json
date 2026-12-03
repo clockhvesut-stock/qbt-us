@@ -5,14 +5,14 @@
   "entry_price": 209.6776,
   "entry_date": "2026-09-09",
   "entry_fee": 0.0,
-  "bars_held": 49,
+  "bars_held": 50,
   "high_water": 236.38999938964844,
   "stop_ref": 209.6776,
   "dividends": 0.0,
   "stop_price": 192.9034,
   "reason": "ルールのシグナル",
-  "last_close": 233.24,
-  "last_close_date": "2026-11-30"
+  "last_close": 230.54,
+  "last_close_date": "2026-12-03"
  },
  {
   "symbol": "CAH",
@@ -20,13 +20,13 @@
   "entry_price": 222.1776,
   "entry_date": "2026-09-25",
   "entry_fee": 0.0,
-  "bars_held": 37,
+  "bars_held": 38,
   "high_water": 286.2900085449219,
   "stop_ref": 218.9676,
   "dividends": 3.3326,
   "stop_price": 201.1934,
   "reason": "ルールのシグナル",
-  "last_close": 280.81,
-  "last_close_date": "2026-11-30"
+  "last_close": 268.23,
+  "last_close_date": "2026-12-03"
  }
 ]
