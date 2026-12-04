@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T21:16:10+00:00",
- "date": "2026-12-03",
+ "generated_at": "2026-12-04T10:52:28+00:00",
+ "date": "2026-12-04",
  "strategy": "米国株_12-1モメンタム_v1",
  "errors": [],
  "data_date": "2026-12-03",
@@ -16,17 +16,17 @@
   },
   "^VIX": {
    "label": "VIX(恐怖指数)",
-   "last": 18.37,
-   "chg_1d": -0.00054,
-   "chg_5d": -0.31455,
-   "chg_20d": -0.34812,
-   "vs_ma200": -0.02406,
-   "pctile_1y": 0.624
+   "last": 20.46,
+   "chg_1d": 0.10834,
+   "chg_5d": -0.1407,
+   "chg_20d": -0.20203,
+   "vs_ma200": 0.08669,
+   "pctile_1y": 0.804
   },
   "^TNX": {
    "label": "米10年金利",
    "last": 5.076,
-   "chg_1d": -0.0,
+   "chg_1d": 0.0,
    "chg_5d": 0.04703,
    "chg_20d": 0.03719,
    "vs_ma200": 0.09478,
@@ -43,83 +43,83 @@
   },
   "DX-Y.NYB": {
    "label": "ドル指数",
-   "last": 105.06,
-   "chg_1d": 0.0021,
-   "chg_5d": 0.01341,
-   "chg_20d": 0.03497,
-   "vs_ma200": 0.04747,
+   "last": 105.294,
+   "chg_1d": 0.00242,
+   "chg_5d": 0.01234,
+   "chg_20d": 0.03687,
+   "vs_ma200": 0.04942,
    "pctile_1y": 0.996
   },
   "CL=F": {
    "label": "WTI原油",
-   "last": 84.23,
-   "chg_1d": -0.03173,
-   "chg_5d": 0.00657,
-   "chg_20d": -0.04414,
-   "vs_ma200": -0.05455,
-   "pctile_1y": 0.452
+   "last": 82.56,
+   "chg_1d": -0.02134,
+   "chg_5d": -0.00626,
+   "chg_20d": -0.08794,
+   "vs_ma200": -0.07414,
+   "pctile_1y": 0.393
   },
   "GC=F": {
    "label": "金",
-   "last": 3766.2,
-   "chg_1d": 0.02356,
-   "chg_5d": 0.06516,
-   "chg_20d": -0.07533,
-   "vs_ma200": -0.14206,
-   "pctile_1y": 0.04
+   "last": 3666.3,
+   "chg_1d": -0.02774,
+   "chg_5d": 0.00734,
+   "chg_20d": -0.10872,
+   "vs_ma200": -0.16356,
+   "pctile_1y": 0.028
   },
   "HG=F": {
    "label": "銅",
-   "last": 5.6875,
-   "chg_1d": 0.01762,
-   "chg_5d": 0.06657,
-   "chg_20d": -0.11174,
-   "vs_ma200": -0.08428,
-   "pctile_1y": 0.175
+   "last": 5.577,
+   "chg_1d": -0.0073,
+   "chg_5d": 0.01088,
+   "chg_20d": -0.10754,
+   "vs_ma200": -0.10191,
+   "pctile_1y": 0.131
   },
   "BTC-USD": {
    "label": "ビットコイン",
-   "last": 52174.8086,
-   "chg_1d": -0.1137,
-   "chg_5d": -0.12047,
-   "chg_20d": -0.23553,
-   "vs_ma200": -0.26701,
+   "last": 51200.8906,
+   "chg_1d": -0.02957,
+   "chg_5d": -0.14608,
+   "chg_20d": -0.20158,
+   "vs_ma200": -0.27942,
    "pctile_1y": 0.0
   },
   "^N225": {
    "label": "日経平均",
-   "last": 60632.7305,
-   "chg_1d": 0.00459,
-   "chg_5d": 0.06352,
-   "chg_20d": -0.03882,
-   "vs_ma200": -0.02917,
-   "pctile_1y": 0.479
+   "last": 59944.7305,
+   "chg_1d": -0.02703,
+   "chg_5d": 0.02101,
+   "chg_20d": -0.01855,
+   "vs_ma200": -0.04122,
+   "pctile_1y": 0.453
   },
   "^STOXX50E": {
    "label": "欧州株",
-   "last": 6221.0098,
-   "chg_1d": 0.00168,
-   "chg_5d": 0.03429,
-   "chg_20d": -0.00169,
-   "vs_ma200": 0.01456,
-   "pctile_1y": 0.653
+   "last": 6213.4399,
+   "chg_1d": -0.00122,
+   "chg_5d": 0.0204,
+   "chg_20d": 0.00696,
+   "vs_ma200": 0.01325,
+   "pctile_1y": 0.645
   }
  },
  "breadth": {
   "above_ma50_pct": 0.643,
   "above_ma200_pct": 0.616,
-  "advancers_pct": 0.517,
-  "near_52w_high_pct": 0.275,
+  "advancers_pct": 0.523,
+  "near_52w_high_pct": 0.273,
   "near_52w_low_pct": 0.04,
   "symbols_counted": 524
  },
  "regime": {
-  "regime": "順行",
-  "note": "トレンドフォロー・モメンタムが効きやすい局面",
+  "regime": "中立",
+  "note": "明確な方向感がない",
   "spy_above_ma200": true,
   "breadth_healthy": true,
-  "vix": 18.37,
-  "vix_percentile_1y": 0.624,
+  "vix": 20.46,
+  "vix_percentile_1y": 0.804,
   "rate_10y": 5.076,
   "rate_10y_chg_20d": 0.03719
  },
@@ -128,17 +128,17 @@
   {
    "sector": "Communication Services",
    "銘柄数": 22,
-   "平均1日": -0.0114,
+   "平均1日": -0.0113,
    "平均5日": 0.0304,
-   "平均21日": 0.0772,
+   "平均21日": 0.0773,
    "MA200超え比率": 0.4091
   },
   {
    "sector": "Consumer Discretionary",
    "銘柄数": 47,
-   "平均1日": -0.0029,
-   "平均5日": -0.0083,
-   "平均21日": 0.0085,
+   "平均1日": -0.0027,
+   "平均5日": -0.0082,
+   "平均21日": 0.0087,
    "MA200超え比率": 0.617
   },
   {
@@ -160,9 +160,9 @@
   {
    "sector": "Energy",
    "銘柄数": 21,
-   "平均1日": -0.0152,
+   "平均1日": -0.0151,
    "平均5日": 0.0356,
-   "平均21日": -0.0558,
+   "平均21日": -0.0557,
    "MA200超え比率": 0.5714
   },
   {
@@ -175,34 +175,34 @@
   },
   {
    "sector": "Health Care",
-   "銘柄数": 59,
+   "銘柄数": 58,
    "平均1日": -0.0035,
-   "平均5日": -0.0083,
-   "平均21日": 0.0024,
-   "MA200超え比率": 0.7966
+   "平均5日": -0.0084,
+   "平均21日": 0.0025,
+   "MA200超え比率": 0.7931
   },
   {
    "sector": "Industrials",
-   "銘柄数": 80,
-   "平均1日": 0.0073,
-   "平均5日": 0.0409,
-   "平均21日": 0.0101,
-   "MA200超え比率": 0.6375
+   "銘柄数": 81,
+   "平均1日": 0.0075,
+   "平均5日": 0.0402,
+   "平均21日": 0.0105,
+   "MA200超え比率": 0.642
   },
   {
    "sector": "Information Technology",
    "銘柄数": 73,
-   "平均1日": 0.0264,
-   "平均5日": 0.1002,
-   "平均21日": -0.0213,
+   "平均1日": 0.0271,
+   "平均5日": 0.1066,
+   "平均21日": -0.0201,
    "MA200超え比率": 0.4932
   },
   {
    "sector": "Materials",
    "銘柄数": 25,
-   "平均1日": 0.0114,
-   "平均5日": 0.0187,
-   "平均21日": -0.0213,
+   "平均1日": 0.0115,
+   "平均5日": 0.0188,
+   "平均21日": -0.0212,
    "MA200超え比率": 0.6
   },
   {
@@ -227,9 +227,9 @@
   "usable": true,
   "data_date": "2026-12-03",
   "expected_trading_day": "2026-12-03",
-  "generated_at_utc": "2026-12-03T21:16:10+00:00",
+  "generated_at_utc": "2026-12-04T10:52:28+00:00",
   "market_open_at_fetch": false,
-  "volume_ratio_median": 0.81,
+  "volume_ratio_median": 0.83,
   "problems": [],
   "summary": "データは大引け後の確定値です"
  },
@@ -254,54 +254,54 @@
    "from_52w_high": -0.0857,
    "from_52w_low": 8.7681,
    "sector": "Health Care",
-   "rel_chg_5d": 0.122,
-   "rel_chg_21d": 0.0743
+   "rel_chg_5d": 0.1221,
+   "rel_chg_21d": 0.0742
   },
   {
    "rank": 2,
    "symbol": "DELL",
    "rank_score": 2.0357,
-   "price": 376.09,
-   "chg_1d": 0.053,
-   "chg_5d": 0.266,
-   "chg_21d": -0.0791,
+   "price": 376.18,
+   "chg_1d": 0.0533,
+   "chg_5d": 0.2663,
+   "chg_21d": -0.0789,
    "mom_12_1": 1.8159,
-   "rsi14": 52.1,
+   "rsi14": 52.2,
    "rsi3": 89.0,
    "zscore10": 1.74,
-   "vs_ma50": -0.1346,
-   "vs_ma200": 0.0565,
+   "vs_ma50": -0.1344,
+   "vs_ma200": 0.0568,
    "atr_pct": 0.0894,
-   "vol_ratio": 0.67,
+   "vol_ratio": 0.68,
    "dollar_vol": 3107311951,
-   "from_52w_high": -0.3599,
-   "from_52w_low": 2.4069,
+   "from_52w_high": -0.3598,
+   "from_52w_low": 2.4077,
    "sector": "Information Technology",
-   "rel_chg_5d": 0.1658,
-   "rel_chg_21d": -0.0578
+   "rel_chg_5d": 0.1597,
+   "rel_chg_21d": -0.0588
   },
   {
    "rank": 3,
    "symbol": "HPE",
    "rank_score": 1.4661,
-   "price": 48.02,
-   "chg_1d": 0.041,
-   "chg_5d": 0.1764,
-   "chg_21d": -0.0957,
+   "price": 48.01,
+   "chg_1d": 0.0408,
+   "chg_5d": 0.1761,
+   "chg_21d": -0.0959,
    "mom_12_1": 1.2908,
    "rsi14": 49.3,
    "rsi3": 76.9,
    "zscore10": 1.28,
-   "vs_ma50": -0.1318,
-   "vs_ma200": 0.1049,
-   "atr_pct": 0.0763,
-   "vol_ratio": 0.92,
+   "vs_ma50": -0.132,
+   "vs_ma200": 0.1047,
+   "atr_pct": 0.0764,
+   "vol_ratio": 0.94,
    "dollar_vol": 781696987,
-   "from_52w_high": -0.3463,
-   "from_52w_low": 1.4297,
+   "from_52w_high": -0.3464,
+   "from_52w_low": 1.4292,
    "sector": "Information Technology",
-   "rel_chg_5d": 0.0762,
-   "rel_chg_21d": -0.0744
+   "rel_chg_5d": 0.0695,
+   "rel_chg_21d": -0.0758
   },
   {
    "rank": 4,
@@ -318,7 +318,7 @@
    "vs_ma50": -0.0619,
    "vs_ma200": 0.0647,
    "atr_pct": 0.0354,
-   "vol_ratio": 0.73,
+   "vol_ratio": 0.74,
    "dollar_vol": 482856365,
    "from_52w_high": -0.1731,
    "from_52w_low": 1.1185,
@@ -341,13 +341,13 @@
    "vs_ma50": -0.0824,
    "vs_ma200": 0.1168,
    "atr_pct": 0.0825,
-   "vol_ratio": 0.62,
+   "vol_ratio": 0.63,
    "dollar_vol": 20756060939,
    "from_52w_high": -0.2448,
    "from_52w_low": 1.5684,
    "sector": "Information Technology",
-   "rel_chg_5d": 0.1077,
-   "rel_chg_21d": 0.0348
+   "rel_chg_5d": 0.1013,
+   "rel_chg_21d": 0.0336
   },
   {
    "rank": 6,
@@ -370,7 +370,7 @@
    "from_52w_low": 1.344,
    "sector": "Energy",
    "rel_chg_5d": 0.0496,
-   "rel_chg_21d": -0.0624
+   "rel_chg_21d": -0.0625
   },
   {
    "rank": 7,
@@ -393,7 +393,7 @@
    "from_52w_low": 1.2445,
    "sector": "Energy",
    "rel_chg_5d": 0.0692,
-   "rel_chg_21d": -0.0203
+   "rel_chg_21d": -0.0204
   },
   {
    "rank": 8,
@@ -410,13 +410,13 @@
    "vs_ma50": -0.0475,
    "vs_ma200": 0.2032,
    "atr_pct": 0.0335,
-   "vol_ratio": 0.61,
+   "vol_ratio": 0.62,
    "dollar_vol": 798635249,
    "from_52w_high": -0.1506,
    "from_52w_low": 1.018,
    "sector": "Energy",
    "rel_chg_5d": 0.0286,
-   "rel_chg_21d": -0.0156
+   "rel_chg_21d": -0.0157
   },
   {
    "rank": 9,
@@ -438,8 +438,8 @@
    "from_52w_high": -0.044,
    "from_52w_low": 1.3981,
    "sector": "Health Care",
-   "rel_chg_5d": 0.091,
-   "rel_chg_21d": 0.0194
+   "rel_chg_5d": 0.0911,
+   "rel_chg_21d": 0.0193
   },
   {
    "rank": 10,
@@ -462,7 +462,7 @@
    "from_52w_low": 0.9877,
    "sector": "Energy",
    "rel_chg_5d": -0.0418,
-   "rel_chg_21d": 0.002
+   "rel_chg_21d": 0.0019
   },
   {
    "rank": 11,
@@ -479,13 +479,13 @@
    "vs_ma50": 0.112,
    "vs_ma200": 0.4991,
    "atr_pct": 0.0611,
-   "vol_ratio": 1.7,
+   "vol_ratio": 1.77,
    "dollar_vol": 2541937943,
    "from_52w_high": -0.026,
    "from_52w_low": 2.102,
    "sector": "Information Technology",
-   "rel_chg_5d": 0.1976,
-   "rel_chg_21d": 0.1314
+   "rel_chg_5d": 0.1912,
+   "rel_chg_21d": 0.1302
   },
   {
    "rank": 12,
@@ -502,13 +502,13 @@
    "vs_ma50": 0.2507,
    "vs_ma200": 0.5908,
    "atr_pct": 0.0554,
-   "vol_ratio": 2.14,
+   "vol_ratio": 2.2,
    "dollar_vol": 2312133493,
    "from_52w_high": 0.0,
    "from_52w_low": 2.2605,
    "sector": "Information Technology",
-   "rel_chg_5d": 0.1968,
-   "rel_chg_21d": 0.3403
+   "rel_chg_5d": 0.1904,
+   "rel_chg_21d": 0.3391
   },
   {
    "rank": 13,
@@ -525,13 +525,13 @@
    "vs_ma50": 0.0219,
    "vs_ma200": 0.1052,
    "atr_pct": 0.0535,
-   "vol_ratio": 0.61,
+   "vol_ratio": 0.62,
    "dollar_vol": 2144892881,
    "from_52w_high": -0.1044,
    "from_52w_low": 0.7352,
    "sector": "Information Technology",
-   "rel_chg_5d": -0.0097,
-   "rel_chg_21d": -0.0359
+   "rel_chg_5d": -0.0161,
+   "rel_chg_21d": -0.0371
   },
   {
    "rank": 14,
@@ -548,13 +548,13 @@
    "vs_ma50": 0.055,
    "vs_ma200": 0.2149,
    "atr_pct": 0.0284,
-   "vol_ratio": 0.57,
+   "vol_ratio": 0.58,
    "dollar_vol": 195876874,
    "from_52w_high": -0.0507,
    "from_52w_low": 0.9018,
    "sector": "Health Care",
-   "rel_chg_5d": 0.0103,
-   "rel_chg_21d": 0.0543
+   "rel_chg_5d": 0.0104,
+   "rel_chg_21d": 0.0542
   },
   {
    "rank": 15,
@@ -571,36 +571,36 @@
    "vs_ma50": 0.0502,
    "vs_ma200": 0.1337,
    "atr_pct": 0.0324,
-   "vol_ratio": 0.81,
+   "vol_ratio": 0.83,
    "dollar_vol": 357166234,
    "from_52w_high": -0.0377,
    "from_52w_low": 0.7692,
    "sector": "Energy",
    "rel_chg_5d": 0.0259,
-   "rel_chg_21d": 0.071
+   "rel_chg_21d": 0.0709
   },
   {
    "rank": 16,
    "symbol": "TGT",
    "rank_score": 0.7536,
-   "price": 175.93,
-   "chg_1d": -0.0019,
-   "chg_5d": 0.0215,
-   "chg_21d": 0.1475,
+   "price": 175.95,
+   "chg_1d": -0.0018,
+   "chg_5d": 0.0217,
+   "chg_21d": 0.1476,
    "mom_12_1": 0.8433,
-   "rsi14": 66.1,
-   "rsi3": 77.8,
+   "rsi14": 66.2,
+   "rsi3": 78.0,
    "zscore10": 1.23,
-   "vs_ma50": 0.1093,
-   "vs_ma200": 0.2694,
+   "vs_ma50": 0.1094,
+   "vs_ma200": 0.2696,
    "atr_pct": 0.0308,
    "vol_ratio": 0.61,
    "dollar_vol": 768618301,
-   "from_52w_high": -0.0019,
-   "from_52w_low": 1.0023,
+   "from_52w_high": -0.0018,
+   "from_52w_low": 1.0025,
    "sector": "Consumer Staples",
-   "rel_chg_5d": 0.0309,
-   "rel_chg_21d": 0.1142
+   "rel_chg_5d": 0.0311,
+   "rel_chg_21d": 0.1143
   },
   {
    "rank": 17,
@@ -617,13 +617,13 @@
    "vs_ma50": 0.045,
    "vs_ma200": 0.3046,
    "atr_pct": 0.0444,
-   "vol_ratio": 0.83,
-   "dollar_vol": 694208101,
+   "vol_ratio": 0.88,
+   "dollar_vol": 715802788,
    "from_52w_high": -0.064,
    "from_52w_low": 1.6632,
    "sector": "Health Care",
-   "rel_chg_5d": 0.0704,
-   "rel_chg_21d": 0.0308
+   "rel_chg_5d": 0.0705,
+   "rel_chg_21d": 0.0307
   },
   {
    "rank": 18,
@@ -645,8 +645,8 @@
    "from_52w_high": -0.146,
    "from_52w_low": 1.0412,
    "sector": "Health Care",
-   "rel_chg_5d": 0.0109,
-   "rel_chg_21d": -0.0405
+   "rel_chg_5d": 0.011,
+   "rel_chg_21d": -0.0406
   },
   {
    "rank": 19,
@@ -663,13 +663,13 @@
    "vs_ma50": 0.032,
    "vs_ma200": 0.1348,
    "atr_pct": 0.0353,
-   "vol_ratio": 0.68,
+   "vol_ratio": 0.69,
    "dollar_vol": 335317955,
    "from_52w_high": -0.0531,
    "from_52w_low": 0.6852,
    "sector": "Materials",
-   "rel_chg_5d": 0.0399,
-   "rel_chg_21d": -0.0176
+   "rel_chg_5d": 0.0398,
+   "rel_chg_21d": -0.0177
   },
   {
    "rank": 20,
@@ -691,8 +691,8 @@
    "from_52w_high": -0.2675,
    "from_52w_low": 0.881,
    "sector": "Information Technology",
-   "rel_chg_5d": -0.0384,
-   "rel_chg_21d": -0.0604
+   "rel_chg_5d": -0.0448,
+   "rel_chg_21d": -0.0616
   },
   {
    "rank": 21,
@@ -709,13 +709,13 @@
    "vs_ma50": 0.0,
    "vs_ma200": 0.1113,
    "atr_pct": 0.0267,
-   "vol_ratio": 0.77,
+   "vol_ratio": 0.78,
    "dollar_vol": 944458541,
    "from_52w_high": -0.1014,
    "from_52w_low": 0.5585,
    "sector": "Energy",
    "rel_chg_5d": -0.0172,
-   "rel_chg_21d": 0.0144
+   "rel_chg_21d": 0.0143
   },
   {
    "rank": 22,
@@ -732,58 +732,58 @@
    "vs_ma50": 0.0083,
    "vs_ma200": 0.3296,
    "atr_pct": 0.0404,
-   "vol_ratio": 0.6,
+   "vol_ratio": 0.65,
    "dollar_vol": 186784688,
    "from_52w_high": -0.0598,
    "from_52w_low": 0.8968,
    "sector": "Health Care",
-   "rel_chg_5d": 0.0417,
-   "rel_chg_21d": -0.049
+   "rel_chg_5d": 0.0418,
+   "rel_chg_21d": -0.0491
   },
   {
    "rank": 23,
    "symbol": "HST",
    "rank_score": 0.5875,
    "price": 25.66,
-   "chg_1d": 0.0025,
-   "chg_5d": 0.0311,
-   "chg_21d": -0.0048,
+   "chg_1d": 0.0027,
+   "chg_5d": 0.0314,
+   "chg_21d": -0.0047,
    "mom_12_1": 0.596,
    "rsi14": 58.9,
-   "rsi3": 84.5,
+   "rsi3": 84.6,
    "zscore10": 1.45,
-   "vs_ma50": 0.0541,
-   "vs_ma200": 0.1599,
+   "vs_ma50": 0.0543,
+   "vs_ma200": 0.1601,
    "atr_pct": 0.0228,
-   "vol_ratio": 0.95,
-   "dollar_vol": 188239670,
-   "from_52w_high": -0.0174,
-   "from_52w_low": 0.6196,
+   "vol_ratio": 1.02,
+   "dollar_vol": 190836267,
+   "from_52w_high": -0.0172,
+   "from_52w_low": 0.6199,
    "sector": "Real Estate",
-   "rel_chg_5d": 0.0362,
-   "rel_chg_21d": -0.0086
+   "rel_chg_5d": 0.0365,
+   "rel_chg_21d": -0.0085
   },
   {
    "rank": 24,
    "symbol": "XOM",
    "rank_score": 0.5689,
-   "price": 161.35,
-   "chg_1d": -0.0105,
-   "chg_5d": 0.0207,
-   "chg_21d": -0.085,
+   "price": 161.37,
+   "chg_1d": -0.0104,
+   "chg_5d": 0.0208,
+   "chg_21d": -0.0849,
    "mom_12_1": 0.4658,
    "rsi14": 43.4,
-   "rsi3": 47.5,
-   "zscore10": 0.7,
-   "vs_ma50": -0.0402,
-   "vs_ma200": 0.0382,
+   "rsi3": 47.7,
+   "zscore10": 0.71,
+   "vs_ma50": -0.0401,
+   "vs_ma200": 0.0383,
    "atr_pct": 0.0231,
-   "vol_ratio": 0.57,
+   "vol_ratio": 0.69,
    "dollar_vol": 2198737681,
-   "from_52w_high": -0.1329,
-   "from_52w_low": 0.4442,
+   "from_52w_high": -0.1328,
+   "from_52w_low": 0.4444,
    "sector": "Energy",
-   "rel_chg_5d": -0.0149,
+   "rel_chg_5d": -0.0148,
    "rel_chg_21d": -0.0292
   },
   {
@@ -801,59 +801,59 @@
    "vs_ma50": 0.0511,
    "vs_ma200": 0.2263,
    "atr_pct": 0.0501,
-   "vol_ratio": 1.93,
+   "vol_ratio": 1.94,
    "dollar_vol": 663818596,
    "from_52w_high": -0.1549,
    "from_52w_low": 1.1877,
    "sector": "Information Technology",
-   "rel_chg_5d": 0.1193,
-   "rel_chg_21d": 0.306
+   "rel_chg_5d": 0.1129,
+   "rel_chg_21d": 0.3048
   },
   {
    "rank": 26,
    "symbol": "CVX",
    "rank_score": 0.5412,
-   "price": 212.35,
-   "chg_1d": -0.0154,
-   "chg_5d": 0.0066,
-   "chg_21d": -0.0495,
+   "price": 212.33,
+   "chg_1d": -0.0155,
+   "chg_5d": 0.0065,
+   "chg_21d": -0.0496,
    "mom_12_1": 0.4712,
    "rsi14": 48.5,
-   "rsi3": 44.5,
+   "rsi3": 44.4,
    "zscore10": 0.56,
-   "vs_ma50": -0.0093,
-   "vs_ma200": 0.0907,
+   "vs_ma50": -0.0094,
+   "vs_ma200": 0.0906,
    "atr_pct": 0.0217,
-   "vol_ratio": 0.59,
+   "vol_ratio": 0.61,
    "dollar_vol": 1787024440,
-   "from_52w_high": -0.0909,
-   "from_52w_low": 0.4998,
+   "from_52w_high": -0.091,
+   "from_52w_low": 0.4996,
    "sector": "Energy",
-   "rel_chg_5d": -0.029,
-   "rel_chg_21d": 0.0063
+   "rel_chg_5d": -0.0291,
+   "rel_chg_21d": 0.0061
   },
   {
    "rank": 27,
    "symbol": "XLE",
    "rank_score": 0.5217,
-   "price": 62.82,
-   "chg_1d": -0.0129,
-   "chg_5d": 0.0315,
-   "chg_21d": -0.0579,
+   "price": 62.83,
+   "chg_1d": -0.0127,
+   "chg_5d": 0.0317,
+   "chg_21d": -0.0577,
    "mom_12_1": 0.4229,
    "rsi14": 48.4,
-   "rsi3": 56.0,
-   "zscore10": 1.0,
-   "vs_ma50": -0.0244,
-   "vs_ma200": 0.0544,
-   "atr_pct": 0.0224,
-   "vol_ratio": 0.68,
+   "rsi3": 56.2,
+   "zscore10": 1.01,
+   "vs_ma50": -0.0243,
+   "vs_ma200": 0.0546,
+   "atr_pct": 0.0223,
+   "vol_ratio": 0.69,
    "dollar_vol": 1720504853,
-   "from_52w_high": -0.1028,
-   "from_52w_low": 0.4748,
+   "from_52w_high": -0.1027,
+   "from_52w_low": 0.475,
    "sector": "ETF",
-   "rel_chg_5d": 0.0148,
-   "rel_chg_21d": -0.0506
+   "rel_chg_5d": 0.015,
+   "rel_chg_21d": -0.0504
   },
   {
    "rank": 28,
@@ -894,12 +894,12 @@
    "vs_ma200": 0.2557,
    "atr_pct": 0.035,
    "vol_ratio": 1.03,
-   "dollar_vol": 203004038,
+   "dollar_vol": 203018692,
    "from_52w_high": -0.0687,
    "from_52w_low": 0.6723,
    "sector": "Industrials",
-   "rel_chg_5d": -0.0319,
-   "rel_chg_21d": 0.0432
+   "rel_chg_5d": -0.0312,
+   "rel_chg_21d": 0.0428
   },
   {
    "rank": 30,
@@ -916,36 +916,36 @@
    "vs_ma50": 0.022,
    "vs_ma200": 0.0159,
    "atr_pct": 0.0324,
-   "vol_ratio": 0.89,
-   "dollar_vol": 211839183,
+   "vol_ratio": 0.93,
+   "dollar_vol": 215191269,
    "from_52w_high": -0.1325,
    "from_52w_low": 0.6111,
    "sector": "Materials",
-   "rel_chg_5d": 0.0046,
-   "rel_chg_21d": 0.0556
+   "rel_chg_5d": 0.0045,
+   "rel_chg_21d": 0.0555
   },
   {
    "rank": 31,
    "symbol": "WST",
    "rank_score": 0.4941,
-   "price": 365.83,
-   "chg_1d": 0.0036,
-   "chg_5d": -0.0191,
-   "chg_21d": -0.1006,
+   "price": 365.77,
+   "chg_1d": 0.0034,
+   "chg_5d": -0.0192,
+   "chg_21d": -0.1007,
    "mom_12_1": 0.4411,
    "rsi14": 35.0,
-   "rsi3": 26.6,
+   "rsi3": 26.3,
    "zscore10": -0.98,
-   "vs_ma50": -0.057,
-   "vs_ma200": 0.1071,
-   "atr_pct": 0.0319,
-   "vol_ratio": 0.91,
-   "dollar_vol": 242531798,
-   "from_52w_high": -0.1244,
-   "from_52w_low": 0.5873,
+   "vs_ma50": -0.0571,
+   "vs_ma200": 0.1069,
+   "atr_pct": 0.0321,
+   "vol_ratio": 0.98,
+   "dollar_vol": 246717806,
+   "from_52w_high": -0.1245,
+   "from_52w_low": 0.587,
    "sector": "Health Care",
    "rel_chg_5d": -0.0108,
-   "rel_chg_21d": -0.103
+   "rel_chg_21d": -0.1032
   },
   {
    "rank": 32,
@@ -962,13 +962,13 @@
    "vs_ma50": 0.0651,
    "vs_ma200": 0.0535,
    "atr_pct": 0.0242,
-   "vol_ratio": 1.01,
+   "vol_ratio": 1.03,
    "dollar_vol": 368494247,
    "from_52w_high": -0.0388,
    "from_52w_low": 0.5162,
    "sector": "Industrials",
-   "rel_chg_5d": 0.011,
-   "rel_chg_21d": 0.0116
+   "rel_chg_5d": 0.0117,
+   "rel_chg_21d": 0.0112
   },
   {
    "rank": 33,
@@ -990,8 +990,8 @@
    "from_52w_high": -0.0927,
    "from_52w_low": 0.4945,
    "sector": "Consumer Discretionary",
-   "rel_chg_5d": 0.0199,
-   "rel_chg_21d": -0.0547
+   "rel_chg_5d": 0.0198,
+   "rel_chg_21d": -0.0549
   },
   {
    "rank": 34,
@@ -1008,36 +1008,36 @@
    "vs_ma50": 0.0818,
    "vs_ma200": 0.1776,
    "atr_pct": 0.0416,
-   "vol_ratio": 0.94,
+   "vol_ratio": 1.01,
    "dollar_vol": 585752383,
    "from_52w_high": -0.0231,
    "from_52w_low": 0.6545,
    "sector": "Industrials",
-   "rel_chg_5d": 0.11,
-   "rel_chg_21d": -0.0136
+   "rel_chg_5d": 0.1107,
+   "rel_chg_21d": -0.014
   },
   {
    "rank": 35,
    "symbol": "MRK",
    "rank_score": 0.474,
-   "price": 142.76,
-   "chg_1d": 0.0003,
-   "chg_5d": 0.0176,
-   "chg_21d": -0.0132,
+   "price": 142.75,
+   "chg_1d": 0.0002,
+   "chg_5d": 0.0175,
+   "chg_21d": -0.0133,
    "mom_12_1": 0.5134,
    "rsi14": 50.3,
-   "rsi3": 71.2,
+   "rsi3": 71.1,
    "zscore10": 0.92,
-   "vs_ma50": -0.0107,
-   "vs_ma200": 0.1056,
+   "vs_ma50": -0.0108,
+   "vs_ma200": 0.1055,
    "atr_pct": 0.0301,
-   "vol_ratio": 0.67,
+   "vol_ratio": 0.71,
    "dollar_vol": 1265812773,
-   "from_52w_high": -0.0821,
-   "from_52w_low": 0.5167,
+   "from_52w_high": -0.0822,
+   "from_52w_low": 0.5166,
    "sector": "Health Care",
    "rel_chg_5d": 0.0259,
-   "rel_chg_21d": -0.0156
+   "rel_chg_21d": -0.0158
   },
   {
    "rank": 36,
@@ -1054,13 +1054,13 @@
    "vs_ma50": 0.0918,
    "vs_ma200": 0.1055,
    "atr_pct": 0.0266,
-   "vol_ratio": 1.09,
+   "vol_ratio": 1.18,
    "dollar_vol": 690046839,
    "from_52w_high": -0.0692,
    "from_52w_low": 0.4172,
    "sector": "Industrials",
-   "rel_chg_5d": -0.003,
-   "rel_chg_21d": -0.0368
+   "rel_chg_5d": -0.0023,
+   "rel_chg_21d": -0.0372
   },
   {
    "rank": 37,
@@ -1077,13 +1077,13 @@
    "vs_ma50": -0.0081,
    "vs_ma200": 0.0692,
    "atr_pct": 0.0273,
-   "vol_ratio": 0.71,
+   "vol_ratio": 0.74,
    "dollar_vol": 526832452,
    "from_52w_high": -0.0954,
    "from_52w_low": 0.5181,
    "sector": "Energy",
    "rel_chg_5d": -0.0259,
-   "rel_chg_21d": 0.0209
+   "rel_chg_21d": 0.0208
   },
   {
    "rank": 38,
@@ -1099,14 +1099,14 @@
    "zscore10": 1.44,
    "vs_ma50": 0.061,
    "vs_ma200": 0.1261,
-   "atr_pct": 0.0211,
-   "vol_ratio": 0.88,
+   "atr_pct": 0.0212,
+   "vol_ratio": 0.93,
    "dollar_vol": 516077880,
    "from_52w_high": -0.0049,
    "from_52w_low": 0.5209,
    "sector": "Industrials",
-   "rel_chg_5d": -0.0084,
-   "rel_chg_21d": 0.0314
+   "rel_chg_5d": -0.0077,
+   "rel_chg_21d": 0.031
   },
   {
    "rank": 39,
@@ -1128,31 +1128,31 @@
    "from_52w_high": -0.0357,
    "from_52w_low": 0.523,
    "sector": "Industrials",
-   "rel_chg_5d": -0.0175,
-   "rel_chg_21d": 0.0282
+   "rel_chg_5d": -0.0168,
+   "rel_chg_21d": 0.0278
   },
   {
    "rank": 40,
    "symbol": "STT",
    "rank_score": 0.4597,
-   "price": 164.23,
+   "price": 164.24,
    "chg_1d": -0.013,
    "chg_5d": 0.0136,
-   "chg_21d": -0.0323,
+   "chg_21d": -0.0322,
    "mom_12_1": 0.4683,
    "rsi14": 45.3,
-   "rsi3": 44.5,
+   "rsi3": 44.6,
    "zscore10": 0.55,
-   "vs_ma50": -0.0335,
-   "vs_ma200": 0.0133,
+   "vs_ma50": -0.0334,
+   "vs_ma200": 0.0134,
    "atr_pct": 0.0283,
    "vol_ratio": 0.86,
    "dollar_vol": 241670804,
    "from_52w_high": -0.1501,
-   "from_52w_low": 0.3906,
+   "from_52w_low": 0.3907,
    "sector": "Financials",
    "rel_chg_5d": 0.0189,
-   "rel_chg_21d": -0.0196
+   "rel_chg_21d": -0.0195
   }
  ],
  "market_filter_pass": true,
@@ -1162,7 +1162,7 @@
     "symbol": "BIIB",
     "price": 308.25,
     "chg_1d": 0.1871,
-    "vol_ratio": 4.39,
+    "vol_ratio": 4.4,
     "rsi14": 76.9,
     "vs_ma200": 0.4695,
     "from_52w_high": 0.0
@@ -1171,7 +1171,7 @@
     "symbol": "FFIV",
     "price": 391.9,
     "chg_1d": 0.1814,
-    "vol_ratio": 3.13,
+    "vol_ratio": 3.14,
     "rsi14": 66.0,
     "vs_ma200": 0.0624,
     "from_52w_high": -0.1833
@@ -1180,7 +1180,7 @@
     "symbol": "PANW",
     "price": 461.91,
     "chg_1d": 0.1417,
-    "vol_ratio": 2.14,
+    "vol_ratio": 2.2,
     "rsi14": 74.0,
     "vs_ma200": 0.5908,
     "from_52w_high": 0.0
@@ -1189,16 +1189,25 @@
     "symbol": "CRWD",
     "price": 271.62,
     "chg_1d": 0.1353,
-    "vol_ratio": 1.7,
+    "vol_ratio": 1.77,
     "rsi14": 65.3,
     "vs_ma200": 0.4991,
     "from_52w_high": -0.026
    },
    {
+    "symbol": "SNDK",
+    "price": 101.12,
+    "chg_1d": 0.1227,
+    "vol_ratio": 1.19,
+    "rsi14": 44.7,
+    "vs_ma200": -0.3729,
+    "from_52w_high": -0.6536
+   },
+   {
     "symbol": "FTNT",
     "price": 164.58,
     "chg_1d": 0.1132,
-    "vol_ratio": 1.93,
+    "vol_ratio": 1.94,
     "rsi14": 67.3,
     "vs_ma200": 0.2263,
     "from_52w_high": -0.1549
@@ -1207,7 +1216,7 @@
     "symbol": "NXPI",
     "price": 286.82,
     "chg_1d": 0.0885,
-    "vol_ratio": 0.93,
+    "vol_ratio": 0.94,
     "rsi14": 64.1,
     "vs_ma200": 0.1566,
     "from_52w_high": -0.131
@@ -1216,25 +1225,25 @@
     "symbol": "IBM",
     "price": 274.67,
     "chg_1d": 0.0871,
-    "vol_ratio": 2.74,
+    "vol_ratio": 2.78,
     "rsi14": 72.7,
     "vs_ma200": 0.1406,
     "from_52w_high": -0.1539
    },
    {
     "symbol": "MCHP",
-    "price": 66.83,
-    "chg_1d": 0.0809,
+    "price": 66.84,
+    "chg_1d": 0.081,
     "vol_ratio": 0.79,
-    "rsi14": 53.9,
-    "vs_ma200": -0.1322,
-    "from_52w_high": -0.34
+    "rsi14": 54.0,
+    "vs_ma200": -0.1321,
+    "from_52w_high": -0.3399
    },
    {
     "symbol": "CSCO",
     "price": 109.06,
     "chg_1d": 0.0751,
-    "vol_ratio": 1.35,
+    "vol_ratio": 1.43,
     "rsi14": 62.1,
     "vs_ma200": 0.0604,
     "from_52w_high": -0.1547
@@ -1243,19 +1252,10 @@
     "symbol": "AMD",
     "price": 490.43,
     "chg_1d": 0.0714,
-    "vol_ratio": 0.62,
+    "vol_ratio": 0.63,
     "rsi14": 50.7,
     "vs_ma200": 0.1168,
     "from_52w_high": -0.2448
-   },
-   {
-    "symbol": "SNDK",
-    "price": 101.12,
-    "chg_1d": 0.0712,
-    "vol_ratio": 1.31,
-    "rsi14": 34.0,
-    "vs_ma200": -0.3713,
-    "from_52w_high": -0.6536
    },
    {
     "symbol": "AKAM",
@@ -1270,7 +1270,7 @@
     "symbol": "LDOS",
     "price": 140.83,
     "chg_1d": 0.0671,
-    "vol_ratio": 1.24,
+    "vol_ratio": 1.25,
     "rsi14": 65.2,
     "vs_ma200": 0.0484,
     "from_52w_high": -0.2834
@@ -1288,7 +1288,7 @@
     "symbol": "ACN",
     "price": 249.7,
     "chg_1d": 0.0606,
-    "vol_ratio": 1.35,
+    "vol_ratio": 1.39,
     "rsi14": 57.4,
     "vs_ma200": 0.3306,
     "from_52w_high": -0.1097
@@ -1299,7 +1299,7 @@
     "symbol": "DXCM",
     "price": 71.54,
     "chg_1d": -0.1592,
-    "vol_ratio": 3.9,
+    "vol_ratio": 3.95,
     "rsi14": 33.2,
     "vs_ma200": -0.0568,
     "from_52w_high": -0.2253
@@ -1308,7 +1308,7 @@
     "symbol": "HRL",
     "price": 19.51,
     "chg_1d": -0.116,
-    "vol_ratio": 3.61,
+    "vol_ratio": 3.62,
     "rsi14": 29.3,
     "vs_ma200": -0.1177,
     "from_52w_high": -0.2437
@@ -1317,7 +1317,7 @@
     "symbol": "COIN",
     "price": 97.38,
     "chg_1d": -0.0992,
-    "vol_ratio": 2.59,
+    "vol_ratio": 2.63,
     "rsi14": 30.1,
     "vs_ma200": -0.428,
     "from_52w_high": -0.6489
@@ -1344,7 +1344,7 @@
     "symbol": "APP",
     "price": 400.83,
     "chg_1d": -0.051,
-    "vol_ratio": 0.73,
+    "vol_ratio": 0.74,
     "rsi14": 58.7,
     "vs_ma200": -0.0075,
     "from_52w_high": -0.4536
@@ -1362,7 +1362,7 @@
     "symbol": "CRM",
     "price": 182.88,
     "chg_1d": -0.0493,
-    "vol_ratio": 2.88,
+    "vol_ratio": 2.91,
     "rsi14": 30.9,
     "vs_ma200": -0.0735,
     "from_52w_high": -0.3084
@@ -1380,7 +1380,7 @@
     "symbol": "JKHY",
     "price": 172.65,
     "chg_1d": -0.0447,
-    "vol_ratio": 1.31,
+    "vol_ratio": 1.34,
     "rsi14": 50.6,
     "vs_ma200": 0.1227,
     "from_52w_high": -0.093
@@ -1398,25 +1398,25 @@
     "symbol": "ADSK",
     "price": 237.1,
     "chg_1d": -0.0396,
-    "vol_ratio": 0.96,
+    "vol_ratio": 1.01,
     "rsi14": 41.5,
     "vs_ma200": 0.0109,
     "from_52w_high": -0.2283
    },
    {
     "symbol": "ABT",
-    "price": 102.09,
-    "chg_1d": -0.0376,
+    "price": 102.11,
+    "chg_1d": -0.0374,
     "vol_ratio": 1.27,
     "rsi14": 41.3,
-    "vs_ma200": 0.0188,
-    "from_52w_high": -0.1856
+    "vs_ma200": 0.019,
+    "from_52w_high": -0.1854
    },
    {
     "symbol": "USO",
     "price": 140.18,
     "chg_1d": -0.0363,
-    "vol_ratio": 0.73,
+    "vol_ratio": 0.74,
     "rsi14": 45.3,
     "vs_ma200": 0.0647,
     "from_52w_high": -0.1731
@@ -1436,7 +1436,7 @@
     "symbol": "BIIB",
     "price": 308.25,
     "chg_1d": 0.1871,
-    "vol_ratio": 4.39,
+    "vol_ratio": 4.4,
     "rsi14": 76.9,
     "vs_ma200": 0.4695,
     "from_52w_high": 0.0
@@ -1445,7 +1445,7 @@
     "symbol": "DXCM",
     "price": 71.54,
     "chg_1d": -0.1592,
-    "vol_ratio": 3.9,
+    "vol_ratio": 3.95,
     "rsi14": 33.2,
     "vs_ma200": -0.0568,
     "from_52w_high": -0.2253
@@ -1454,7 +1454,7 @@
     "symbol": "HRL",
     "price": 19.51,
     "chg_1d": -0.116,
-    "vol_ratio": 3.61,
+    "vol_ratio": 3.62,
     "rsi14": 29.3,
     "vs_ma200": -0.1177,
     "from_52w_high": -0.2437
@@ -1463,7 +1463,7 @@
     "symbol": "FFIV",
     "price": 391.9,
     "chg_1d": 0.1814,
-    "vol_ratio": 3.13,
+    "vol_ratio": 3.14,
     "rsi14": 66.0,
     "vs_ma200": 0.0624,
     "from_52w_high": -0.1833
@@ -1472,7 +1472,7 @@
     "symbol": "CRM",
     "price": 182.88,
     "chg_1d": -0.0493,
-    "vol_ratio": 2.88,
+    "vol_ratio": 2.91,
     "rsi14": 30.9,
     "vs_ma200": -0.0735,
     "from_52w_high": -0.3084
@@ -1481,7 +1481,7 @@
     "symbol": "IBM",
     "price": 274.67,
     "chg_1d": 0.0871,
-    "vol_ratio": 2.74,
+    "vol_ratio": 2.78,
     "rsi14": 72.7,
     "vs_ma200": 0.1406,
     "from_52w_high": -0.1539
@@ -1490,7 +1490,7 @@
     "symbol": "COIN",
     "price": 97.38,
     "chg_1d": -0.0992,
-    "vol_ratio": 2.59,
+    "vol_ratio": 2.63,
     "rsi14": 30.1,
     "vs_ma200": -0.428,
     "from_52w_high": -0.6489
@@ -1499,19 +1499,28 @@
     "symbol": "PANW",
     "price": 461.91,
     "chg_1d": 0.1417,
-    "vol_ratio": 2.14,
+    "vol_ratio": 2.2,
     "rsi14": 74.0,
     "vs_ma200": 0.5908,
     "from_52w_high": 0.0
    },
    {
+    "symbol": "ULTA",
+    "price": 636.45,
+    "chg_1d": -0.0196,
+    "vol_ratio": 2.13,
+    "rsi14": 50.8,
+    "vs_ma200": 0.1577,
+    "from_52w_high": -0.0996
+   },
+   {
     "symbol": "DG",
-    "price": 133.97,
-    "chg_1d": 0.0049,
-    "vol_ratio": 2.1,
-    "rsi14": 49.6,
-    "vs_ma200": 0.0845,
-    "from_52w_high": -0.1298
+    "price": 134.02,
+    "chg_1d": 0.0053,
+    "vol_ratio": 2.12,
+    "rsi14": 49.7,
+    "vs_ma200": 0.0849,
+    "from_52w_high": -0.1294
    },
    {
     "symbol": "BF-B",
@@ -1528,7 +1537,7 @@
     "symbol": "PANW",
     "price": 461.91,
     "chg_1d": 0.1417,
-    "vol_ratio": 2.14,
+    "vol_ratio": 2.2,
     "rsi14": 74.0,
     "vs_ma200": 0.5908,
     "from_52w_high": 0.0
@@ -1537,7 +1546,7 @@
     "symbol": "BIIB",
     "price": 308.25,
     "chg_1d": 0.1871,
-    "vol_ratio": 4.39,
+    "vol_ratio": 4.4,
     "rsi14": 76.9,
     "vs_ma200": 0.4695,
     "from_52w_high": 0.0
@@ -1562,11 +1571,11 @@
    },
    {
     "symbol": "WAT",
-    "price": 484.3,
-    "chg_1d": 0.0077,
+    "price": 484.15,
+    "chg_1d": 0.0074,
     "vol_ratio": 1.01,
-    "rsi14": 61.4,
-    "vs_ma200": 0.2729,
+    "rsi14": 61.3,
+    "vs_ma200": 0.2725,
     "from_52w_high": 0.0
    },
    {
@@ -1582,7 +1591,7 @@
     "symbol": "NDSN",
     "price": 338.59,
     "chg_1d": 0.0147,
-    "vol_ratio": 1.05,
+    "vol_ratio": 1.11,
     "rsi14": 61.6,
     "vs_ma200": 0.1328,
     "from_52w_high": 0.0
@@ -1600,7 +1609,7 @@
     "symbol": "DD",
     "price": 160.27,
     "chg_1d": 0.0221,
-    "vol_ratio": 0.62,
+    "vol_ratio": 0.83,
     "rsi14": 67.3,
     "vs_ma200": 0.1539,
     "from_52w_high": 0.0
@@ -1616,12 +1625,12 @@
    },
    {
     "symbol": "LYV",
-    "price": 189.49,
-    "chg_1d": -0.0054,
+    "price": 189.4,
+    "chg_1d": -0.0058,
     "vol_ratio": 0.63,
-    "rsi14": 64.9,
-    "vs_ma200": 0.1108,
-    "from_52w_high": -0.0054
+    "rsi14": 64.7,
+    "vs_ma200": 0.1103,
+    "from_52w_high": -0.0058
    },
    {
     "symbol": "GEN",
@@ -1645,7 +1654,7 @@
     "symbol": "CSX",
     "price": 52.68,
     "chg_1d": 0.0019,
-    "vol_ratio": 0.88,
+    "vol_ratio": 0.93,
     "rsi14": 61.8,
     "vs_ma200": 0.1261,
     "from_52w_high": -0.0049
@@ -1654,7 +1663,7 @@
     "symbol": "APD",
     "price": 323.63,
     "chg_1d": 0.0082,
-    "vol_ratio": 0.74,
+    "vol_ratio": 0.78,
     "rsi14": 63.2,
     "vs_ma200": 0.1082,
     "from_52w_high": 0.0
@@ -1683,7 +1692,7 @@
     "symbol": "PODD",
     "price": 132.13,
     "chg_1d": -0.0197,
-    "vol_ratio": 1.21,
+    "vol_ratio": 1.26,
     "rsi14": 37.7,
     "vs_ma200": -0.2017,
     "from_52w_high": -0.5818
@@ -1692,7 +1701,7 @@
     "symbol": "COIN",
     "price": 97.38,
     "chg_1d": -0.0992,
-    "vol_ratio": 2.59,
+    "vol_ratio": 2.63,
     "rsi14": 30.1,
     "vs_ma200": -0.428,
     "from_52w_high": -0.6489
@@ -1701,7 +1710,7 @@
     "symbol": "FIS",
     "price": 26.13,
     "chg_1d": -0.029,
-    "vol_ratio": 1.03,
+    "vol_ratio": 1.08,
     "rsi14": 35.3,
     "vs_ma200": -0.3497,
     "from_52w_high": -0.6008
@@ -1719,7 +1728,7 @@
     "symbol": "BAC",
     "price": 47.49,
     "chg_1d": -0.0208,
-    "vol_ratio": 1.13,
+    "vol_ratio": 1.14,
     "rsi14": 34.9,
     "vs_ma200": -0.1235,
     "from_52w_high": -0.2635
@@ -1728,7 +1737,7 @@
     "symbol": "IEF",
     "price": 90.39,
     "chg_1d": -0.0002,
-    "vol_ratio": 0.97,
+    "vol_ratio": 0.98,
     "rsi14": 43.1,
     "vs_ma200": -0.0171,
     "from_52w_high": -0.0495
@@ -1755,7 +1764,7 @@
     "symbol": "HYG",
     "price": 76.33,
     "chg_1d": 0.0,
-    "vol_ratio": 0.64,
+    "vol_ratio": 0.65,
     "rsi14": 39.9,
     "vs_ma200": -0.0143,
     "from_52w_high": -0.0304
@@ -1764,7 +1773,7 @@
     "symbol": "FXI",
     "price": 31.23,
     "chg_1d": -0.0167,
-    "vol_ratio": 0.83,
+    "vol_ratio": 0.84,
     "rsi14": 34.0,
     "vs_ma200": -0.1031,
     "from_52w_high": -0.2284
@@ -1795,6 +1804,7 @@
   "CRM": "出来高異常",
   "IBM": "出来高異常",
   "COIN": "出来高異常",
+  "SNDK": "大幅高",
   "FTNT": "大幅高",
   "NXPI": "大幅高",
   "CPRT": "大幅安",
@@ -1807,12 +1817,542 @@
  },
  "news": [
   {
-   "symbol": "BIIB",
-   "title": "One Of Biogen's Lupus Studies Missed Its Mark. So, Why Did Shares Fly 19%?",
-   "summary": "Biogen stock surged early Thursday despite mixed test results for its experimental lupus treatment, litifilimab.",
+   "symbol": "SNDK",
+   "title": "OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall",
+   "summary": "OpenAI revenue reportedly is stalling, below the AI startup's internal targets, reviving concerns about artificial intelligence demand.",
    "publisher": "Investor's Business Daily",
-   "published_at": "2026-12-03T21:10:04+00:00",
-   "url": "https://www.investors.com/news/technology/biogen-stock-lupus-treatment/?src=A00220&yptr=yahoo",
+   "published_at": "2026-12-04T10:47:44+00:00",
+   "url": "https://www.investors.com/news/technology/openai-revenue-stalling-wsj-report-revives-ai-fears/?src=A00220&yptr=yahoo",
+   "scope": "stock",
+   "topic": "大幅高"
+  },
+  {
+   "symbol": "AMD",
+   "title": "Global AI chip stocks fall on report OpenAI revenue missed internal target",
+   "summary": "Investing.com -- Global AI chip stocks fell on Friday after the Wall Street Journal reported that OpenAI’s annualised revenue has stalled at about $50 billion, nearly 20% below its internal target, deepening doubts over whether the biggest buyer of AI computing can fund its spending plans.",
+   "publisher": "Investing.com",
+   "published_at": "2026-12-04T10:42:10+00:00",
+   "url": "https://finance.yahoo.com/technology/ai/articles/global-ai-chip-stocks-fall-104210466.html",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "CRWD",
+   "title": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
+   "summary": "Tech futures tumble as OpenAI news hits AI stocks after Anthropic and cybersecurity stocks soared. The jobs report looms.",
+   "publisher": "Investor's Business Daily",
+   "published_at": "2026-12-04T10:38:23+00:00",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-ceo-jensen-huang-crowdstrike-palo-alto-anthropic-jobs-report/?src=A00220&yptr=yahoo",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "AMD",
+   "title": "Wall St futures retreat as OpenAI report rekindles AI concerns",
+   "summary": "Dec 4 (Reuters) - Nasdaq 100 futures dropped more than 2% on Friday as doubts about the strength of the AI trade resurfaced, pushing investors to the sidelines ahead of a November jobs report that",
+   "publisher": "Reuters",
+   "published_at": "2026-12-04T10:37:40+00:00",
+   "url": "https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "COIN",
+   "title": "1 Top Cryptocurrency to Buy Before January 2027",
+   "summary": "If Bitcoin has truly bottomed, then the time to buy is now.",
+   "publisher": "Motley Fool",
+   "published_at": "2026-12-04T10:20:02+00:00",
+   "url": "https://www.fool.com/investing/2026/12/04/1-top-cryptocurrency-to-buy-before-january-2027/",
+   "scope": "stock",
+   "topic": "出来高異常"
+  },
+  {
+   "symbol": "COIN",
+   "title": "'Code red': Coinbase CEO sounds the alarm as bitcoin's collapse deepens",
+   "summary": "The panic in bitcoin continues.",
+   "publisher": "Yahoo Finance",
+   "published_at": "2026-12-04T10:08:24+00:00",
+   "url": "https://finance.yahoo.com/markets/crypto/article/code-red-coinbase-ceo-sounds-the-alarm-as-bitcoins-collapse-deepens-100824267.html",
+   "scope": "stock",
+   "topic": "出来高異常"
+  },
+  {
+   "symbol": "FFIV",
+   "title": "F5 (FFIV) Soars 18.1%: Is Further Upside Left in the Stock?",
+   "summary": "F5 (FFIV) witnessed a jump in share price last session on above-average trading volume. The latest trend in earnings estimate revisions for the stock doesn't suggest further strength down the road.",
+   "publisher": "Zacks",
+   "published_at": "2026-12-04T09:44:00+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/f5-ffiv-soars-18-1-094400211.html",
+   "scope": "stock",
+   "topic": "出来高異常"
+  },
+  {
+   "symbol": "CRM",
+   "title": "Jensen Huang’s Grilling By Congress, AI Encryption Warning And Salesforce Results Kept Investors Busy",
+   "summary": "Huang told lawmakers that it’s hard for Nvidia to determine with accuracy where its AI chips end up due to the long customer chain, although he vowed to tighten controls.",
+   "publisher": "Stocktwits",
+   "published_at": "2026-12-04T09:42:08+00:00",
+   "url": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-s-grilling-by-congress-ai-encryption-warning-and-salesforce-results-kept-investors-busy/cN54r5LR9rn",
+   "scope": "stock",
+   "topic": "出来高異常"
+  },
+  {
+   "symbol": "TXN",
+   "title": "Best Income Stocks to Buy for December 4th",
+   "summary": "HMN, TXN and INGM made it to the Zacks Rank #1 (Strong Buy) income stocks list on December 4, 2026.",
+   "publisher": "Zacks",
+   "published_at": "2026-12-04T09:29:00+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/best-income-stocks-buy-december-092900627.html",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "MRNA",
+   "title": "Why Is Everyone Talking About Moderna Stock?",
+   "summary": "This biotech stock has gained more than 700% this year.",
+   "publisher": "Motley Fool",
+   "published_at": "2026-12-04T09:22:02+00:00",
+   "url": "https://www.fool.com/investing/2026/12/04/why-is-everyone-talking-about-moderna-stock/",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "DELL",
+   "title": "Nvidia Export Rules Could Lift Dell Stock And Other AI Data Center Picks",
+   "summary": "AI data centers are suddenly in the political spotlight, with US and Singapore regulators probing alleged Nvidia chip smuggling and tightening export rules that could reshape where computing power gets built. That kind of disruption can punish some stocks while opening doors for others. This piece looks at three companies exposed to the same headlines as Nvidia and explains why their AI infrastructure stories might deserve a closer look today. The stocks covered below are just a small sample,...",
+   "publisher": "Simply Wall St.",
+   "published_at": "2026-12-04T09:13:42+00:00",
+   "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-export-rules-could-lift-091342724.html",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "AMD",
+   "title": "Stock market today: Dow, S&P 500, Nasdaq fall as OpenAI report revives AI fears, with jobs report on deck",
+   "summary": "Fears over artificial intelligence flared following an OpenAI (OPAI.PVT) report, while investors awaited November jobs data.",
+   "publisher": "Yahoo Finance",
+   "published_at": "2026-12-04T09:04:32+00:00",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "COIN",
+   "title": "Cathie Wood Just Bought $13 Million of Circle Internet Across 2 ARK Funds",
+   "summary": "Key TakeawaysCathie Wood’s ARK Invest bought 285,752 shares of Circle Internet Group across two ETFs on Thursday, worth about $13 million at that day’s close. Coinbase, which ARK also bought on Thursday, took about $1.",
+   "publisher": "TIKR",
+   "published_at": "2026-12-04T08:46:43+00:00",
+   "url": "https://www.tikr.com/blog/cathie-wood-just-bought-13-million-of-circle-internet-across-2-ark-funds?ref=yahoofinance&tlnk=yf-261204-v4r3fg4r",
+   "scope": "stock",
+   "topic": "出来高異常"
+  },
+  {
+   "symbol": "DELL",
+   "title": "New Strong Buy Stocks for December 4th",
+   "summary": "DELL, HMN, TXN, XPO and INGM have been added to the Zacks Rank #1 (Strong Buy) List on December 4, 2026.",
+   "publisher": "Zacks",
+   "published_at": "2026-12-04T08:43:00+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/strong-buy-stocks-december-4th-084300331.html",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "FFIV",
+   "title": "SailPoint, Inc.  (SAIL) Soars 17.7%: Is Further Upside Left in the Stock?",
+   "summary": "SailPoint, Inc. (SAIL) witnessed a jump in share price last session on above-average trading volume. The latest trend in earnings estimate revisions for the stock doesn't suggest further strength down the road.",
+   "publisher": "Zacks",
+   "published_at": "2026-12-04T07:55:00+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sailpoint-inc-sail-soars-17-075500766.html",
+   "scope": "stock",
+   "topic": "出来高異常"
+  },
+  {
+   "symbol": "CRWD",
+   "title": "The Zacks Analyst Blog Highlights Salesforce, Cisco, CrowdStrike, Taiwan Semiconductor, MongoDB and Zscaler",
+   "summary": "CRM, CSCO, CRWD, TSM and MDB offer big data exposure, backed by AI demand, strong guidance, expanding platforms and improving earnings prospects.",
+   "publisher": "Zacks",
+   "published_at": "2026-12-04T07:46:00+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-salesforce-074600231.html",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "FTNT",
+   "title": "Fortinet (FTNT) Stock Looks Fully Priced On Future Cash Flow",
+   "summary": "Fortinet has delivered a powerful run in recent years, and the share price now embeds a lot of faith in the security specialist's ability to keep producing strong cash flows. With investors focused on cash generation rather than just headline growth, the key question is whether those cash flows are sufficient to support today's valuation. Over the past 3 years the stock has returned 220.7%, which puts a lot of past optimism into the price and makes the cash flow story critical to...",
+   "publisher": "Simply Wall St.",
+   "published_at": "2026-12-04T07:16:25+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/fortinet-ftnt-stock-looks-fully-071625809.html",
+   "scope": "stock",
+   "topic": "大幅高"
+  },
+  {
+   "symbol": "DXCM",
+   "title": "Millions Manage Diabetes With DexCom—Why Is Wall Street Ignoring It?",
+   "summary": "Investing.com and Yahoo Finance LLC may earn commission or revenue on some items through the links below.",
+   "publisher": "Investing.com",
+   "published_at": "2026-12-04T07:15:47+00:00",
+   "url": "https://finance.yahoo.com/healthcare/articles/millions-manage-diabetes-dexcom-why-071547091.html",
+   "scope": "stock",
+   "topic": "出来高異常"
+  },
+  {
+   "symbol": "FTNT",
+   "title": "Fortinet Sees AI Security Demand Grow as Supply Lead Times Lengthen",
+   "summary": "Fortinet (NASDAQ:FTNT) executives said demand for network security remains strong as customers modernize their infrastructure and respond to artificial intelligence-related threats, although longer supply lead times have begun to affect the company. Speaking at a UBS fireside chat, Chief Financial",
+   "publisher": "MarketBeat",
+   "published_at": "2026-12-04T07:12:17+00:00",
+   "url": "https://www.marketbeat.com/instant-alerts/event-fortinet-sees-ai-security-demand-grow-as-supply-lead-times-lengthen-2026-12-04/?utm_source=yahoofinance&utm_medium=yahoofinance",
+   "scope": "stock",
+   "topic": "大幅高"
+  },
+  {
+   "symbol": "APA",
+   "title": "Zacks.com featured highlights include Kohl's, APA, ConocoPhillips and GigaCloud",
+   "summary": "KSS, APA, COP and GCT trade near 52-week highs, with earnings growth, stronger cash flows and strategic initiatives supporting further upside potential.",
+   "publisher": "Zacks",
+   "published_at": "2026-12-04T06:26:00+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-kohls-062600841.html",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "BIIB",
+   "title": "Biogen Sees Path to Lupus Drug Filing After Phase 3 Skin Disease Win, SLE Setback",
+   "summary": "Biogen (NASDAQ:BIIB) said its experimental drug litifilimab met its primary and key secondary goals in a Phase 3 study of cutaneous lupus erythematosus, or CLE, while results in systemic lupus erythematosus, or SLE, fell short of the company’s expectations. Speaking at the Piper Sandler Healthcare",
+   "publisher": "MarketBeat",
+   "published_at": "2026-12-04T06:12:16+00:00",
+   "url": "https://www.marketbeat.com/instant-alerts/event-biogen-sees-path-to-lupus-drug-filing-after-phase-3-skin-disease-win-sle-setback-2026-12-04/?utm_source=yahoofinance&utm_medium=yahoofinance",
+   "scope": "stock",
+   "topic": "出来高異常"
+  },
+  {
+   "symbol": "CRWD",
+   "title": "Cathie Wood's ARK Invest Buys Stake In CRCL, COIN Stocks Amid Crypto Selloff, Offloads Technology Stocks For A Second Day",
+   "summary": "Cathie Wood’s ARK Investment Management shored up its positions in Circle Internet Group and Coinbase Global stocks, while selling shares in CrowdStrike Holdings, Palantir Technologies, and Cloudflare, among other technology names.",
+   "publisher": "Stocktwits",
+   "published_at": "2026-12-04T05:33:01+00:00",
+   "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-buys-stake-in-crcl-coin-stocks-amid-crypto-selloff-offloads-technology-stocks-for-a-second-day/cN54ZKnR9rQ",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "VLO",
+   "title": "MP Materials Sees Robotics Demand Grow as China Export Curbs Drive Magnet Supply Concerns",
+   "summary": "MP Materials (NYSE:MP) is seeing growing interest from robotics and other technology customers seeking rare earth magnets outside China, Chief Financial Officer Ryan Corbett said during a fireside chat with Deutsche Bank analyst Corinne Blanchard. Corbett said the company’s vertically integrated su",
+   "publisher": "MarketBeat",
+   "published_at": "2026-12-04T05:12:29+00:00",
+   "url": "https://www.marketbeat.com/instant-alerts/event-mp-materials-sees-robotics-demand-grow-as-china-export-curbs-drive-magnet-supply-concerns-2026-12-03/?utm_source=yahoofinance&utm_medium=yahoofinance",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "CRM",
+   "title": "3 US Industrial Stocks Built for the AI Infrastructure Shift",
+   "summary": "AI-heavy tech stocks are under pressure as regulators probe Nvidia, Salesforce cools the mood with softer guidance, and higher yields squeeze lofty valuations. Attention is drifting toward businesses tied to real-world infrastructure, cash flows, and balance sheets instead of hype. This article walks through three US industrial stocks exposed to the same AI and onshoring story and shows how each could either benefit from or struggle with this reset. The three stocks below are only a starting...",
+   "publisher": "Simply Wall St.",
+   "published_at": "2026-12-04T04:35:02+00:00",
+   "url": "https://finance.yahoo.com/technology/ai/articles/3-us-industrial-stocks-built-043502532.html",
+   "scope": "stock",
+   "topic": "出来高異常"
+  },
+  {
+   "symbol": "SNDK",
+   "title": "NIO’s CEO Says Its Cars Sell for “15% Higher” Than Mercedes in China. The Stock Fell Anyway",
+   "summary": "Key TakeawaysNIO shares fell 7% on Dec. 1 after it guided fourth-quarter deliveries of 101,000 to 104,000, down 17% to 19% from a year earlier.",
+   "publisher": "TIKR",
+   "published_at": "2026-12-04T04:26:08+00:00",
+   "url": "https://www.tikr.com/blog/nios-ceo-says-its-cars-sell-for-15-higher-than-mercedes-in-china-the-stock-fell-anyway?ref=yahoofinance&tlnk=yf-261204-xp964cm2",
+   "scope": "stock",
+   "topic": "大幅高"
+  },
+  {
+   "symbol": "HPE",
+   "title": "5 Best Stocks to Buy for 2027 According to Billionaire Singer",
+   "summary": "Elliott Investment Management’s November 16 filing offers a fresh look at the businesses billionaire Paul Singer is backing as investors turn toward 2027. Singer founded the firm in 1977 after earning a law degree from Harvard. He remains its president, co-chief executive and co-chief investment officer. Elliott reported approximately $80.3 billion in assets under management. […]",
+   "publisher": "Insider Monkey",
+   "published_at": "2026-12-04T03:40:41+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-stocks-buy-2027-034041586.html",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "IBM",
+   "title": "IBM Shares Rip As Tech Giants Back Post-Quantum Security Acceleration: Analyst Calls It A ‘Real Moment For IBM’",
+   "summary": "Earlier this year, IBM committed $10 billion to advance quantum computing technology and its edge in the space is seen as a competitive advantage.",
+   "publisher": "Stocktwits",
+   "published_at": "2026-12-04T03:21:21+00:00",
+   "url": "https://stocktwits.com/news-articles/markets/equity/ibm-shares-rip-as-tech-giants-back-post-quantum-security-acceleration-analyst-calls-it-a-real-moment-for-ibm/cN541CbR9AC",
+   "scope": "stock",
+   "topic": "出来高異常"
+  },
+  {
+   "symbol": "SPG",
+   "title": "Simon Property Group (SPG) Stock Sees Modest Fair Value Lift As Analysts Split On Rates",
+   "summary": "Price targets for Simon Property Group are being reset, with some bullish analysts lifting their views into the low to mid US$230s and a few reaching up to US$260, while more cautious voices keep their targets closer to the low US$200s. These shifts reflect a split between optimism around rent driven growth on one side and concern about higher for longer rates and their implications for funds from operations and valuation on the other. As you read on, you will see how these moving targets...",
+   "publisher": "Simply Wall St.",
+   "published_at": "2026-12-04T03:12:21+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/simon-property-group-spg-stock-031221571.html",
+   "scope": "stock",
+   "topic": "保有中"
+  },
+  {
+   "symbol": "DXCM",
+   "title": "Why Investors Are Suddenly Dumping DexCom (DXCM)",
+   "summary": "DexCom Inc. (NASDAQ:DXCM) is one of the 10 Stocks Having a Terrible Time on Wall Street. DexCom fell by 15.92 percent on Thursday to end at $71.54 apiece following a proposal from the Centers for Medicare and Medicaid Services (CMS) that would have expanded coverage of patients using glucose monitors, but would, in turn, reduce […]",
+   "publisher": "Insider Monkey",
+   "published_at": "2026-12-04T02:43:11+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-investors-suddenly-dumping-dexcom-024311381.html",
+   "scope": "stock",
+   "topic": "出来高異常"
+  },
+  {
+   "symbol": "HRL",
+   "title": "Why Hormel Foods (HRL) Is Falling Out of Favor Despite Swing to Profits",
+   "summary": "Hormel Foods Corp. (NYSE:HRL) is one of the 10 Stocks Having a Terrible Time on Wall Street. Shares of Hormel Foods fell to its lowest price in more than a decade, as investor sentiment was dampened by a subdued earnings outlook for fiscal year 2027. In intraday trading, the stock dropped to its lowest price […]",
+   "publisher": "Insider Monkey",
+   "published_at": "2026-12-04T02:37:05+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-hormel-foods-hrl-falling-023705989.html",
+   "scope": "stock",
+   "topic": "出来高異常"
+  },
+  {
+   "symbol": "CRM",
+   "title": "Salesforce Just Dropped 11% After Earnings. Is It Time to Sell, or Load Up?",
+   "summary": "Key TakeawaysSalesforce (CRM) stock fell approximately 11% in after-hours trading on December 2 despite reporting double-digit revenue growth. Third-quarter revenue increased 13% to $11.",
+   "publisher": "TIKR",
+   "published_at": "2026-12-04T01:42:59+00:00",
+   "url": "https://www.tikr.com/blog/salesforce-just-dropped-11-after-earnings-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261203-jqr7m24m",
+   "scope": "stock",
+   "topic": "出来高異常"
+  },
+  {
+   "symbol": "CRWD",
+   "title": "NSA and Big Tech sound alarm over AI threat to encryption",
+   "summary": "WASHINGTON, Dec 3 (Reuters) - A coalition of US tech companies made an extraordinary late-night call for organizations to urgently adopt an advanced form of encryption \"as soon as possible,\" with one executive warning, \"Do not ignore this.\" OpenAI, Anthropic, Apple, Alphabet's Google, Oracle and Cloudflare said in near-identical messages on Wednesday that they were members of the ‌group urging organizations to adopt post-quantum cryptography, a standard meant to resist potential efforts to deco",
+   "publisher": "Reuters",
+   "published_at": "2026-12-04T01:16:15+00:00",
+   "url": "https://finance.yahoo.com/news/us-tech-companies-tell-organizations-052829924.html",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "SPG",
+   "title": "Simon Property Group (SPG) Stock Could Be A Bargain Based On Cash Flow",
+   "summary": "Simon Property Group has more than doubled shareholders' money over the past three years, which puts fresh focus on a simple question for anyone looking at the REIT today. Are the current cash flows and the ones investors expect over time enough to justify where the stock now trades? The share price is up 100.4% over three years, which means a lot of future rent and fee income is already being treated as highly valuable by the market. Plans to expand Desert Hills Premium Outlets to more than...",
+   "publisher": "Simply Wall St.",
+   "published_at": "2026-12-04T01:11:14+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/simon-property-group-spg-stock-011114437.html",
+   "scope": "stock",
+   "topic": "保有中"
+  },
+  {
+   "symbol": "HRL",
+   "title": "Why Hormel Stock Tanked by Almost 12% Today",
+   "summary": "It missed on both the top and bottom lines in its last quarter of fiscal 2026.",
+   "publisher": "Motley Fool",
+   "published_at": "2026-12-04T00:47:21+00:00",
+   "url": "https://www.fool.com/investing/2026/12/03/why-hormel-stock-tanked-by-almost-12-today/",
+   "scope": "stock",
+   "topic": "出来高異常"
+  },
+  {
+   "symbol": "BIIB",
+   "title": "Biogen Stock Gets FDA Breakthrough Tag After Lupus Trial Success",
+   "summary": "Biogen reported that litifilimab met the primary endpoint with high statistical significance in the Phase 3 AMETHYST trial for cutaneous lupus erythematosus, with the FDA granting Breakthrough Therapy Designation for this indication. Two systemic lupus studies did not reach their main goals but maintained a consistent safety profile. The mixed lupus data places litifilimab as a potential new pillar in Biogen's immunology portfolio focused on dermatology, even as systemic lupus opportunities...",
+   "publisher": "Simply Wall St.",
+   "published_at": "2026-12-04T00:20:22+00:00",
+   "url": "https://finance.yahoo.com/healthcare/articles/biogen-stock-gets-fda-breakthrough-002022468.html",
+   "scope": "stock",
+   "topic": "出来高異常"
+  },
+  {
+   "symbol": "DELL",
+   "title": "Dell Technologies Sees $60 Billion in AI Orders as Supply Crunch Looms in 2027",
+   "summary": "Dell Technologies (NYSE:DELL) is seeing strong demand for AI infrastructure and traditional servers, with supply constraints expected to widen in calendar 2027, Vice Chairman and Chief Operating Officer Jeff Clarke said at the UBS Global Tech Conference. Clarke said Dell booked $60 billion in AI or",
+   "publisher": "MarketBeat",
+   "published_at": "2026-12-04T00:14:28+00:00",
+   "url": "https://www.marketbeat.com/instant-alerts/event-dell-technologies-sees-60-billion-in-ai-orders-as-supply-crunch-looms-in-2027-2026-12-03/?utm_source=yahoofinance&utm_medium=yahoofinance",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "APP",
+   "title": "ServiceTitan Q3 Earnings Call Highlights",
+   "summary": "ServiceTitan (NASDAQ:TTAN) reported 19% revenue growth in its fiscal third quarter and raised its year-end target for locations enrolled in Max, its AI product for contractors, after what executives described as strong customer demand. The company posted revenue of $296 million, while free cash flo",
+   "publisher": "MarketBeat",
+   "published_at": "2026-12-04T00:14:28+00:00",
+   "url": "https://www.marketbeat.com/instant-alerts/transcript-servicetitan-q3-earnings-call-highlights-2026-12-03/?utm_source=yahoofinance&utm_medium=yahoofinance",
+   "scope": "stock",
+   "topic": "大幅安"
+  },
+  {
+   "symbol": "BIIB",
+   "title": "Biogen’s Skin Lupus Drug Succeeds in Late-Stage Trial",
+   "summary": "Biogen shares jumped 19% Thursday after the company said its experimental drug succeeded in a late-stage trial in a type of lupus that affects only the skin, offsetting failures in two other studies in a different type of the disease.",
+   "publisher": "The Wall Street Journal",
+   "published_at": "2026-12-03T23:32:20+00:00",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/biogen-s-skin-lupus-drug-succeeds-in-late-stage-trial-EKtaLYhODesWdIFRBXGW?siteid=yhoof2&yptr=yahoo",
+   "scope": "stock",
+   "topic": "出来高異常"
+  },
+  {
+   "symbol": "PANW",
+   "title": "Stocks to Watch Recap: Strategy, Coinbase, Nvidia, Palo Alto",
+   "summary": "↘️ Nvidia (NVDA): CEO Jensen Huang returned to Congress for a public hearing.",
+   "publisher": "The Wall Street Journal",
+   "published_at": "2026-12-03T23:20:40+00:00",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/stocks-to-watch-nvidia-strategy-palo-alto-v5wKPENh4o85mt3a71mB?siteid=yhoof2&yptr=yahoo",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "SNDK",
+   "title": "5 Undervalued Stocks With Massive Upside Potential Right Now",
+   "summary": "Investors have been re-evaluating valuations across the board in the wake of a sharp pullback in a number of AI-related shares. A recent Reuters report noted that investors were moving away from the AI tech stocks and into value shares as concerns about inflation and the prospect of further rate hikes mounted. The report pointed […]",
+   "publisher": "Insider Monkey",
+   "published_at": "2026-12-03T23:00:31+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/5-undervalued-stocks-massive-upside-230031036.html",
+   "scope": "stock",
+   "topic": "大幅高"
+  },
+  {
+   "symbol": "APP",
+   "title": "AppLovin Is Still Down 39% in a Year. With “Every Mobile Gaming Company Live,” Is It Time to Load Up?",
+   "summary": "Key TakeawaysAppLovin stock is down 39% in the past year, and nearly all of the drop came between June and its October low on a weak e-commerce data point, a second-quarter revenue shortfall and Roblox’s slump in daily users. A record third quarter and a fourth-quarter guide above estimates showed AppLovin’s gaming ad models are still improving, and Unity’s 126% ad-platform growth showed game makers are still spending.",
+   "publisher": "TIKR",
+   "published_at": "2026-12-03T22:59:23+00:00",
+   "url": "https://www.tikr.com/blog/applovin-is-still-down-39-in-a-year-with-every-mobile-gaming-company-live-is-it-time-to-load-up?ref=yahoofinance&tlnk=yf-261203-g3q3rmw7",
+   "scope": "stock",
+   "topic": "大幅安"
+  },
+  {
+   "symbol": "DXCM",
+   "title": "A \"Yes\" From Medicare Cost Dexcom More Than 15%. Read The Fine Print.",
+   "summary": "Dexcom fell more than 15% after Medicare proposed expanding coverage of its glucose-tracking systems. The fine print explains why.",
+   "publisher": "Motley Fool",
+   "published_at": "2026-12-03T22:47:02+00:00",
+   "url": "https://www.fool.com/investing/2026/12/03/a-yes-from-medicare-cost-dexcom-more-than-15-read-the-fine-print/",
+   "scope": "stock",
+   "topic": "出来高異常"
+  },
+  {
+   "symbol": "MRNA",
+   "title": "Moderna Has Ripped 734% in 2026. Is It Too Late to Buy Before Its Kidney Cancer Data?",
+   "summary": "Key TakeawaysModerna stock is up 734% in 2026, mostly on Aug. 19, when its Phase 3 melanoma vaccine trial with Merck met its main goals.",
+   "publisher": "TIKR",
+   "published_at": "2026-12-03T22:35:37+00:00",
+   "url": "https://www.tikr.com/blog/moderna-has-ripped-734-in-2026-is-it-too-late-to-buy-before-its-kidney-cancer-data?ref=yahoofinance&tlnk=yf-261203-fvpj594v",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "PANW",
+   "title": "I Identified 7 Cybersecurity Stocks in September. The NSA Just Changed the Investment Thesis",
+   "summary": "A federal advisory and a coalition of tech giants just rewrote the cybersecurity playbook, and the stocks I trusted most in September are not the ones winning. One profitable laggard may now hold the better setup.",
+   "publisher": "24/7 Wall St.",
+   "published_at": "2026-12-03T22:34:42+00:00",
+   "url": "https://247wallst.com/investing/2026/12/03/i-identified-7-cybersecurity-stocks-in-september-the-nsa-just-changed-the-investment-thesis/",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "TXN",
+   "title": "Nvidia admits its chips reach China: What that costs shareholders",
+   "summary": "Jensen Huang said something on Capitol Hill today that hits Nvidia's business directly: for the first time, he publicly admitted computers loaded with Nvidia chips are being smuggled into China. Deirdre Bosa explains why that admission means Washington is about to make tracking those chips Nvidia's job, and why the $10 billion in sales billed to Singapore in a single quarter, a line Nvidia quietly stopped reporting, is now the number to watch.",
+   "publisher": "Yahoo Finance Video",
+   "published_at": "2026-12-03T22:13:02+00:00",
+   "url": "https://finance.yahoo.com/video/nvidia-admits-its-chips-reach-china-what-that-costs-shareholders-221302172.html",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "FFIV",
+   "title": "Nvidia, Palo Alto, Strategy, Quantinuum, Salesforce, Anthropic, and More Stocks That Explain Today’s Market",
+   "summary": "Nvidia CEO Jensen Huang testifies before Congress and cybersecurity stocks soar on an encryption technology warning.",
+   "publisher": "Barrons.com",
+   "published_at": "2026-12-03T22:13:00+00:00",
+   "url": "https://www.barrons.com/articles/stock-movers-0e348fdd?siteid=yhoof2&yptr=yahoo",
+   "scope": "stock",
+   "topic": "出来高異常"
+  },
+  {
+   "symbol": "HRL",
+   "title": "Hormel Foods Corporation Q4 2026 Earnings Call Summary",
+   "summary": "Moby summary of Hormel Foods Corporation's Q4 2026 earnings call",
+   "publisher": "Moby",
+   "published_at": "2026-12-03T22:03:59+00:00",
+   "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-hormel-foods-corporation-q4-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss",
+   "scope": "stock",
+   "topic": "出来高異常"
+  },
+  {
+   "symbol": "DELL",
+   "title": "Jensen Huang’s Senate Hearing Shows Nvidia’s Woes Are Far From Over",
+   "summary": "While Jensen Huang is back in charge at Nvidia, Thursday’s hearing indicates the chip maker faces a continued firestorm in Washington.",
+   "publisher": "Barrons.com",
+   "published_at": "2026-12-03T21:49:00+00:00",
+   "url": "https://www.barrons.com/articles/jensen-huang-senate-hearing-nvidia-stock-49cfae9a?siteid=yhoof2&yptr=yahoo",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "BIIB",
+   "title": "Stock Market Today: Dow Slips, Nasdaq Holds Its Winnings; Encryption Fears Spread To Big Banks (Live Coverage)",
+   "summary": "Futures tumbled while bitcoin dived on new encryption fears, but cybersecurity stocks soared. Nvidia CEO Jensen Huang faces a Senate hearing.",
+   "publisher": "Investor's Business Daily",
+   "published_at": "2026-12-03T21:42:24+00:00",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-bitcoin-dives-cybersecurity-nvidia-jensen-huang-senate-hearing/?src=A00220&yptr=yahoo",
+   "scope": "stock",
+   "topic": "出来高異常"
+  },
+  {
+   "symbol": "TXN",
+   "title": "NVDA, MU: Why BofA Sees No Slowdown in Chip Demand",
+   "summary": "Bank of America (BofA) analyst Vivek Arya sees no sign of a slowdown in the chip industry. In a recent note, the 5-star analyst said strong demand and large buyback plans will continue to support semiconductor stocks. He cited roughly $290 billion in combined buyback authorizations from Nvidia (NVDA), Micron (MU), and Lam Research (LRCX). He also pointed to steady demand at KLA (KLAC) and Texas Instruments (TXN). However, he said industry concerns are more focused on 2028, when infrastructure li",
+   "publisher": "TipRanks",
+   "published_at": "2026-12-03T21:36:33+00:00",
+   "url": "https://finance.yahoo.com/technology/articles/nvda-mu-why-bofa-sees-213633608.html",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "CAH",
+   "title": "Top Analyst Reports for Eli Lilly, Mastercard & Marvell",
+   "summary": "Eli Lilly, Mastercard and Marvell outpace their industries as GLP-1 drug demand, digital payment adoption and AI infrastructure fuel their growth prospects.",
+   "publisher": "Zacks",
+   "published_at": "2026-12-03T21:26:00+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-eli-lilly-212600169.html",
+   "scope": "stock",
+   "topic": "保有中"
+  },
+  {
+   "symbol": "MPC",
+   "title": "Did Earnings Beat Just Shift Marathon Petroleum's (MPC) Investment Narrative?",
+   "summary": "Marathon Petroleum reported strong third quarter 2026 results, including adjusted earnings of $26.93 per share, net income of $7.4b, and 100% crude capacity utilization, supported by firm refining margins and favorable crack spreads. The business paired these operating results with capital moves that matter for holders, announcing an incremental $5b share repurchase authorization, a 10% dividend increase, and plans to sell its St. Paul Park and Mandan refineries to refocus on Gulf Coast...",
+   "publisher": "Simply Wall St.",
+   "published_at": "2026-12-03T21:14:34+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/did-earnings-beat-just-shift-211434758.html",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "NXPI",
+   "title": "NXP Semiconductors Sees Backlog Grow, Targets $2 Billion in Software-Defined Vehicle Revenue",
+   "summary": "NXP Semiconductors (NASDAQ:NXPI) is seeing strong demand across its automotive and industrial businesses, with a growing backlog and longer lead times, executives said during a discussion hosted by UBS. CEO Rafael Sotomayor said the company had guided for a quarter of approximately 18% year-over-ye",
+   "publisher": "MarketBeat",
+   "published_at": "2026-12-03T21:12:27+00:00",
+   "url": "https://www.marketbeat.com/instant-alerts/event-nxp-semiconductors-sees-backlog-grow-targets-2-billion-in-software-defined-vehicle-revenue-2026-12-03/?utm_source=yahoofinance&utm_medium=yahoofinance",
+   "scope": "stock",
+   "topic": "大幅高"
+  },
+  {
+   "symbol": "DXCM",
+   "title": "Abbott, Dexcom Collapse. Medicare Recommends CGM Coverage — For Some.",
+   "summary": "Dexcom and Abbott stocks collapsed Thursday after Medicare proposed covering CGMs for some type 2 diabetes patients — but not all.",
+   "publisher": "Investor's Business Daily",
+   "published_at": "2026-12-03T21:11:01+00:00",
+   "url": "https://www.investors.com/news/technology/abbott-stock-dexcom-stock-cgm-medicare-type-2-diabetes/?src=A00220&yptr=yahoo",
    "scope": "stock",
    "topic": "出来高異常"
   },
@@ -1827,22 +2367,12 @@
    "topic": "大幅安"
   },
   {
-   "symbol": "AMD",
-   "title": "Wall Street ends mixed after US senators grill Nvidia CEO",
-   "summary": "By Noel Randewich and Shashwat Chauhan Dec 3 (Reuters) - US stocks ended mixed on Thursday, as cybersecurity shares rose due to worries about encryption, while Nvidia dipped after CEO Jensen Huang",
-   "publisher": "Reuters",
-   "published_at": "2026-12-03T21:00:30+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "CRWD",
-   "title": "Sector Update: Tech Stocks Rise Late Afternoon",
-   "summary": "Tech stocks were higher late Thursday afternoon, with the State Street Technology Select Sector SPDR",
-   "publisher": "MT Newswires",
-   "published_at": "2026-12-03T20:53:46+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-rise-afternoon-205346436.html",
+   "symbol": "MRNA",
+   "title": "Moderna Stock Went From $29 to $252 in 11 Months. Should You Sell?",
+   "summary": "One melanoma trial lit the fuse, but analysts see a price far above their targets and a kidney cancer readout looming near year-end. Here is what holders should weigh before the next binary event hits.",
+   "publisher": "24/7 Wall St.",
+   "published_at": "2026-12-03T21:02:47+00:00",
+   "url": "https://247wallst.com/investing/2026/12/03/moderna-stock-went-from-29-to-252-in-11-months-should-you-sell/",
    "scope": "stock",
    "topic": "買い候補"
   },
@@ -1853,56 +2383,6 @@
    "publisher": "MT Newswires",
    "published_at": "2026-12-03T20:48:49+00:00",
    "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-softer-afternoon-204849624.html",
-   "scope": "stock",
-   "topic": "出来高異常"
-  },
-  {
-   "symbol": "DELL",
-   "title": "Pentagon Official: “More Than 60% of Tokens” in America Run on Chinese Open Models. That’s Amazon’s Opening",
-   "summary": "Key TakeawaysPentagon official Emil Michael says more than 60% of AI tokens used in America run on Chinese open models, as Amazon releases Ergo, a free American open-weights model. That usage wasn’t going to Anthropic anyway, so Amazon can go after Alibaba’s Qwen without undercutting a partner it backs.",
-   "publisher": "TIKR",
-   "published_at": "2026-12-03T20:34:22+00:00",
-   "url": "https://www.tikr.com/blog/pentagon-official-more-than-60-of-tokens-in-america-run-on-chinese-open-models-thats-amazons-opening?ref=yahoofinance&tlnk=yf-261203-h48xmcxq",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "HRL",
-   "title": "4 High-Yield Dividend Stocks Wall Street Gave Up On That Kept Raising Their Payouts",
-   "summary": "McCormick, Hormel, A.O. Smith, and T. Rowe Price all trail the market, and all keep raising their dividends. Only some of those payouts signal a real comeback, while the rest could be quietly luring retirees into a trap.",
-   "publisher": "24/7 Wall St.",
-   "published_at": "2026-12-03T20:32:11+00:00",
-   "url": "https://247wallst.com/investing/2026/12/03/4-high-yield-dividend-stocks-wall-street-gave-up-on-that-kept-raising-their-payouts/",
-   "scope": "stock",
-   "topic": "出来高異常"
-  },
-  {
-   "symbol": "HRL",
-   "title": "Hormel (HRL) Q4 2026 Earnings Call Transcript",
-   "summary": "Retail weakness contrasted with record Foodservice sales in the latest quarter.",
-   "publisher": "Motley Fool",
-   "published_at": "2026-12-03T20:28:18+00:00",
-   "url": "https://www.fool.com/earnings/call-transcripts/2026/12/03/hormel-hrl-q4-2026-earnings-call-transcript/",
-   "scope": "stock",
-   "topic": "出来高異常"
-  },
-  {
-   "symbol": "CRWD",
-   "title": "Stock Market Today: Dow Slips As Nasdaq Rebounds; Encryption Fears Spread To Big Banks (Live Coverage)",
-   "summary": "Futures tumbled while bitcoin dived on new encryption fears, but cybersecurity stocks soared. Nvidia CEO Jensen Huang faces a Senate hearing.",
-   "publisher": "Investor's Business Daily",
-   "published_at": "2026-12-03T20:23:42+00:00",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-bitcoin-dives-cybersecurity-nvidia-jensen-huang-senate-hearing/?src=A00220&yptr=yahoo",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "COIN",
-   "title": "Coinbase Global (COIN) Warned AI Could Undermine Crypto Encryption",
-   "summary": "On 2 December 2026, US officials warned that advancing artificial intelligence could break current encryption standards protecting crypto platforms such as Coinbase Global (NasdaqGS:COIN). The National Security Agency and other agencies flagged risks to public key cryptography that underpins blockchain wallets, exchanges and custody services. Following the warnings, crypto markets saw a sharp selloff as traders questioned the robustness of existing security assumptions around digital...",
-   "publisher": "Simply Wall St.",
-   "published_at": "2026-12-03T20:17:56+00:00",
-   "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-global-coin-warned-ai-201756512.html",
    "scope": "stock",
    "topic": "出来高異常"
   },
@@ -1935,496 +2415,96 @@
    "url": "https://www.barrons.com/articles/sell-moderna-stock-deutsche-bank-rating-0d58fa7c?siteid=yhoof2&yptr=yahoo",
    "scope": "stock",
    "topic": "買い候補"
-  },
-  {
-   "symbol": "HPE",
-   "title": "AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues",
-   "summary": "Advanced Micro Devices has been on a powerful multi year run in the market, and the question now is whether the cash the business can produce really lines up with where the stock trades today. Over the past 3 years, AMD has delivered a share price gain of about 292%, which puts a lot of faith in the company’s future cash generation under the microscope. Fresh partnerships around AI hardware and infrastructure, from collaborations with OpenAI and HPE to design wins in areas like autonomous...",
-   "publisher": "Simply Wall St.",
-   "published_at": "2026-12-03T19:08:25+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/amd-amd-stock-could-trade-190825157.html",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "MRNA",
-   "title": "Could You Have Seen Moderna's $24-To-$253 Run Coming?",
-   "summary": "If you had bought Moderna stock at about $24 on December 1, 2025, you would have held shares worth about $253 at the close on Wednesday, December 2, 2026. That is a gain of about 950%, against about 10% for the S&P 500 over the same dates. The run came from a vaccine business that went back to growth on much lower costs, and from a cancer vaccine result. The first was readable before the run, the second was not, and today's price asks you to believe in both.",
-   "publisher": "Trefis",
-   "published_at": "2026-12-03T19:01:41+00:00",
-   "url": "https://www.trefis.com/stock/mrna/articles/631061/could-you-have-seen-moderna-s-24-to-253-run-coming/2026-12-03",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "FTNT",
-   "title": "Cloudflare and Cyber Stocks Could Win Big From Their Own Encryption Warnings",
-   "summary": "Cloudflare stock, CrowdStrike, Palo Alto and other cybersecurity companies surge after a warning by the NSA over encryption standards.",
-   "publisher": "Barrons.com",
-   "published_at": "2026-12-03T19:01:00+00:00",
-   "url": "https://www.barrons.com/articles/cloudflare-stock-price-crowdstrike-palo-alto-b10d8d6e?siteid=yhoof2&yptr=yahoo",
-   "scope": "stock",
-   "topic": "大幅高"
-  },
-  {
-   "symbol": "AMD",
-   "title": "Key takeaways from Nvidia CEO Jensen Huang's day on Capitol Hill",
-   "summary": "Following Nvidia (NVDA) CEO Jensen Huang's three-and-a-half-hour Senate Banking Committee hearing, the Yahoo Finance team hits the set to share their main takeaways.\n\nThe panel includes Yahoo Finance Executive Editor Brian Sozzi, \"The 8:30\" Hosts Julie Hyman, Pras Subramanian, and Jake Conley, and Senior Business Reporter Brooke DiPalma.",
-   "publisher": "Yahoo Finance Video",
-   "published_at": "2026-12-03T18:51:11+00:00",
-   "url": "https://finance.yahoo.com/video/key-takeaways-from-nvidia-ceo-jensen-huangs-day-on-capitol-hill-185111735.html",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "DELL",
-   "title": "Micron Soars 5% on Goldman Upgrade: Analyst Sees Demand Holding “Despite a Reversal in Investor Sentiment”",
-   "summary": "Key TakeawaysMicron rose 5% after Goldman Sachs upgraded it to Buy and cut its price target to $1,100 from $1,250. Goldman sees tight DRAM supply through 2027 and resilient server demand, which Dell’s record AI backlog backs up.",
-   "publisher": "TIKR",
-   "published_at": "2026-12-03T18:37:42+00:00",
-   "url": "https://www.tikr.com/blog/micron-soars-5-on-goldman-upgrade-analyst-sees-demand-holding-despite-a-reversal-in-investor-sentiment?ref=yahoofinance&tlnk=yf-261203-vvxw263c",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "COIN",
-   "title": "The NSA never said bitcoin was at risk: Why it fell 13% anyway",
-   "summary": "Bitcoin plunged as much as 13% to the low $50Ks, and $2.37 billion was liquidated after the NSA told government systems to switch to quantum-proof encryption now. Scott Melker, host of The Daily Wolf on Yahoo Finance, walks through what the NSA actually said, the since-deleted \"vague-posting\" from Cloudflare's CEO that sent BTC down 10% while his own stock jumped 10%, and why Melker is treating the panic as a tax-loss-harvesting opportunity to buy more.",
-   "publisher": "Yahoo Finance Video",
-   "published_at": "2026-12-03T18:22:32+00:00",
-   "url": "https://finance.yahoo.com/video/the-nsa-never-said-bitcoin-was-at-risk-why-it-fell-13-anyway-182232354.html",
-   "scope": "stock",
-   "topic": "出来高異常"
-  },
-  {
-   "symbol": "BIIB",
-   "title": "Biogen’s Lupus Trial Hits a Snag—Yet the Stock Is Having Its Best Day Since 2022",
-   "summary": "Biogen’s experimental drug falls short for one form of lupus, but delivers a win for another. It’s the pipeline catalyst Wall Street has been waiting for.",
-   "publisher": "Barrons.com",
-   "published_at": "2026-12-03T18:21:00+00:00",
-   "url": "https://www.barrons.com/articles/biogen-lupus-drug-stock-price-221074c2?siteid=yhoof2&yptr=yahoo",
-   "scope": "stock",
-   "topic": "出来高異常"
-  },
-  {
-   "symbol": "IBM",
-   "title": "⚡Flash Heard: Encryption Worries Drive a Rally for Defenders",
-   "summary": "An urgent warning that existing encryption standards are under threat is boosting stocks of companies that could benefit from the needed defense, including “picks and shovels” for building it.",
-   "publisher": "The Wall Street Journal",
-   "published_at": "2026-12-03T18:15:08+00:00",
-   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/-flash-heard-encryption-worries-drive-a-rally-for-defenders-DHDXcjIkbtDxzBpRAHKh?siteid=yhoof2&yptr=yahoo",
-   "scope": "stock",
-   "topic": "出来高異常"
-  },
-  {
-   "symbol": "NXPI",
-   "title": "ASE Technology Soars 5%, Amkor Up 5% as Chip Stocks Rebound",
-   "summary": "Key TakeawaysASE Technology rose 5% today in a broad chip rally, alongside Amkor, NXP and Monolithic Power. ASE had no news of its own: the rally followed Goldman Sachs’s new chip calls and a forecast of a longer memory shortage.",
-   "publisher": "TIKR",
-   "published_at": "2026-12-03T18:15:04+00:00",
-   "url": "https://www.tikr.com/blog/ase-technology-soars-5-amkor-up-5-as-chip-stocks-rebound?ref=yahoofinance&tlnk=yf-261203-gv8cvq98",
-   "scope": "stock",
-   "topic": "大幅高"
-  },
-  {
-   "symbol": "DELL",
-   "title": "A Few Tech Stocks Are Winning in the Encryption Warning Aftermath",
-   "summary": "It's a stock picker's market and investors are on the hunt for winners after U.S. government warnings about encryption risks.",
-   "publisher": "Barrons.com",
-   "published_at": "2026-12-03T18:12:50+00:00",
-   "url": "https://www.barrons.com/livecoverage/stock-market-news-today-120326/card/a-few-tech-stocks-are-winning-in-the-encryption-warning-aftermath-AbzpIqX4kAOCX1Jn8rNV?siteid=yhoof2&yptr=yahoo",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "MRNA",
-   "title": "Moderna Sinks 6% as Deutsche Bank Cuts to Sell, Sees No “Realistic Scenario” for Upside",
-   "summary": "Key TakeawaysModerna shares fell 6% today after Deutsche Bank cut the stock to Sell from Hold with a $175 target. Deutsche’s call looks right: the Street’s average target is already lower, and 2027 cash costs should far outrun revenue.",
-   "publisher": "TIKR",
-   "published_at": "2026-12-03T18:11:26+00:00",
-   "url": "https://www.tikr.com/blog/moderna-sinks-6-as-deutsche-bank-cuts-to-sell-sees-no-realistic-scenario-for-upside?ref=yahoofinance&tlnk=yf-261203-h935c4hj",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "DELL",
-   "title": "The Bet Behind Dell Technologies' 182% Run",
-   "summary": "If you only skimmed Dell Technologies headlines this year, the sheer scale of the AI server boom might feel like the whole story. Investors who held Dell Technologies from the start of the year are up 182.4%, including dividends. If you had been weighing those early 2025 bull and bear reports against each other on 1 January 2026, with no record of the AI surge that would follow, what did that contrast really signal about risk and reward in this business? This theme extends beyond Dell...",
-   "publisher": "Simply Wall St.",
-   "published_at": "2026-12-03T18:11:14+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/bet-behind-dell-technologies-182-181114465.html",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "IBM",
-   "title": "What Is IBM (IBM) Proving With A Major Bank’s Quantum Utility Milestone?",
-   "summary": "International Business Machines (NYSE: IBM) supplied quantum computing systems that BMO used to reach a quantum utility milestone in a live machine learning application. BMO applied IBM Quantum hardware to a production level forecasting problem, aiming to improve model performance on complex financial data. The milestone marks one of the earliest reported uses of quantum resources by a major bank for an active AI workflow rather than a lab trial. BMO's quantum utility breakthrough using IBM...",
-   "publisher": "Simply Wall St.",
-   "published_at": "2026-12-03T18:10:47+00:00",
-   "url": "https://finance.yahoo.com/technology/ai/articles/ibm-ibm-proving-major-bank-181047888.html",
-   "scope": "stock",
-   "topic": "出来高異常"
-  },
-  {
-   "symbol": "APP",
-   "title": "3 Founder Led Stocks With Earnings Growth Over 19%",
-   "summary": "Quantum computing risk is suddenly front and centre after the NSA and Swiss regulators warned that current encryption may not be enough to protect financial systems. When core security assumptions get questioned, investors often look for leaders with real skin in the game and long time horizons. This article breaks down three founder led stocks from our screener that could benefit from this mindset shift. The three stocks highlighted here offer a compelling starting point if you want exposure...",
-   "publisher": "Simply Wall St.",
-   "published_at": "2026-12-03T18:10:33+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/3-founder-led-stocks-earnings-181033741.html",
-   "scope": "stock",
-   "topic": "大幅安"
-  },
-  {
-   "symbol": "DXCM",
-   "title": "Abbott, Dexcom Collapse. Medicare Recommends CGM Coverage — For Some.",
-   "summary": "Dexcom and Abbott stocks collapsed Thursday after Medicare proposed covering CGMs for some type 2 diabetes patients — but not all.",
-   "publisher": "Investor's Business Daily",
-   "published_at": "2026-12-03T18:03:43+00:00",
-   "url": "https://www.investors.com/news/technology/abbott-stock-dexcom-stock-cgm-medicare-type-2-diabetes/?src=A00220&yptr=yahoo",
-   "scope": "stock",
-   "topic": "出来高異常"
-  },
-  {
-   "symbol": "APP",
-   "title": "AppLovin Generates $1.4B in Quarterly Free Cash Flow While The Trade Desk Stalls—Stop Buying the Old Ad-Tech Leader",
-   "summary": "Two ad-tech rivals reported earnings five days apart, and one is cutting 15% of its staff while the other keeps buying back shares. Which stock deserves your money before the holiday quarter puts both strategies under pressure?",
-   "publisher": "24/7 Wall St.",
-   "published_at": "2026-12-03T17:45:46+00:00",
-   "url": "https://247wallst.com/investing/2026/12/03/applovin-generates-1-4b-in-quarterly-free-cash-flow-while-the-trade-desk-stalls-stop-buying-the-old-ad-tech-leader/",
-   "scope": "stock",
-   "topic": "大幅安"
-  },
-  {
-   "symbol": "HRL",
-   "title": "Hormel Foods Fiscal Fourth-Quarter Results, 2027 Earnings Outlook Miss Street Views",
-   "summary": "Hormel Foods' (HRL) fiscal fourth-quarter results lagged Wall Street's estimates, while its full-yea",
-   "publisher": "MT Newswires",
-   "published_at": "2026-12-03T17:45:07+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/hormel-foods-fiscal-fourth-quarter-174507826.html",
-   "scope": "stock",
-   "topic": "出来高異常"
-  },
-  {
-   "symbol": "FFIV",
-   "title": "Nvidia, Palo Alto, Strategy, Quantinuum, Salesforce, Anthropic, and More Stocks That Explain Today’s Market",
-   "summary": "Nvidia CEO Jensen Huang testifies before Congress cybersecurity stocks soar on an encryption technology warning.",
-   "publisher": "Barrons.com",
-   "published_at": "2026-12-03T17:40:00+00:00",
-   "url": "https://www.barrons.com/articles/stock-movers-0e348fdd?siteid=yhoof2&yptr=yahoo",
-   "scope": "stock",
-   "topic": "出来高異常"
-  },
-  {
-   "symbol": "BIIB",
-   "title": "Incyte Flies, Falls And Wavers — The News Behind Its Move",
-   "summary": "Incyte stock reversed premarket gains Thursday after its experimental skin disease treatment scored in a pair of Phase 3 studies.",
-   "publisher": "Investor's Business Daily",
-   "published_at": "2026-12-03T17:38:06+00:00",
-   "url": "https://www.investors.com/news/technology/incyte-stock-pn-treatment-skin-diseases/?src=A00220&yptr=yahoo",
-   "scope": "stock",
-   "topic": "出来高異常"
-  },
-  {
-   "symbol": "APP",
-   "title": "APP's Operating Cash Flow Hits $1.43B: More Upside Ahead?",
-   "summary": "AppLovin's operating cash flow surges 35.7% to $1.43 billion in Q3 2026, fueling shareholder returns and creating more room for strategic growth investments.",
-   "publisher": "Zacks",
-   "published_at": "2026-12-03T17:19:00+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/apps-operating-cash-flow-hits-171900741.html",
-   "scope": "stock",
-   "topic": "大幅安"
-  },
-  {
-   "symbol": "CRWD",
-   "title": "A new crypto winter: bitcoin plunges on AI encryption fears",
-   "summary": "Bitcoin is in free fall, Robinhood is getting drilled, and cybersecurity stocks are ripping after an NSA warning and a cryptic \"do not ignore this\" post from Cloudflare CEO Matthew Prince about AI's threat to encryption. Yahoo Finance Executive Editor Brian Sozzi calls it a new crypto winter with no obvious way out, then puts Jensen Huang on notice ahead of his live Senate hearing: a $300,000 Maybach and jokes about his two-week absence are not what Nvidia shareholders need.",
-   "publisher": "Yahoo Finance Video",
-   "published_at": "2026-12-03T17:17:31+00:00",
-   "url": "https://finance.yahoo.com/video/a-new-crypto-winter-bitcoin-plunges-on-ai-encryption-fears-171731597.html",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "PODD",
-   "title": "Reasons to Add Globus Medical Stock to Your Portfolio Now",
-   "summary": "GMED gains market share in musculoskeletal solutions, backed by Spine and Trauma growth and product innovation, despite currency and competitive headwinds.",
-   "publisher": "Zacks",
-   "published_at": "2026-12-03T17:11:00+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/reasons-add-globus-medical-stock-171100313.html",
-   "scope": "stock",
-   "topic": "52週安値圏"
-  },
-  {
-   "symbol": "DXCM",
-   "title": "DexCom’s Proposed Medicare Expansion Looks Like a Win—Until You Read the Fine Print",
-   "summary": "The proposal would cover glucose monitors for more people with Type 2 diabetes, but Baird sees a smaller opportunity than it previously expected.",
-   "publisher": "Barrons.com",
-   "published_at": "2026-12-03T17:02:00+00:00",
-   "url": "https://www.barrons.com/articles/dexcom-stock-medicare-glucose-monitor-coverage-80990bd1?siteid=yhoof2&yptr=yahoo",
-   "scope": "stock",
-   "topic": "出来高異常"
-  },
-  {
-   "symbol": "FTNT",
-   "title": "Encryption Migration Points To Multi-Year Security Upgrade Cycle, Says TD Cowen – Says NET, FTNT Have Strong Product Fit",
-   "summary": "TD Cowen analyst Shaul Eyal said the government's joint statement is a call to accelerate cryptographic modernization, not a declaration that encryption has been broken.",
-   "publisher": "Stocktwits",
-   "published_at": "2026-12-03T16:55:35+00:00",
-   "url": "https://stocktwits.com/news-articles/markets/equity/encryption-migration-points-to-multi-year-security-upgrade-cycle-says-td-cowen-says-net-ftnt-have-strong-product-fit/cN55vjuR9Ag",
-   "scope": "stock",
-   "topic": "大幅高"
-  },
-  {
-   "symbol": "BIIB",
-   "title": "Biogen’s Litifilimab Hits Goals in Phase 3 Cutaneous Lupus Erythematosus Study",
-   "summary": "The company said it plans to engage with regulators on seeking approval of litifilimab in CLE after the drug candidate met its primary and all key secondary endpoints.",
-   "publisher": "The Wall Street Journal",
-   "published_at": "2026-12-03T16:45:00+00:00",
-   "url": "https://www.wsj.com/health/pharma/biogens-litifilimab-hits-goals-in-phase-3-cutaneous-lupus-erythematosus-study-29f3c88a?siteid=yhoof2&yptr=yahoo",
-   "scope": "stock",
-   "topic": "出来高異常"
-  },
-  {
-   "symbol": "CRM",
-   "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
-   "summary": "Hours before Jensen Huang's first public, televised grilling in front of the Senate Banking Committee, the 8:30 team breaks down what Nvidia's general counsel revealed that Huang \"didn't recall\", and why one congressman said there's no criminal smoking gun but calls Nvidia's conduct \"wholly anti-American.\"",
-   "publisher": "Yahoo Finance Video",
-   "published_at": "2026-12-03T16:33:17+00:00",
-   "url": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html",
-   "scope": "stock",
-   "topic": "出来高異常"
-  },
-  {
-   "symbol": "FTNT",
-   "title": "Fortinet Surges 110.3% Year to Date: Should You Hold the Stock Now?",
-   "summary": "FTNT surges 110.3% year to date on strong product demand, AI security expansion and robust profitability, but premium valuation raises questions about upside.",
-   "publisher": "Zacks",
-   "published_at": "2026-12-03T16:31:00+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/fortinet-surges-110-3-date-163100252.html",
-   "scope": "stock",
-   "topic": "大幅高"
-  },
-  {
-   "symbol": "APA",
-   "title": "4 Stocks Trading Near 52-Week High With More Upside Potential",
-   "summary": "Stocks like KSS, APA, COP and GCT are seeing price strength and have a high chance of carrying the momentum forward.",
-   "publisher": "Zacks",
-   "published_at": "2026-12-03T16:26:00+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/4-stocks-trading-near-52-162600885.html",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "APA",
-   "title": "Can APA (APA) Run Higher on Rising Earnings Estimates?",
-   "summary": "APA (APA) shares have started gaining and might continue moving higher in the near term, as indicated by solid earnings estimate revisions.",
-   "publisher": "Zacks",
-   "published_at": "2026-12-03T16:20:01+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/apa-apa-run-higher-rising-162001267.html",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "MRNA",
-   "title": "Moderna Prepares Cancer Therapy Filing With Merck as Vaccine Growth Outlook Rises",
-   "summary": "Moderna (NASDAQ:MRNA) is preparing a regulatory filing with Merck for their experimental cancer therapy intismeran in melanoma, while planning further studies and expanding its respiratory vaccine business, CEO and Chairman Stéphane Bancel said. Speaking with Piper Sandler senior biotech analyst Te",
-   "publisher": "MarketBeat",
-   "published_at": "2026-12-03T16:16:42+00:00",
-   "url": "https://www.marketbeat.com/instant-alerts/event-moderna-prepares-cancer-therapy-filing-with-merck-as-vaccine-growth-outlook-rises-2026-12-03/?utm_source=yahoofinance&utm_medium=yahoofinance",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "MPC",
-   "title": "Valero Energy Gains 101.5% in a Year: Should You Buy the Strength?",
-   "summary": "VLO's Gulf Coast refining advantage, healthy liquidity and discounted valuation strengthen its investment appeal despite cyclical margin risks.",
-   "publisher": "Zacks",
-   "published_at": "2026-12-03T16:14:00+00:00",
-   "url": "https://finance.yahoo.com/energy/articles/valero-energy-gains-101-5-161400920.html",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "IBM",
-   "title": "Is IonQ Stock Worth More Than Its Rivals?",
-   "summary": "If you own IonQ or are weighing it, here is the awkward part. Set beside Honeywell International, International Business Machines and Alphabet, IonQ ranks first on sales growth but last on operating margin and last on its stock's return over the past year. The question is whether the price still asks too much of a business that hasn't yet shown it can make money.",
-   "publisher": "Trefis",
-   "published_at": "2026-12-03T16:00:18+00:00",
-   "url": "https://www.trefis.com/stock/ionq/articles/630892/is-ionq-stock-worth-more-than-its-rivals/2026-12-03",
-   "scope": "stock",
-   "topic": "出来高異常"
-  },
-  {
-   "symbol": "DXCM",
-   "title": "DexCom Sinks 15% as Medicare Proposes Narrower-Than-Expected Glucose Monitor Coverage",
-   "summary": "Key TakeawaysDexCom shares fell 15% after Medicare’s contractors proposed narrower-than-expected glucose monitor coverage for Type 2 patients who don’t take insulin. Baird downgraded DexCom to Neutral, saying the proposal could shrink that market by 30%-40%.",
-   "publisher": "TIKR",
-   "published_at": "2026-12-03T15:53:37+00:00",
-   "url": "https://www.tikr.com/blog/dexcom-sinks-15-as-medicare-proposes-narrower-than-expected-glucose-monitor-coverage?ref=yahoofinance&tlnk=yf-261203-gc2gh5vx",
-   "scope": "stock",
-   "topic": "出来高異常"
-  },
-  {
-   "symbol": "PANW",
-   "title": "Cybersecurity stocks pop on new encryption warnings",
-   "summary": "Yahoo Finance Executive Editor Brian Sozzi takes a closer look at the pop in cyber stocks following tech giants, including Google (GOOG, GOOGL), Microsoft (MSFT), Apple (AAPL), Amazon (AMZN), Oracle (ORCL), and others, and issues an urgent call to upgrade security over AI threats.",
-   "publisher": "Yahoo Finance Video",
-   "published_at": "2026-12-03T15:48:51+00:00",
-   "url": "https://finance.yahoo.com/video/cybersecurity-stocks-pop-on-new-encryption-warnings-154851297.html",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "DXCM",
-   "title": "DexCom's CGM Partnership With Sequel Expands Diabetes Care Options",
-   "summary": "DXCM's partnership with Sequel Med Tech aims to expand CGM adoption and patient choice by integrating its G7 sensors with automated insulin delivery.",
-   "publisher": "Zacks",
-   "published_at": "2026-12-03T15:39:00+00:00",
-   "url": "https://finance.yahoo.com/healthcare/articles/dexcoms-cgm-partnership-sequel-expands-153900691.html",
-   "scope": "stock",
-   "topic": "出来高異常"
-  },
-  {
-   "symbol": "FFIV",
-   "title": "Why Is Toast (TOST) Down 0.8% Since Last Earnings Report?",
-   "summary": "Toast (TOST) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
-   "publisher": "Zacks",
-   "published_at": "2026-12-03T15:30:21+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/why-toast-tost-down-0-153021634.html",
-   "scope": "stock",
-   "topic": "出来高異常"
-  },
-  {
-   "symbol": "MPC",
-   "title": "Marathon Petroleum (MPC) Down 3.6% Since Last Earnings Report: Can It Rebound?",
-   "summary": "Marathon Petroleum (MPC) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
-   "publisher": "Zacks",
-   "published_at": "2026-12-03T15:30:16+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/marathon-petroleum-mpc-down-3-153016945.html",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "CRM",
-   "title": "While Salesforce plummets, Snowflake is 'clearly benefiting' from AI: Q3 earnings",
-   "summary": "Snowflake (SNOW) reported third quarter earnings results that satisfied investors. This comes as Salesforce (CRM) stock plummets post-earnings.\n\n\"The 8:30\" hosts Julie Hyman, Pras Subramanian, and Jake Conley take a closer look at the numbers, highlighting why Barclays says it's \"one of the few companies in software that is clearly benefiting from the AI momentum in the market.\"",
-   "publisher": "Yahoo Finance Video",
-   "published_at": "2026-12-03T15:11:06+00:00",
-   "url": "https://finance.yahoo.com/video/while-salesforce-plummets-snowflake-is-clearly-benefiting-from-ai-q3-earnings-151106888.html",
-   "scope": "stock",
-   "topic": "出来高異常"
-  },
-  {
-   "symbol": "HPE",
-   "title": "HPE Expands Networking Portfolio With Agentic AI Tools, New Access Switch and Enhanced Security Features",
-   "summary": "Hewlett Packard Enterprise (NYSE:HPE) announced a series of networking portfolio enhancements at its HPE Discover Barcelona 2026 event, introducing an agentic artificial intelligence framework, a new access switch with embedded AI capabilities and expanded network security and deployment options. The announcements focus on increasing network automation, enabling local AI processing and providing enterprises with greater flexibility in managing their networking infrastructure.",
-   "publisher": "InvestorsHub",
-   "published_at": "2026-12-03T15:00:04+00:00",
-   "url": "https://investorshub.advfn.com/market-news/article/41213/hpe-expands-networking-portfolio-with-agentic-ai-tools-new-access-switch-and-enhanced-security-features",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "TXN",
-   "title": "Where Did Intel Fall Behind Texas Instruments?",
-   "summary": "Two big chipmakers grew their sales at about the same pace over the last three years. Yet over five years, counting dividends, one stock returned about 69% and the other about 32%. The first is Texas Instruments (TXN), and the second is Intel (INTC). If you own Intel, where would you guess the gap came from: faster sales growth, bigger profits, or investors paying more.",
-   "publisher": "Trefis",
-   "published_at": "2026-12-03T14:45:44+00:00",
-   "url": "https://www.trefis.com/stock/intc/articles/631012/where-did-intel-fall-behind-texas-instruments/2026-12-03",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "APP",
-   "title": "Follow the Smart Money: Billionaire Investor Ray Dalio Piled Into These 5 AI Stocks Last Quarter",
-   "summary": "Billionaire investor Ray Dalio was buying shares of these companies in Q3.",
-   "publisher": "Motley Fool",
-   "published_at": "2026-12-03T14:42:01+00:00",
-   "url": "https://www.fool.com/investing/2026/12/03/follow-the-smart-money-billionaire-investor-ray-dalio-was-recently-piling-into-these-5-ai-stocks/",
-   "scope": "stock",
-   "topic": "大幅安"
-  },
-  {
-   "symbol": "TXN",
-   "title": "Micron upgraded, Instacart downgraded: Wall Street's top analyst calls",
-   "summary": "Micron upgraded, Instacart downgraded: Wall Street's top analyst calls",
-   "publisher": "The Fly",
-   "published_at": "2026-12-03T14:37:05+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-upgraded-instacart-downgraded-wall-143705030.html",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "HPE",
-   "title": "Arista Expands Portfolio to Broaden Its AI Footprint: Worth a Buy?",
-   "summary": "ANET expands its AI networking reach with new R4 platforms as rising earnings estimates and strong demand bolster its growth outlook.",
-   "publisher": "Zacks",
-   "published_at": "2026-12-03T14:37:00+00:00",
-   "url": "https://finance.yahoo.com/technology/ai/articles/arista-expands-portfolio-broaden-ai-143700470.html",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "APA",
-   "title": "Oil Prices Stay High: Can NOG Fully Capture the Earnings Upside?",
-   "summary": "Lower oil hedge volumes may give Northern Oil and Gas more exposure to favorable crude prices in 2027, while 2026 hedges limit gains.",
-   "publisher": "Zacks",
-   "published_at": "2026-12-03T14:33:00+00:00",
-   "url": "https://finance.yahoo.com/energy/articles/oil-prices-stay-high-nog-143300091.html",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "USO",
-   "title": "Sector Update: Energy Stocks Decline Premarket Thursday",
-   "summary": "Energy stocks were declining premarket Thursday, with the State Street Energy Select Sector SPDR ETF",
-   "publisher": "MT Newswires",
-   "published_at": "2026-12-03T14:20:35+00:00",
-   "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-decline-premarket-142035221.html",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "CRM",
-   "title": "Salesforce stock slides as outlook renews AI competition fears",
-   "summary": "Salesforce (CRM) stock has slid lower since reporting third quarter earnings results, its outlook disappointing customers and renewing fears of AI competition.\n\nThe 8:30 Hosts Pras Subramanian, Julie Hyman, and Jake Conley discuss Salesforce's latest forecasts.",
-   "publisher": "Yahoo Finance Video",
-   "published_at": "2026-12-03T14:12:40+00:00",
-   "url": "https://finance.yahoo.com/video/salesforce-stock-slides-as-outlook-renews-ai-competition-fears-141240744.html",
-   "scope": "stock",
-   "topic": "出来高異常"
-  },
-  {
-   "symbol": "ARE",
-   "title": "Alexandria Real Estate’s Executive Chair Bought Again After a Weak Quarter",
-   "summary": "The eighth spot in 10 High-Yield Dividend Stocks With Big Insider Buys Right Now went to Alexandria Real Estate Equities, Inc. (NYSE:ARE). A stock can offer more income because the board raised the dividend, but it can also get there because investors crushed the share price. Those two paths look identical beside a ticker and […]",
-   "publisher": "Insider Monkey",
-   "published_at": "2026-12-03T14:11:17+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/alexandria-real-estate-executive-chair-141117318.html",
-   "scope": "stock",
-   "topic": "52週安値圏"
   }
  ],
  "world_news": [
   {
    "symbol": "^GSPC",
-   "title": "Nvidia's Huang Faced a Grilling in Congress. Stocks Were Mixed.",
-   "summary": "The markets are also looking at the possibility that Tesla and SpaceX will announce a merger before the end of the year.",
-   "publisher": "International Business Times",
-   "published_at": "2026-12-03T21:04:24+00:00",
-   "url": "https://www.ibtimes.com/stocks-mixed-nvidia-testimony-tesla-spacex-merger-3810499",
+   "title": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
+   "summary": "Tech futures tumble as OpenAI news hits AI stocks after Anthropic and cybersecurity stocks soared. The jobs report looms.",
+   "publisher": "Investor's Business Daily",
+   "published_at": "2026-12-04T10:38:23+00:00",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-ceo-jensen-huang-crowdstrike-palo-alto-anthropic-jobs-report/?src=A00220&yptr=yahoo",
    "topic": "米国株全体",
    "scope": "macro"
   },
   {
    "symbol": "^GSPC",
-   "title": "Wall Street ends mixed after US senators grill Nvidia CEO",
-   "summary": "By Noel Randewich and Shashwat Chauhan Dec 3 (Reuters) - US stocks ended mixed on Thursday, as cybersecurity shares rose due to worries about encryption, while Nvidia dipped after CEO Jensen Huang",
+   "title": "Sterling today: Pound at 19-month low as risk-off lifts dollar, U.S. payrolls loom",
+   "summary": "Investing.com -- Sterling traded lower on Friday while the euro also slipped, as a global risk-off wave and a firm dollar ahead of U.S. jobs data weighed on majors.",
+   "publisher": "Investing.com",
+   "published_at": "2026-12-04T10:08:09+00:00",
+   "url": "https://finance.yahoo.com/markets/currencies/articles/sterling-today-pound-19-month-100809265.html",
+   "topic": "米国株全体",
+   "scope": "macro"
+  },
+  {
+   "symbol": "^GSPC",
+   "title": "Fed interest rate outlook set to test US stock market's rebound",
+   "summary": "By Lewis Krauskopf NEW YORK, Dec 4 (Reuters) - The US stock market's tentative recovery will be tested next week by the final Federal Reserve meeting of 2026, and any hawkish policy outlook from the",
    "publisher": "Reuters",
-   "published_at": "2026-12-03T21:00:30+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html",
+   "published_at": "2026-12-04T10:01:49+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/fed-interest-rate-outlook-set-100149694.html",
+   "topic": "米国株全体",
+   "scope": "macro"
+  },
+  {
+   "symbol": "",
+   "topic": "ECB発表",
+   "scope": "world",
+   "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+   "summary": "",
+   "publisher": "ECB発表",
+   "published_at": "2026-12-04T09:15:00+01:00",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html"
+  },
+  {
+   "symbol": "SPY",
+   "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
+   "summary": "U.S. stock futures are sliding sharply early Friday, led by a steep tech selloff, as Wall Street braces for November’s nonfarm payrolls report and digests intensifying political fallout from Nvidia Corp. (NASDAQ:NVDA) CEO Jensen Huang’s Senate testimony. Polymarket traders, a...",
+   "publisher": "Benzinga Prediction Markets",
+   "published_at": "2026-12-04T05:58:39+00:00",
+   "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63861647/stock-market-will-sp-500-open-up-or-down-today-88?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
+   "topic": "米国株全体",
+   "scope": "macro"
+  },
+  {
+   "symbol": "QQQ",
+   "title": "Vanguard's Growth ETF Charges a Fraction of Invesco QQQ's Fee. Here's the One I Think Is the Better 20-Year Holding.",
+   "summary": "On $10,000, the yearly fee gap is $15 -- but it isn't the largest difference between the two growth funds.",
+   "publisher": "Motley Fool",
+   "published_at": "2026-12-04T04:17:02+00:00",
+   "url": "https://www.fool.com/investing/2026/12/03/vanguard-s-growth-etf-charges-a-fraction-of-invesco-qqq-s-fee-here-s-the-one-i-think-is-the-better-20-year-holding/",
+   "topic": "ハイテク",
+   "scope": "macro"
+  },
+  {
+   "symbol": "GLD",
+   "title": "Bank of America picks two metals to beat gold in 2027",
+   "summary": "Bullion buyers face one major hurdle next year.",
+   "publisher": "TheStreet",
+   "published_at": "2026-12-04T01:37:00+00:00",
+   "url": "https://www.thestreet.com/investing/bank-of-america-copper-aluminum-beat-gold-2027",
+   "topic": "金・実物資産",
+   "scope": "macro"
+  },
+  {
+   "symbol": "SPY",
+   "title": "Trump Says Economy Roaring at ‘Red-Hot’ Pace: ‘Too Bad the Numbers Weren’t Announced Before the Election’",
+   "summary": "Quick Read President Trump touted the U.S. economy’s 4.3% annualized GDP growth in the third quarter, following an upward revision from the initial 3.4% estimate. Trump also highlighted falling oil and gasoline prices, while questioning why the stronger growth figures...",
+   "publisher": "Benzinga",
+   "published_at": "2026-12-04T01:30:05+00:00",
+   "url": "https://finance.yahoo.com/economy/articles/trump-says-economy-roaring-red-013005409.html",
+   "topic": "米国株全体",
+   "scope": "macro"
+  },
+  {
+   "symbol": "SPY",
+   "title": "S&P 500, Nasdaq End Higher As Investors Digest Jensen Huang’s Public Testimony —  NVDA, COIN, AI, TSLA In Focus",
+   "summary": "Nvidia CEO Jensen Huang acknowledged on Thursday that computers containing the company’s chips are being smuggled.",
+   "publisher": "Stocktwits",
+   "published_at": "2026-12-03T23:08:27+00:00",
+   "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-higher-as-investors-digest-jensen-huang-s-public-testimony-nvda-coin-ai-tsla-in-focus/cN5ddSUR9Ap",
    "topic": "米国株全体",
    "scope": "macro"
   },
@@ -2509,33 +2589,13 @@
    "scope": "macro"
   },
   {
-   "symbol": "QQQ",
+   "symbol": "XLE",
    "title": "Exchange-Traded Funds, US Equities Mixed After Midday",
    "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV were mixed. Actively tr",
    "publisher": "MT Newswires",
    "published_at": "2026-12-03T18:14:19+00:00",
    "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-us-equities-181419206.html",
-   "topic": "ハイテク",
-   "scope": "macro"
-  },
-  {
-   "symbol": "QQQ",
-   "title": "ANT Stock Surges Over 9% To Fresh Record High, Up 47% From IPO Price",
-   "summary": "Anthropic plans to open an applied frontier AI lab in India in 2027, expanding its ​engagement with government agencies, ​research institutions, and non-profits in the country.",
-   "publisher": "Stocktwits",
-   "published_at": "2026-12-03T17:51:30+00:00",
-   "url": "https://stocktwits.com/news-articles/markets/equity/ant-stock-surges-over-9-to-fresh-record-high-up-47-from-ipo-price/cN55xbZR9AS",
-   "topic": "ハイテク",
-   "scope": "macro"
-  },
-  {
-   "symbol": "SPY",
-   "title": "Holding Nvidia At $152? Some Recoveries Took Years",
-   "summary": "If you own Nvidia as your bet on AI, you've watched it lose about 37% since its record close on Oct 6, while an S&P 500 index fund lost about 5% over the same days. Nvidia has fallen 34% or more 10 times before since it listed in 1999. The fund fell less every time, but Nvidia usually got back to its old high first. The slowest recoveries took years, so the question for your money is whether you could sit through the slow version.",
-   "publisher": "Trefis",
-   "published_at": "2026-12-03T15:46:59+00:00",
-   "url": "https://www.trefis.com/stock/nvda/articles/630828/holding-nvidia-at-152-some-recoveries-took-years/2026-12-03",
-   "topic": "米国株全体",
+   "topic": "エネルギー",
    "scope": "macro"
   },
   {
@@ -2549,26 +2609,6 @@
    "scope": "macro"
   },
   {
-   "symbol": "SPY",
-   "title": "S&P 500 Today: What Investors Need to Know After the Stock Market Opened",
-   "summary": "The S&P 500 opened lower, but the small dip hides a market splitting in two. A Senate hearing, an encryption scare, and a suddenly calm VIX leave one question hanging over the close: who blinks first?",
-   "publisher": "24/7 Wall St.",
-   "published_at": "2026-12-03T15:01:35+00:00",
-   "url": "https://247wallst.com/investing/2026/12/03/sp-500-today-what-investors-need-to-know-after-the-stock-market-opened/",
-   "topic": "米国株全体",
-   "scope": "macro"
-  },
-  {
-   "symbol": "SPY",
-   "title": "Are Bonds The Real Fed Hike Risk For 60/40?",
-   "summary": "If you hold $1 million split 60/40 between an S&P 500 fund and a bond fund, the Fed's next decision on Wednesday, Dec 9 raises two questions about your dollars. How far could the account fall, and how long would you sit below $1 million? The Fed already raised its rate in September for the first time after a run of cuts. In the three full rounds of hikes since 2004, the answer depended on the bonds. When they held up, the mix was back to $1 million within three months. When they fell with stocks",
-   "publisher": "Trefis",
-   "published_at": "2026-12-03T14:43:44+00:00",
-   "url": "https://www.trefis.com/stock/spy/articles/630860/are-bonds-the-real-fed-hike-risk-for-60-40/2026-12-03",
-   "topic": "米国株全体",
-   "scope": "macro"
-  },
-  {
    "symbol": "USO",
    "title": "Sector Update: Energy Stocks Decline Premarket Thursday",
    "summary": "Energy stocks were declining premarket Thursday, with the State Street Energy Select Sector SPDR ETF",
@@ -2576,16 +2616,6 @@
    "published_at": "2026-12-03T14:20:35+00:00",
    "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-decline-premarket-142035221.html",
    "topic": "原油・エネルギー",
-   "scope": "macro"
-  },
-  {
-   "symbol": "^GSPC",
-   "title": "Does value investing have a future without Warren Buffett?",
-   "summary": "Legendary investor and longtime Berkshire Hathaway (BRK-B, BRK-A) CEO Warren Buffett died on Tuesday at 96 years old.\n\nSmead Capital Management chief investment officer Bill Smead sits down with Yahoo Finance Senior Reporter Pras Subramanian to share his thoughts on the future of value investing without Warren Buffett.",
-   "publisher": "Yahoo Finance Video",
-   "published_at": "2026-12-03T13:30:00+00:00",
-   "url": "https://finance.yahoo.com/video/does-value-investing-future-without-133000573.html",
-   "topic": "米国株全体",
    "scope": "macro"
   },
   {
@@ -2597,76 +2627,6 @@
    "url": "https://www.ibtimes.com/vix-rare-six-session-volatility-reversal-3810447",
    "topic": "リスク認識",
    "scope": "macro"
-  },
-  {
-   "symbol": "TLT",
-   "title": "The 10-Year Treasury Yield Is Back Above 5%, and That’s a Warning Sign for Stocks",
-   "summary": "Strong jobs and factory data just pushed borrowing costs across the entire yield curve, while stocks shrugged and rallied. With a Fed decision days away, one bond fund sits in the crosshairs, and Friday's jobs report could settle the debate.",
-   "publisher": "24/7 Wall St.",
-   "published_at": "2026-12-02T20:42:14+00:00",
-   "url": "https://247wallst.com/investing/2026/12/02/the-10-year-treasury-yield-is-back-above-5-and-thats-a-warning-sign-for-stocks/",
-   "topic": "米国債・金利",
-   "scope": "macro"
-  },
-  {
-   "symbol": "",
-   "topic": "ECB発表",
-   "scope": "world",
-   "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
-   "summary": "",
-   "publisher": "ECB発表",
-   "published_at": "2026-12-02T18:30:00+01:00",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html"
-  },
-  {
-   "symbol": "",
-   "topic": "ECB発表",
-   "scope": "world",
-   "title": "Philip R. Lane: Interview with Die Zeit",
-   "summary": "",
-   "publisher": "ECB発表",
-   "published_at": "2026-12-02T17:00:00+01:00",
-   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html"
-  },
-  {
-   "symbol": "",
-   "topic": "ECB発表",
-   "scope": "world",
-   "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
-   "summary": "",
-   "publisher": "ECB発表",
-   "published_at": "2026-12-02T16:00:00+01:00",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html"
-  },
-  {
-   "symbol": "UUP",
-   "title": "US Dollar ETF (UUP) Hits New 52-Week High",
-   "summary": "UUP climbs to a 52-week high as rising Treasury yields and hawkish Fed bets strengthen the greenback. Can the rally continue?",
-   "publisher": "Zacks",
-   "published_at": "2026-12-02T14:27:00+00:00",
-   "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-etf-uup-hits-142700574.html",
-   "topic": "ドル・為替",
-   "scope": "macro"
-  },
-  {
-   "symbol": "USO",
-   "title": "Sector Update: Energy Stocks Advance Pre-Bell Wednesday",
-   "summary": "Energy stocks were advancing pre-bell Wednesday, with the State Street Energy Select Sector SPDR ETF",
-   "publisher": "MT Newswires",
-   "published_at": "2026-12-02T14:22:30+00:00",
-   "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-advance-pre-142230479.html",
-   "topic": "原油・エネルギー",
-   "scope": "macro"
-  },
-  {
-   "symbol": "USO",
-   "title": "Own Occidental? Watch Whether Oil Keeps Its Jump",
-   "summary": "If you own Occidental Petroleum, Tuesday's jump in oil probably looked like good news. The United States Oil Fund, which tracks oil prices, rose about 4.4% on Tuesday, Dec 1, and Occidental rose about 1.3%. What owners really want to know is whether a gain like that sticks. Since 2006, the answer has mostly depended on whether oil itself held on to its jump for the next three months.",
-   "publisher": "Trefis",
-   "published_at": "2026-12-02T13:40:13+00:00",
-   "url": "https://www.trefis.com/stock/oxy/articles/630419/own-occidental-watch-whether-oil-keeps-its-jump/2026-12-02",
-   "topic": "原油・エネルギー",
-   "scope": "macro"
   }
  ],
  "filings": [],
@@ -2674,53 +2634,63 @@
  "corporate_events": {
   "earnings": [
    {
-    "symbol": "HRL",
-    "date": "2026-12-03",
-    "days_until": 0
-   },
-   {
     "symbol": "NUE",
     "date": "2027-01-25",
-    "days_until": 53
+    "days_until": 52
    },
    {
     "symbol": "ARE",
     "date": "2027-01-25",
-    "days_until": 53
+    "days_until": 52
    },
    {
     "symbol": "TXN",
     "date": "2027-01-26",
-    "days_until": 54
+    "days_until": 53
    },
    {
     "symbol": "FFIV",
     "date": "2027-01-26",
-    "days_until": 54
+    "days_until": 53
    },
    {
     "symbol": "IBM",
     "date": "2027-01-27",
-    "days_until": 55
+    "days_until": 54
    },
    {
     "symbol": "LVS",
     "date": "2027-01-27",
-    "days_until": 55
+    "days_until": 54
    },
    {
     "symbol": "VLO",
     "date": "2027-01-28",
-    "days_until": 56
+    "days_until": 55
    },
    {
     "symbol": "SPG",
     "date": "2027-02-01",
-    "days_until": 60
+    "days_until": 59
    },
    {
     "symbol": "NXPI",
     "date": "2027-02-01",
+    "days_until": 59
+   },
+   {
+    "symbol": "AMD",
+    "date": "2027-02-02",
+    "days_until": 60
+   },
+   {
+    "symbol": "MPC",
+    "date": "2027-02-02",
+    "days_until": 60
+   },
+   {
+    "symbol": "EMR",
+    "date": "2027-02-02",
     "days_until": 60
    }
   ],
@@ -2728,25 +2698,25 @@
    {
     "symbol": "HPE",
     "date": "2026-12-09",
-    "days_until": 6,
+    "days_until": 5,
     "amount": null
    },
    {
     "symbol": "NXPI",
     "date": "2026-12-09",
-    "days_until": 6,
+    "days_until": 5,
     "amount": null
    },
    {
     "symbol": "SPG",
     "date": "2026-12-10",
-    "days_until": 7,
+    "days_until": 6,
     "amount": null
    },
    {
     "symbol": "HUM",
     "date": "2026-12-24",
-    "days_until": 21,
+    "days_until": 20,
     "amount": null
    }
   ],
@@ -2754,6 +2724,20 @@
    {
     "symbol": "SPG",
     "date": "2027-02-01",
+    "days_until": 59,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "AMD",
+    "date": "2027-02-02",
+    "days_until": 60,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "MPC",
+    "date": "2027-02-02",
     "days_until": 60,
     "risk": "決算跨ぎ",
     "note": "保有期間(60日)の中に決算がある"
@@ -2761,48 +2745,48 @@
    {
     "symbol": "VLO",
     "date": "2027-01-28",
-    "days_until": 56,
+    "days_until": 55,
     "risk": "決算跨ぎ",
     "note": "保有期間(60日)の中に決算がある"
    },
    {
     "symbol": "TXN",
     "date": "2027-01-26",
-    "days_until": 54,
+    "days_until": 53,
     "risk": "決算跨ぎ",
     "note": "保有期間(60日)の中に決算がある"
    },
    {
     "symbol": "NUE",
     "date": "2027-01-25",
-    "days_until": 53,
-    "risk": "決算跨ぎ",
-    "note": "保有期間(60日)の中に決算がある"
-   },
-   {
-    "symbol": "HRL",
-    "date": "2026-12-03",
-    "days_until": 0,
+    "days_until": 52,
     "risk": "決算跨ぎ",
     "note": "保有期間(60日)の中に決算がある"
    },
    {
     "symbol": "FFIV",
     "date": "2027-01-26",
-    "days_until": 54,
+    "days_until": 53,
     "risk": "決算跨ぎ",
     "note": "保有期間(60日)の中に決算がある"
    },
    {
     "symbol": "IBM",
     "date": "2027-01-27",
-    "days_until": 55,
+    "days_until": 54,
     "risk": "決算跨ぎ",
     "note": "保有期間(60日)の中に決算がある"
    },
    {
     "symbol": "NXPI",
     "date": "2027-02-01",
+    "days_until": 59,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "EMR",
+    "date": "2027-02-02",
     "days_until": 60,
     "risk": "決算跨ぎ",
     "note": "保有期間(60日)の中に決算がある"
@@ -2810,14 +2794,14 @@
    {
     "symbol": "LVS",
     "date": "2027-01-27",
-    "days_until": 55,
+    "days_until": 54,
     "risk": "決算跨ぎ",
     "note": "保有期間(60日)の中に決算がある"
    },
    {
     "symbol": "ARE",
     "date": "2027-01-25",
-    "days_until": 53,
+    "days_until": 52,
     "risk": "決算跨ぎ",
     "note": "保有期間(60日)の中に決算がある"
    }
@@ -2940,7 +2924,9 @@
   "win_rate": 0.2857,
   "losing_streak": 10,
   "skipped": false,
-  "log": []
+  "log": [
+   "2026-12-03 はすでに処理済みのため、何もしません"
+  ]
  },
  "positions": [
   {
@@ -3059,6 +3045,7 @@
   "TTWO": "Take-Two Interactive",
   "TXN": "Texas Instruments",
   "UBER": "Uber",
+  "ULTA": "Ulta Beauty",
   "UPS": "United Parcel Service",
   "URI": "United Rentals",
   "USO": "原油",
@@ -3366,7 +3353,7 @@
  ],
  "data_feed": {
   "dividend_column": true,
-  "dividends_today": 0,
+  "dividends_today": 5,
   "splits_today": 0
  },
  "performance": {
@@ -3638,6 +3625,10 @@
    ],
    [
     "2026-12-03",
+    1907.59
+   ],
+   [
+    "2026-12-04",
     1907.59
    ]
   ],
