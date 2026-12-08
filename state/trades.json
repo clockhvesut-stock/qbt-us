@@ -290,5 +290,33 @@
   "bars_held": 10,
   "exit_reason": "損切り",
   "book": "rule"
+ },
+ {
+  "symbol": "DELL",
+  "entry_date": "2026-12-04",
+  "exit_date": "2026-12-07",
+  "entry_price": 357.4557,
+  "exit_price": 328.5962,
+  "shares": 0.6685,
+  "dividends": 0.0,
+  "pnl": -19.29,
+  "pnl_pct": -0.0807,
+  "bars_held": 1,
+  "exit_reason": "損切り",
+  "book": "rule"
+ },
+ {
+  "symbol": "AMD",
+  "entry_date": "2026-12-04",
+  "exit_date": "2026-12-07",
+  "entry_price": 465.5622,
+  "exit_price": 427.9746,
+  "shares": 0.5132,
+  "dividends": 0.0,
+  "pnl": -19.29,
+  "pnl_pct": -0.0807,
+  "bars_held": 1,
+  "exit_reason": "損切り",
+  "book": "rule"
  }
 ]
