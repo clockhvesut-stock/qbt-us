@@ -5,14 +5,14 @@
   "entry_price": 209.6776,
   "entry_date": "2026-09-09",
   "entry_fee": 0.0,
-  "bars_held": 52,
+  "bars_held": 53,
   "high_water": 236.38999938964844,
   "stop_ref": 209.6776,
   "dividends": 0.0,
   "stop_price": 192.9034,
   "reason": "ルールのシグナル",
-  "last_close": 230.74,
-  "last_close_date": "2026-12-07"
+  "last_close": 231.0,
+  "last_close_date": "2026-12-08"
  },
  {
   "symbol": "CAH",
@@ -20,14 +20,14 @@
   "entry_price": 222.1776,
   "entry_date": "2026-09-25",
   "entry_fee": 0.0,
-  "bars_held": 40,
+  "bars_held": 41,
   "high_water": 286.2900085449219,
   "stop_ref": 218.9676,
   "dividends": 3.3326,
   "stop_price": 201.1934,
   "reason": "ルールのシグナル",
-  "last_close": 268.01,
-  "last_close_date": "2026-12-07"
+  "last_close": 269.39,
+  "last_close_date": "2026-12-08"
  },
  {
   "symbol": "MRNA",
@@ -35,14 +35,14 @@
   "entry_price": 246.5971,
   "entry_date": "2026-12-04",
   "entry_fee": 0.0,
-  "bars_held": 2,
-  "high_water": 260.0,
+  "bars_held": 3,
+  "high_water": 261.510009765625,
   "stop_ref": 246.5971,
   "dividends": 0.0,
   "stop_price": 226.8693,
   "reason": "ルールのシグナル",
-  "last_close": 258.39,
-  "last_close_date": "2026-12-07"
+  "last_close": 256.68,
+  "last_close_date": "2026-12-08"
  },
  {
   "symbol": "HPE",
@@ -50,14 +50,14 @@
   "entry_price": 45.8066,
   "entry_date": "2026-12-04",
   "entry_fee": 0.0,
-  "bars_held": 2,
-  "high_water": 46.944000244140625,
+  "bars_held": 3,
+  "high_water": 47.540000915527344,
   "stop_ref": 45.8066,
   "dividends": 0.0,
   "stop_price": 42.1421,
   "reason": "ルールのシグナル",
-  "last_close": 43.97,
-  "last_close_date": "2026-12-07"
+  "last_close": 47.18,
+  "last_close_date": "2026-12-08"
  },
  {
   "symbol": "USO",
@@ -65,14 +65,14 @@
   "entry_price": 137.6901,
   "entry_date": "2026-12-04",
   "entry_fee": 0.0,
-  "bars_held": 2,
+  "bars_held": 3,
   "high_water": 139.24000549316406,
   "stop_ref": 137.6901,
   "dividends": 0.0,
   "stop_price": 126.6749,
   "reason": "ルールのシグナル",
-  "last_close": 135.47,
-  "last_close_date": "2026-12-07"
+  "last_close": 137.17,
+  "last_close_date": "2026-12-08"
  },
  {
   "symbol": "MPC",
@@ -80,13 +80,13 @@
   "entry_price": 375.9906,
   "entry_date": "2026-12-04",
   "entry_fee": 0.0,
-  "bars_held": 2,
+  "bars_held": 3,
   "high_water": 378.2799987792969,
   "stop_ref": 375.9906,
   "dividends": 0.0,
   "stop_price": 345.9113,
   "reason": "ルールのシグナル",
-  "last_close": 370.3,
-  "last_close_date": "2026-12-07"
+  "last_close": 362.08,
+  "last_close_date": "2026-12-08"
  }
 ]
