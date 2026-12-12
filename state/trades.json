@@ -318,5 +318,33 @@
   "bars_held": 1,
   "exit_reason": "損切り",
   "book": "rule"
+ },
+ {
+  "symbol": "HPE",
+  "entry_date": "2026-12-04",
+  "exit_date": "2026-12-11",
+  "entry_price": 45.8066,
+  "exit_price": 41.9521,
+  "shares": 5.2169,
+  "dividends": 0.89,
+  "pnl": -19.22,
+  "pnl_pct": -0.0804,
+  "bars_held": 5,
+  "exit_reason": "損切り",
+  "book": "rule"
+ },
+ {
+  "symbol": "MPC",
+  "entry_date": "2026-12-04",
+  "exit_date": "2026-12-11",
+  "entry_price": 375.9906,
+  "exit_price": 345.6346,
+  "shares": 0.4887,
+  "dividends": 0.0,
+  "pnl": -14.83,
+  "pnl_pct": -0.0807,
+  "bars_held": 5,
+  "exit_reason": "損切り",
+  "book": "rule"
  }
 ]
