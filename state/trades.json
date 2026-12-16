@@ -346,5 +346,19 @@
   "bars_held": 5,
   "exit_reason": "損切り",
   "book": "rule"
+ },
+ {
+  "symbol": "MRNA",
+  "entry_date": "2026-12-04",
+  "exit_date": "2026-12-15",
+  "entry_price": 246.5971,
+  "exit_price": 226.6878,
+  "shares": 0.969,
+  "dividends": 0.0,
+  "pnl": -19.29,
+  "pnl_pct": -0.0807,
+  "bars_held": 6,
+  "exit_reason": "損切り",
+  "book": "rule"
  }
 ]

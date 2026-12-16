@@ -5,14 +5,14 @@
   "entry_price": 209.6776,
   "entry_date": "2026-09-09",
   "entry_fee": 0.0,
-  "bars_held": 56,
+  "bars_held": 57,
   "high_water": 236.38999938964844,
   "stop_ref": 207.3776,
   "dividends": 2.5001,
   "stop_price": 190.6034,
   "reason": "ルールのシグナル",
-  "last_close": 227.78,
-  "last_close_date": "2026-12-11"
+  "last_close": 225.96,
+  "last_close_date": "2026-12-15"
  },
  {
   "symbol": "CAH",
@@ -20,29 +20,14 @@
   "entry_price": 222.1776,
   "entry_date": "2026-09-25",
   "entry_fee": 0.0,
-  "bars_held": 44,
+  "bars_held": 45,
   "high_water": 286.2900085449219,
   "stop_ref": 218.9676,
   "dividends": 3.3326,
   "stop_price": 201.1934,
   "reason": "ルールのシグナル",
-  "last_close": 267.29,
-  "last_close_date": "2026-12-11"
- },
- {
-  "symbol": "MRNA",
-  "shares": 0.969,
-  "entry_price": 246.5971,
-  "entry_date": "2026-12-04",
-  "entry_fee": 0.0,
-  "bars_held": 6,
-  "high_water": 271.3900146484375,
-  "stop_ref": 246.5971,
-  "dividends": 0.0,
-  "stop_price": 226.8693,
-  "reason": "ルールのシグナル",
-  "last_close": 235.11,
-  "last_close_date": "2026-12-11"
+  "last_close": 265.02,
+  "last_close_date": "2026-12-15"
  },
  {
   "symbol": "USO",
@@ -50,13 +35,13 @@
   "entry_price": 137.6901,
   "entry_date": "2026-12-04",
   "entry_fee": 0.0,
-  "bars_held": 6,
+  "bars_held": 7,
   "high_water": 139.24000549316406,
   "stop_ref": 137.6901,
   "dividends": 0.0,
   "stop_price": 126.6749,
   "reason": "ルールのシグナル",
-  "last_close": 128.87,
-  "last_close_date": "2026-12-11"
+  "last_close": 129.57,
+  "last_close_date": "2026-12-15"
  }
 ]
