@@ -1,35 +1,18 @@
 [
  {
-  "symbol": "SPG",
-  "shares": 1.087,
-  "entry_price": 209.6776,
-  "entry_date": "2026-09-09",
-  "entry_fee": 0.0,
-  "bars_held": 58,
-  "high_water": 236.38999938964844,
-  "stop_ref": 201.4476,
-  "dividends": 8.946,
-  "stop_price": 184.6734,
-  "reason": "ルールのシグナル",
-  "last_close": 218.79,
-  "last_close_date": "2026-12-16",
-  "exit_queued": true,
-  "exit_reason": "手仕舞いシグナル"
- },
- {
   "symbol": "CAH",
   "shares": 1.0382,
   "entry_price": 222.1776,
   "entry_date": "2026-09-25",
   "entry_fee": 0.0,
-  "bars_held": 46,
+  "bars_held": 47,
   "high_water": 286.2900085449219,
   "stop_ref": 218.9676,
   "dividends": 3.3326,
   "stop_price": 201.1934,
   "reason": "ルールのシグナル",
-  "last_close": 264.09,
-  "last_close_date": "2026-12-16"
+  "last_close": 268.2,
+  "last_close_date": "2026-12-18"
  },
  {
   "symbol": "USO",
@@ -37,13 +20,13 @@
   "entry_price": 137.6901,
   "entry_date": "2026-12-04",
   "entry_fee": 0.0,
-  "bars_held": 8,
+  "bars_held": 9,
   "high_water": 139.24000549316406,
   "stop_ref": 135.5101,
   "dividends": 3.7834,
   "stop_price": 124.4949,
   "reason": "ルールのシグナル",
-  "last_close": 132.34,
-  "last_close_date": "2026-12-16"
+  "last_close": 136.62,
+  "last_close_date": "2026-12-18"
  }
 ]

@@ -360,5 +360,19 @@
   "bars_held": 6,
   "exit_reason": "損切り",
   "book": "rule"
+ },
+ {
+  "symbol": "SPG",
+  "entry_date": "2026-09-09",
+  "exit_date": "2026-12-18",
+  "entry_price": 209.6776,
+  "exit_price": 221.8324,
+  "shares": 1.087,
+  "dividends": 8.95,
+  "pnl": 22.16,
+  "pnl_pct": 0.0972,
+  "bars_held": 58,
+  "exit_reason": "手仕舞いシグナル",
+  "book": "rule"
  }
 ]

@@ -1,0 +1,4098 @@
+{
+ "generated_at": "2026-12-19T00:58:09+00:00",
+ "date": "2026-12-19",
+ "strategy": "米国株_12-1モメンタム_v1",
+ "errors": [],
+ "data_date": "2026-12-18",
+ "macro": {
+  "^GSPC": {
+   "label": "S&P500",
+   "last": 7301.3301,
+   "chg_1d": 0.01455,
+   "chg_5d": 0.03328,
+   "chg_20d": 0.01749,
+   "vs_ma200": -0.01058,
+   "pctile_1y": 0.438
+  },
+  "^VIX": {
+   "label": "VIX(恐怖指数)",
+   "last": 17.39,
+   "chg_1d": -0.14671,
+   "chg_5d": -0.25204,
+   "chg_20d": -0.51546,
+   "vs_ma200": -0.07681,
+   "pctile_1y": 0.482
+  },
+  "^TNX": {
+   "label": "米10年金利",
+   "last": 4.979,
+   "chg_1d": 0.00161,
+   "chg_5d": 0.01966,
+   "chg_20d": -0.01445,
+   "vs_ma200": 0.0627,
+   "pctile_1y": 0.825
+  },
+  "^IRX": {
+   "label": "米3ヶ月金利",
+   "last": 4.29,
+   "chg_1d": 0.00234,
+   "chg_5d": 0.0106,
+   "chg_20d": 0.03448,
+   "vs_ma200": 0.12707,
+   "pctile_1y": 0.996
+  },
+  "DX-Y.NYB": {
+   "label": "ドル指数",
+   "last": 106.441,
+   "chg_1d": 0.00369,
+   "chg_5d": 0.00882,
+   "chg_20d": 0.02446,
+   "vs_ma200": 0.05697,
+   "pctile_1y": 0.992
+  },
+  "CL=F": {
+   "label": "WTI原油",
+   "last": 81.05,
+   "chg_1d": -0.00564,
+   "chg_5d": 0.04987,
+   "chg_20d": -0.02596,
+   "vs_ma200": -0.09627,
+   "pctile_1y": 0.337
+  },
+  "GC=F": {
+   "label": "金",
+   "last": 3675.1001,
+   "chg_1d": -0.01593,
+   "chg_5d": -0.01832,
+   "chg_20d": -0.00282,
+   "vs_ma200": -0.14761,
+   "pctile_1y": 0.032
+  },
+  "HG=F": {
+   "label": "銅",
+   "last": 5.4665,
+   "chg_1d": 0.01016,
+   "chg_5d": 0.01438,
+   "chg_20d": -0.02818,
+   "vs_ma200": -0.11633,
+   "pctile_1y": 0.063
+  },
+  "BTC-USD": {
+   "label": "ビットコイン",
+   "last": 46214.4805,
+   "chg_1d": 0.03221,
+   "chg_5d": -0.02882,
+   "chg_20d": -0.22095,
+   "vs_ma200": -0.33021,
+   "pctile_1y": 0.016
+  },
+  "^N225": {
+   "label": "日経平均",
+   "last": 59765.9609,
+   "chg_1d": 0.02986,
+   "chg_5d": -0.0008,
+   "chg_20d": 0.01257,
+   "vs_ma200": -0.04542,
+   "pctile_1y": 0.43
+  },
+  "^STOXX50E": {
+   "label": "欧州株",
+   "last": 6051.2798,
+   "chg_1d": 0.01724,
+   "chg_5d": -0.01138,
+   "chg_20d": -0.01024,
+   "vs_ma200": -0.01377,
+   "pctile_1y": 0.408
+  }
+ },
+ "breadth": {
+  "above_ma50_pct": 0.41,
+  "above_ma200_pct": 0.515,
+  "advancers_pct": 0.798,
+  "near_52w_high_pct": 0.155,
+  "near_52w_low_pct": 0.095,
+  "symbols_counted": 524
+ },
+ "regime": {
+  "regime": "調整",
+  "note": "下降トレンド。買い戦略は成績が落ちる前提で",
+  "spy_above_ma200": false,
+  "breadth_healthy": true,
+  "vix": 17.39,
+  "vix_percentile_1y": 0.482,
+  "rate_10y": 4.979,
+  "rate_10y_chg_20d": -0.01445
+ },
+ "universe_size": 524,
+ "sectors": [
+  {
+   "sector": "Communication Services",
+   "銘柄数": 22,
+   "平均1日": 0.0275,
+   "平均5日": 0.0195,
+   "平均21日": 0.0659,
+   "MA200超え比率": 0.5
+  },
+  {
+   "sector": "Consumer Discretionary",
+   "銘柄数": 47,
+   "平均1日": 0.0105,
+   "平均5日": -0.0188,
+   "平均21日": -0.0398,
+   "MA200超え比率": 0.5106
+  },
+  {
+   "sector": "Consumer Staples",
+   "銘柄数": 33,
+   "平均1日": 0.0091,
+   "平均5日": -0.0082,
+   "平均21日": -0.0294,
+   "MA200超え比率": 0.6667
+  },
+  {
+   "sector": "ETF",
+   "銘柄数": 28,
+   "平均1日": 0.0034,
+   "平均5日": 0.0035,
+   "平均21日": -0.008,
+   "MA200超え比率": 0.3214
+  },
+  {
+   "sector": "Energy",
+   "銘柄数": 21,
+   "平均1日": 0.0222,
+   "平均5日": 0.0248,
+   "平均21日": -0.0206,
+   "MA200超え比率": 0.4762
+  },
+  {
+   "sector": "Financials",
+   "銘柄数": 76,
+   "平均1日": 0.0109,
+   "平均5日": 0.0063,
+   "平均21日": -0.0496,
+   "MA200超え比率": 0.4211
+  },
+  {
+   "sector": "Health Care",
+   "銘柄数": 58,
+   "平均1日": 0.0044,
+   "平均5日": 0.0059,
+   "平均21日": -0.0058,
+   "MA200超え比率": 0.7586
+  },
+  {
+   "sector": "Industrials",
+   "銘柄数": 81,
+   "平均1日": 0.0122,
+   "平均5日": 0.0028,
+   "平均21日": 0.0006,
+   "MA200超え比率": 0.5556
+  },
+  {
+   "sector": "Information Technology",
+   "銘柄数": 73,
+   "平均1日": 0.0133,
+   "平均5日": 0.0885,
+   "平均21日": 0.0784,
+   "MA200超え比率": 0.5479
+  },
+  {
+   "sector": "Materials",
+   "銘柄数": 25,
+   "平均1日": 0.0089,
+   "平均5日": -0.015,
+   "平均21日": -0.0385,
+   "MA200超え比率": 0.32
+  },
+  {
+   "sector": "Real Estate",
+   "銘柄数": 30,
+   "平均1日": 0.0014,
+   "平均5日": 0.0096,
+   "平均21日": 0.0059,
+   "MA200超え比率": 0.5333
+  },
+  {
+   "sector": "Utilities",
+   "銘柄数": 30,
+   "平均1日": 0.0049,
+   "平均5日": 0.0252,
+   "平均21日": -0.0115,
+   "MA200超え比率": 0.3
+  }
+ ],
+ "data_quality": {
+  "level": "ok",
+  "usable": true,
+  "data_date": "2026-12-18",
+  "expected_trading_day": "2026-12-18",
+  "generated_at_utc": "2026-12-19T00:58:09+00:00",
+  "market_open_at_fetch": false,
+  "volume_ratio_median": 1.83,
+  "problems": [],
+  "summary": "データは大引け後の確定値です"
+ },
+ "track_a_signals": [
+  {
+   "rank": 1,
+   "symbol": "MRNA",
+   "rank_score": 5.45,
+   "price": 240.76,
+   "chg_1d": -0.0053,
+   "chg_5d": 0.024,
+   "chg_21d": 0.2234,
+   "mom_12_1": 5.4404,
+   "rsi14": 53.7,
+   "rsi3": 67.7,
+   "zscore10": 0.14,
+   "vs_ma50": 0.0495,
+   "vs_ma200": 1.033,
+   "atr_pct": 0.083,
+   "vol_ratio": 2.04,
+   "dollar_vol": 1793141554,
+   "from_52w_high": -0.105,
+   "from_52w_low": 7.1641,
+   "sector": "Health Care",
+   "rel_chg_5d": 0.0181,
+   "rel_chg_21d": 0.2292
+  },
+  {
+   "rank": 2,
+   "symbol": "MU",
+   "rank_score": 2.1309,
+   "price": 806.37,
+   "chg_1d": -0.0622,
+   "chg_5d": 0.0656,
+   "chg_21d": 0.1433,
+   "mom_12_1": 1.781,
+   "rsi14": 54.7,
+   "rsi3": 55.5,
+   "zscore10": 0.99,
+   "vs_ma50": 0.0184,
+   "vs_ma200": 0.0051,
+   "atr_pct": 0.0805,
+   "vol_ratio": 1.63,
+   "dollar_vol": 31315522936,
+   "from_52w_high": -0.3353,
+   "from_52w_low": 2.248,
+   "sector": "Information Technology",
+   "rel_chg_5d": -0.0229,
+   "rel_chg_21d": 0.0649
+  },
+  {
+   "rank": 3,
+   "symbol": "AMD",
+   "rank_score": 1.676,
+   "price": 512.84,
+   "chg_1d": 0.0112,
+   "chg_5d": 0.2202,
+   "chg_21d": -0.0326,
+   "mom_12_1": 1.4331,
+   "rsi14": 57.6,
+   "rsi3": 90.4,
+   "zscore10": 1.94,
+   "vs_ma50": 0.0381,
+   "vs_ma200": 0.1337,
+   "atr_pct": 0.0715,
+   "vol_ratio": 1.07,
+   "dollar_vol": 13002362128,
+   "from_52w_high": -0.2103,
+   "from_52w_low": 1.6857,
+   "sector": "Information Technology",
+   "rel_chg_5d": 0.1317,
+   "rel_chg_21d": -0.111
+  },
+  {
+   "rank": 4,
+   "symbol": "MPC",
+   "rank_score": 1.1734,
+   "price": 359.81,
+   "chg_1d": 0.0193,
+   "chg_5d": 0.0348,
+   "chg_21d": -0.0376,
+   "mom_12_1": 1.2202,
+   "rsi14": 45.1,
+   "rsi3": 75.0,
+   "zscore10": 0.56,
+   "vs_ma50": -0.1054,
+   "vs_ma200": 0.1239,
+   "atr_pct": 0.0399,
+   "vol_ratio": 1.84,
+   "dollar_vol": 841575786,
+   "from_52w_high": -0.2559,
+   "from_52w_low": 1.2444,
+   "sector": "Energy",
+   "rel_chg_5d": 0.01,
+   "rel_chg_21d": -0.017
+  },
+  {
+   "rank": 5,
+   "symbol": "VLO",
+   "rank_score": 1.141,
+   "price": 357.36,
+   "chg_1d": 0.0284,
+   "chg_5d": 0.0749,
+   "chg_21d": 0.0435,
+   "mom_12_1": 1.121,
+   "rsi14": 54.1,
+   "rsi3": 85.9,
+   "zscore10": 1.63,
+   "vs_ma50": -0.0424,
+   "vs_ma200": 0.153,
+   "atr_pct": 0.0369,
+   "vol_ratio": 2.22,
+   "dollar_vol": 845942901,
+   "from_52w_high": -0.2199,
+   "from_52w_low": 1.2476,
+   "sector": "Energy",
+   "rel_chg_5d": 0.0501,
+   "rel_chg_21d": 0.0641
+  },
+  {
+   "rank": 6,
+   "symbol": "CRWD",
+   "rank_score": 1.0172,
+   "price": 255.14,
+   "chg_1d": 0.0582,
+   "chg_5d": 0.1026,
+   "chg_21d": 0.0764,
+   "mom_12_1": 1.0405,
+   "rsi14": 57.2,
+   "rsi3": 85.9,
+   "zscore10": 1.5,
+   "vs_ma50": 0.0656,
+   "vs_ma200": 0.3481,
+   "atr_pct": 0.0613,
+   "vol_ratio": 1.77,
+   "dollar_vol": 2800164806,
+   "from_52w_high": -0.0851,
+   "from_52w_low": 1.9138,
+   "sector": "Information Technology",
+   "rel_chg_5d": 0.0141,
+   "rel_chg_21d": -0.002
+  },
+  {
+   "rank": 7,
+   "symbol": "USO",
+   "rank_score": 1.0022,
+   "price": 136.62,
+   "chg_1d": 0.0044,
+   "chg_5d": 0.0601,
+   "chg_21d": 0.0037,
+   "mom_12_1": 1.0552,
+   "rsi14": 47.6,
+   "rsi3": 74.5,
+   "zscore10": 0.81,
+   "vs_ma50": -0.0679,
+   "vs_ma200": 0.0166,
+   "atr_pct": 0.0313,
+   "vol_ratio": 0.6,
+   "dollar_vol": 344366986,
+   "from_52w_high": -0.1941,
+   "from_52w_low": 1.0333,
+   "sector": "ETF",
+   "rel_chg_5d": 0.0566,
+   "rel_chg_21d": 0.0117
+  },
+  {
+   "rank": 8,
+   "symbol": "HPE",
+   "rank_score": 0.9403,
+   "price": 48.32,
+   "chg_1d": 0.0248,
+   "chg_5d": 0.1467,
+   "chg_21d": 0.0593,
+   "mom_12_1": 0.936,
+   "rsi14": 53.7,
+   "rsi3": 85.2,
+   "zscore10": 1.53,
+   "vs_ma50": -0.0419,
+   "vs_ma200": 0.0828,
+   "atr_pct": 0.0633,
+   "vol_ratio": 1.16,
+   "dollar_vol": 883428577,
+   "from_52w_high": -0.3398,
+   "from_52w_low": 1.4537,
+   "sector": "Information Technology",
+   "rel_chg_5d": 0.0582,
+   "rel_chg_21d": -0.0191
+  },
+  {
+   "rank": 9,
+   "symbol": "PSX",
+   "rank_score": 0.9035,
+   "price": 246.47,
+   "chg_1d": 0.0208,
+   "chg_5d": 0.0425,
+   "chg_21d": 0.0067,
+   "mom_12_1": 0.9288,
+   "rsi14": 49.6,
+   "rsi3": 77.2,
+   "zscore10": 0.7,
+   "vs_ma50": -0.0503,
+   "vs_ma200": 0.1536,
+   "atr_pct": 0.0324,
+   "vol_ratio": 1.73,
+   "dollar_vol": 797216511,
+   "from_52w_high": -0.1667,
+   "from_52w_low": 0.9798,
+   "sector": "Energy",
+   "rel_chg_5d": 0.0177,
+   "rel_chg_21d": 0.0273
+  },
+  {
+   "rank": 10,
+   "symbol": "PANW",
+   "rank_score": 0.853,
+   "price": 487.45,
+   "chg_1d": 0.0461,
+   "chg_5d": 0.1083,
+   "chg_21d": 0.434,
+   "mom_12_1": 0.946,
+   "rsi14": 70.0,
+   "rsi3": 89.7,
+   "zscore10": 2.02,
+   "vs_ma50": 0.2761,
+   "vs_ma200": 0.5872,
+   "atr_pct": 0.0518,
+   "vol_ratio": 1.69,
+   "dollar_vol": 3499139290,
+   "from_52w_high": 0.0,
+   "from_52w_low": 2.4407,
+   "sector": "Information Technology",
+   "rel_chg_5d": 0.0198,
+   "rel_chg_21d": 0.3556
+  },
+  {
+   "rank": 11,
+   "symbol": "VTRS",
+   "rank_score": 0.7742,
+   "price": 19.74,
+   "chg_1d": 0.0071,
+   "chg_5d": 0.0281,
+   "chg_21d": -0.0206,
+   "mom_12_1": 0.7042,
+   "rsi14": 51.5,
+   "rsi3": 66.5,
+   "zscore10": 0.16,
+   "vs_ma50": 0.0223,
+   "vs_ma200": 0.188,
+   "atr_pct": 0.0298,
+   "vol_ratio": 1.96,
+   "dollar_vol": 167464376,
+   "from_52w_high": -0.0569,
+   "from_52w_low": 0.7041,
+   "sector": "Health Care",
+   "rel_chg_5d": 0.0222,
+   "rel_chg_21d": -0.0148
+  },
+  {
+   "rank": 12,
+   "symbol": "TGT",
+   "rank_score": 0.7414,
+   "price": 166.83,
+   "chg_1d": 0.0223,
+   "chg_5d": 0.0154,
+   "chg_21d": 0.0054,
+   "mom_12_1": 0.7495,
+   "rsi14": 51.2,
+   "rsi3": 70.1,
+   "zscore10": 0.02,
+   "vs_ma50": 0.033,
+   "vs_ma200": 0.1785,
+   "atr_pct": 0.0314,
+   "vol_ratio": 1.97,
+   "dollar_vol": 663007576,
+   "from_52w_high": -0.0664,
+   "from_52w_low": 0.8307,
+   "sector": "Consumer Staples",
+   "rel_chg_5d": 0.0236,
+   "rel_chg_21d": 0.0348
+  },
+  {
+   "rank": 13,
+   "symbol": "CNC",
+   "rank_score": 0.7353,
+   "price": 62.35,
+   "chg_1d": 0.0019,
+   "chg_5d": 0.024,
+   "chg_21d": -0.0756,
+   "mom_12_1": 0.6721,
+   "rsi14": 45.6,
+   "rsi3": 70.9,
+   "zscore10": 0.59,
+   "vs_ma50": -0.0693,
+   "vs_ma200": 0.0516,
+   "atr_pct": 0.0454,
+   "vol_ratio": 2.18,
+   "dollar_vol": 295373986,
+   "from_52w_high": -0.1797,
+   "from_52w_low": 0.9607,
+   "sector": "Health Care",
+   "rel_chg_5d": 0.0181,
+   "rel_chg_21d": -0.0698
+  },
+  {
+   "rank": 14,
+   "symbol": "TXN",
+   "rank_score": 0.7124,
+   "price": 299.9,
+   "chg_1d": 0.031,
+   "chg_5d": 0.0872,
+   "chg_21d": 0.0255,
+   "mom_12_1": 0.6572,
+   "rsi14": 56.6,
+   "rsi3": 84.1,
+   "zscore10": 1.97,
+   "vs_ma50": 0.0452,
+   "vs_ma200": 0.1091,
+   "atr_pct": 0.0478,
+   "vol_ratio": 3.1,
+   "dollar_vol": 1987487922,
+   "from_52w_high": -0.0884,
+   "from_52w_low": 0.7663,
+   "sector": "Information Technology",
+   "rel_chg_5d": -0.0013,
+   "rel_chg_21d": -0.0529
+  },
+  {
+   "rank": 15,
+   "symbol": "CRL",
+   "rank_score": 0.7004,
+   "price": 345.66,
+   "chg_1d": 0.0134,
+   "chg_5d": 0.058,
+   "chg_21d": 0.0372,
+   "mom_12_1": 0.6917,
+   "rsi14": 54.6,
+   "rsi3": 82.0,
+   "zscore10": 1.18,
+   "vs_ma50": 0.0298,
+   "vs_ma200": 0.3998,
+   "atr_pct": 0.0409,
+   "vol_ratio": 1.27,
+   "dollar_vol": 283443596,
+   "from_52w_high": -0.0809,
+   "from_52w_low": 1.3055,
+   "sector": "Health Care",
+   "rel_chg_5d": 0.0521,
+   "rel_chg_21d": 0.043
+  },
+  {
+   "rank": 16,
+   "symbol": "FTNT",
+   "rank_score": 0.6605,
+   "price": 189.82,
+   "chg_1d": 0.0576,
+   "chg_5d": 0.0965,
+   "chg_21d": 0.4401,
+   "mom_12_1": 0.6484,
+   "rsi14": 68.3,
+   "rsi3": 89.2,
+   "zscore10": 2.12,
+   "vs_ma50": 0.2219,
+   "vs_ma200": 0.3606,
+   "atr_pct": 0.0531,
+   "vol_ratio": 2.79,
+   "dollar_vol": 909520671,
+   "from_52w_high": -0.0253,
+   "from_52w_low": 1.5232,
+   "sector": "Information Technology",
+   "rel_chg_5d": 0.008,
+   "rel_chg_21d": 0.3617
+  },
+  {
+   "rank": 17,
+   "symbol": "TRGP",
+   "rank_score": 0.6211,
+   "price": 305.66,
+   "chg_1d": 0.0225,
+   "chg_5d": 0.051,
+   "chg_21d": 0.0534,
+   "mom_12_1": 0.6282,
+   "rsi14": 56.0,
+   "rsi3": 76.3,
+   "zscore10": 0.45,
+   "vs_ma50": 0.0409,
+   "vs_ma200": 0.1268,
+   "atr_pct": 0.0303,
+   "vol_ratio": 1.52,
+   "dollar_vol": 363695593,
+   "from_52w_high": -0.0296,
+   "from_52w_low": 0.7841,
+   "sector": "Energy",
+   "rel_chg_5d": 0.0262,
+   "rel_chg_21d": 0.074
+  },
+  {
+   "rank": 18,
+   "symbol": "SWK",
+   "rank_score": 0.5885,
+   "price": 99.47,
+   "chg_1d": 0.0184,
+   "chg_5d": -0.022,
+   "chg_21d": -0.0956,
+   "mom_12_1": 0.5212,
+   "rsi14": 41.3,
+   "rsi3": 59.1,
+   "zscore10": -0.39,
+   "vs_ma50": -0.0415,
+   "vs_ma200": 0.1281,
+   "atr_pct": 0.0368,
+   "vol_ratio": 2.13,
+   "dollar_vol": 209629998,
+   "from_52w_high": -0.1529,
+   "from_52w_low": 0.5211,
+   "sector": "Industrials",
+   "rel_chg_5d": -0.0248,
+   "rel_chg_21d": -0.0962
+  },
+  {
+   "rank": 19,
+   "symbol": "ANET",
+   "rank_score": 0.585,
+   "price": 226.2,
+   "chg_1d": 0.0297,
+   "chg_5d": 0.1933,
+   "chg_21d": 0.1663,
+   "mom_12_1": 0.5213,
+   "rsi14": 68.2,
+   "rsi3": 96.3,
+   "zscore10": 2.12,
+   "vs_ma50": 0.2068,
+   "vs_ma200": 0.3004,
+   "atr_pct": 0.0533,
+   "vol_ratio": 1.8,
+   "dollar_vol": 1584536213,
+   "from_52w_high": 0.0,
+   "from_52w_low": 0.9478,
+   "sector": "Information Technology",
+   "rel_chg_5d": 0.1048,
+   "rel_chg_21d": 0.0879
+  },
+  {
+   "rank": 20,
+   "symbol": "RVTY",
+   "rank_score": 0.5791,
+   "price": 158.05,
+   "chg_1d": 0.0029,
+   "chg_5d": 0.071,
+   "chg_21d": 0.0369,
+   "mom_12_1": 0.5787,
+   "rsi14": 57.2,
+   "rsi3": 86.8,
+   "zscore10": 1.21,
+   "vs_ma50": 0.0215,
+   "vs_ma200": 0.3142,
+   "atr_pct": 0.0348,
+   "vol_ratio": 2.3,
+   "dollar_vol": 146199893,
+   "from_52w_high": -0.0466,
+   "from_52w_low": 0.9234,
+   "sector": "Health Care",
+   "rel_chg_5d": 0.0651,
+   "rel_chg_21d": 0.0427
+  },
+  {
+   "rank": 21,
+   "symbol": "NUE",
+   "rank_score": 0.5766,
+   "price": 266.66,
+   "chg_1d": 0.051,
+   "chg_5d": 0.0607,
+   "chg_21d": 0.0649,
+   "mom_12_1": 0.586,
+   "rsi14": 56.9,
+   "rsi3": 83.5,
+   "zscore10": 1.21,
+   "vs_ma50": 0.0349,
+   "vs_ma200": 0.1293,
+   "atr_pct": 0.0353,
+   "vol_ratio": 2.25,
+   "dollar_vol": 346090370,
+   "from_52w_high": -0.0396,
+   "from_52w_low": 0.7093,
+   "sector": "Materials",
+   "rel_chg_5d": 0.0757,
+   "rel_chg_21d": 0.1034
+  },
+  {
+   "rank": 22,
+   "symbol": "NTAP",
+   "rank_score": 0.5757,
+   "price": 198.07,
+   "chg_1d": 0.0384,
+   "chg_5d": 0.2068,
+   "chg_21d": 0.1503,
+   "mom_12_1": 0.5638,
+   "rsi14": 61.4,
+   "rsi3": 91.5,
+   "zscore10": 2.08,
+   "vs_ma50": 0.0459,
+   "vs_ma200": 0.2202,
+   "atr_pct": 0.0497,
+   "vol_ratio": 1.52,
+   "dollar_vol": 338440131,
+   "from_52w_high": -0.1719,
+   "from_52w_low": 1.1267,
+   "sector": "Information Technology",
+   "rel_chg_5d": 0.1183,
+   "rel_chg_21d": 0.0719
+  },
+  {
+   "rank": 23,
+   "symbol": "BEN",
+   "rank_score": 0.527,
+   "price": 31.12,
+   "chg_1d": -0.0045,
+   "chg_5d": -0.0189,
+   "chg_21d": -0.0964,
+   "mom_12_1": 0.4609,
+   "rsi14": 39.7,
+   "rsi3": 48.3,
+   "zscore10": -0.54,
+   "vs_ma50": -0.0524,
+   "vs_ma200": 0.0028,
+   "atr_pct": 0.0326,
+   "vol_ratio": 1.55,
+   "dollar_vol": 110675248,
+   "from_52w_high": -0.1427,
+   "from_52w_low": 0.4161,
+   "sector": "Financials",
+   "rel_chg_5d": -0.0252,
+   "rel_chg_21d": -0.0468
+  },
+  {
+   "rank": 24,
+   "symbol": "WST",
+   "rank_score": 0.5056,
+   "price": 376.83,
+   "chg_1d": 0.0051,
+   "chg_5d": 0.0281,
+   "chg_21d": -0.0673,
+   "mom_12_1": 0.4809,
+   "rsi14": 49.4,
+   "rsi3": 64.5,
+   "zscore10": 1.11,
+   "vs_ma50": -0.0279,
+   "vs_ma200": 0.1177,
+   "atr_pct": 0.0318,
+   "vol_ratio": 1.26,
+   "dollar_vol": 307221547,
+   "from_52w_high": -0.0981,
+   "from_52w_low": 0.635,
+   "sector": "Health Care",
+   "rel_chg_5d": 0.0222,
+   "rel_chg_21d": -0.0615
+  },
+  {
+   "rank": 25,
+   "symbol": "HUM",
+   "rank_score": 0.5015,
+   "price": 431.75,
+   "chg_1d": 0.0062,
+   "chg_5d": 0.0409,
+   "chg_21d": 0.1192,
+   "mom_12_1": 0.4768,
+   "rsi14": 56.4,
+   "rsi3": 79.9,
+   "zscore10": 1.37,
+   "vs_ma50": 0.0267,
+   "vs_ma200": 0.2544,
+   "atr_pct": 0.0412,
+   "vol_ratio": 0.95,
+   "dollar_vol": 651434031,
+   "from_52w_high": -0.064,
+   "from_52w_low": 1.6632,
+   "sector": "Health Care",
+   "rel_chg_5d": 0.035,
+   "rel_chg_21d": 0.125
+  },
+  {
+   "rank": 26,
+   "symbol": "HAS",
+   "rank_score": 0.5005,
+   "price": 112.37,
+   "chg_1d": -0.0241,
+   "chg_5d": -0.0545,
+   "chg_21d": -0.0528,
+   "mom_12_1": 0.4387,
+   "rsi14": 45.4,
+   "rsi3": 19.7,
+   "zscore10": -1.96,
+   "vs_ma50": -0.0092,
+   "vs_ma200": 0.1839,
+   "atr_pct": 0.0332,
+   "vol_ratio": 1.65,
+   "dollar_vol": 326838824,
+   "from_52w_high": -0.0885,
+   "from_52w_low": 0.5013,
+   "sector": "Consumer Discretionary",
+   "rel_chg_5d": -0.0357,
+   "rel_chg_21d": -0.013
+  },
+  {
+   "rank": 27,
+   "symbol": "CPAY",
+   "rank_score": 0.4752,
+   "price": 471.49,
+   "chg_1d": 0.0194,
+   "chg_5d": 0.0812,
+   "chg_21d": 0.0357,
+   "mom_12_1": 0.418,
+   "rsi14": 62.8,
+   "rsi3": 86.9,
+   "zscore10": 1.44,
+   "vs_ma50": 0.0858,
+   "vs_ma200": 0.2543,
+   "atr_pct": 0.0289,
+   "vol_ratio": 2.04,
+   "dollar_vol": 263855621,
+   "from_52w_high": 0.0,
+   "from_52w_low": 0.658,
+   "sector": "Financials",
+   "rel_chg_5d": 0.0749,
+   "rel_chg_21d": 0.0853
+  },
+  {
+   "rank": 28,
+   "symbol": "EOG",
+   "rank_score": 0.4746,
+   "price": 141.44,
+   "chg_1d": 0.0205,
+   "chg_5d": 0.0103,
+   "chg_21d": -0.0551,
+   "mom_12_1": 0.5032,
+   "rsi14": 42.0,
+   "rsi3": 65.5,
+   "zscore10": -0.19,
+   "vs_ma50": -0.0657,
+   "vs_ma200": 0.0017,
+   "atr_pct": 0.0266,
+   "vol_ratio": 2.21,
+   "dollar_vol": 547751563,
+   "from_52w_high": -0.1456,
+   "from_52w_low": 0.4318,
+   "sector": "Energy",
+   "rel_chg_5d": -0.0145,
+   "rel_chg_21d": -0.0345
+  },
+  {
+   "rank": 29,
+   "symbol": "DGX",
+   "rank_score": 0.4744,
+   "price": 271.81,
+   "chg_1d": 0.0018,
+   "chg_5d": 0.0279,
+   "chg_21d": 0.0467,
+   "mom_12_1": 0.4956,
+   "rsi14": 63.5,
+   "rsi3": 82.5,
+   "zscore10": 1.1,
+   "vs_ma50": 0.0653,
+   "vs_ma200": 0.2226,
+   "atr_pct": 0.0201,
+   "vol_ratio": 1.22,
+   "dollar_vol": 271435381,
+   "from_52w_high": 0.0,
+   "from_52w_low": 0.5931,
+   "sector": "Health Care",
+   "rel_chg_5d": 0.022,
+   "rel_chg_21d": 0.0525
+  },
+  {
+   "rank": 30,
+   "symbol": "HST",
+   "rank_score": 0.4736,
+   "price": 24.03,
+   "chg_1d": 0.0008,
+   "chg_5d": -0.0411,
+   "chg_21d": -0.0521,
+   "mom_12_1": 0.4321,
+   "rsi14": 39.2,
+   "rsi3": 34.9,
+   "zscore10": -0.94,
+   "vs_ma50": -0.0347,
+   "vs_ma200": 0.0702,
+   "atr_pct": 0.0229,
+   "vol_ratio": 1.57,
+   "dollar_vol": 193010158,
+   "from_52w_high": -0.0797,
+   "from_52w_low": 0.4351,
+   "sector": "Real Estate",
+   "rel_chg_5d": -0.0507,
+   "rel_chg_21d": -0.058
+  },
+  {
+   "rank": 31,
+   "symbol": "BIIB",
+   "rank_score": 0.4608,
+   "price": 298.74,
+   "chg_1d": 0.0075,
+   "chg_5d": -0.0103,
+   "chg_21d": 0.1883,
+   "mom_12_1": 0.4545,
+   "rsi14": 64.1,
+   "rsi3": 56.4,
+   "zscore10": -0.07,
+   "vs_ma50": 0.1449,
+   "vs_ma200": 0.3847,
+   "atr_pct": 0.0341,
+   "vol_ratio": 2.25,
+   "dollar_vol": 389055990,
+   "from_52w_high": -0.0309,
+   "from_52w_low": 0.8169,
+   "sector": "Health Care",
+   "rel_chg_5d": -0.0162,
+   "rel_chg_21d": 0.1941
+  },
+  {
+   "rank": 32,
+   "symbol": "LH",
+   "rank_score": 0.4602,
+   "price": 380.37,
+   "chg_1d": -0.004,
+   "chg_5d": 0.0064,
+   "chg_21d": 0.0279,
+   "mom_12_1": 0.4745,
+   "rsi14": 59.1,
+   "rsi3": 57.4,
+   "zscore10": 0.04,
+   "vs_ma50": 0.0601,
+   "vs_ma200": 0.2564,
+   "atr_pct": 0.0198,
+   "vol_ratio": 1.51,
+   "dollar_vol": 229019614,
+   "from_52w_high": -0.0156,
+   "from_52w_low": 0.5333,
+   "sector": "Health Care",
+   "rel_chg_5d": 0.0005,
+   "rel_chg_21d": 0.0337
+  },
+  {
+   "rank": 33,
+   "symbol": "BBY",
+   "rank_score": 0.4594,
+   "price": 95.92,
+   "chg_1d": 0.0265,
+   "chg_5d": -0.0065,
+   "chg_21d": -0.0339,
+   "mom_12_1": 0.438,
+   "rsi14": 46.3,
+   "rsi3": 66.1,
+   "zscore10": -0.14,
+   "vs_ma50": -0.0144,
+   "vs_ma200": 0.208,
+   "atr_pct": 0.0371,
+   "vol_ratio": 1.88,
+   "dollar_vol": 312300673,
+   "from_52w_high": -0.0882,
+   "from_52w_low": 0.7872,
+   "sector": "Consumer Discretionary",
+   "rel_chg_5d": 0.0123,
+   "rel_chg_21d": 0.0059
+  },
+  {
+   "rank": 34,
+   "symbol": "COP",
+   "rank_score": 0.456,
+   "price": 129.81,
+   "chg_1d": 0.0216,
+   "chg_5d": 0.0112,
+   "chg_21d": -0.0342,
+   "mom_12_1": 0.5057,
+   "rsi14": 43.5,
+   "rsi3": 69.4,
+   "zscore10": -0.06,
+   "vs_ma50": -0.0613,
+   "vs_ma200": 0.0399,
+   "atr_pct": 0.0269,
+   "vol_ratio": 2.43,
+   "dollar_vol": 875272367,
+   "from_52w_high": -0.1517,
+   "from_52w_low": 0.4589,
+   "sector": "Energy",
+   "rel_chg_5d": -0.0136,
+   "rel_chg_21d": -0.0136
+  },
+  {
+   "rank": 35,
+   "symbol": "PWR",
+   "rank_score": 0.4558,
+   "price": 658.01,
+   "chg_1d": 0.0084,
+   "chg_5d": 0.1039,
+   "chg_21d": 0.092,
+   "mom_12_1": 0.3954,
+   "rsi14": 57.7,
+   "rsi3": 84.4,
+   "zscore10": 1.63,
+   "vs_ma50": 0.0769,
+   "vs_ma200": 0.0247,
+   "atr_pct": 0.0485,
+   "vol_ratio": 0.99,
+   "dollar_vol": 1004802245,
+   "from_52w_high": -0.1618,
+   "from_52w_low": 0.5934,
+   "sector": "Industrials",
+   "rel_chg_5d": 0.1011,
+   "rel_chg_21d": 0.0914
+  },
+  {
+   "rank": 36,
+   "symbol": "MPWR",
+   "rank_score": 0.4467,
+   "price": 1537.67,
+   "chg_1d": -0.0015,
+   "chg_5d": 0.1296,
+   "chg_21d": 0.173,
+   "mom_12_1": 0.4035,
+   "rsi14": 61.0,
+   "rsi3": 85.1,
+   "zscore10": 1.86,
+   "vs_ma50": 0.1836,
+   "vs_ma200": 0.1427,
+   "atr_pct": 0.0611,
+   "vol_ratio": 1.68,
+   "dollar_vol": 1094426874,
+   "from_52w_high": -0.0873,
+   "from_52w_low": 0.705,
+   "sector": "Information Technology",
+   "rel_chg_5d": 0.0411,
+   "rel_chg_21d": 0.0946
+  },
+  {
+   "rank": 37,
+   "symbol": "KEYS",
+   "rank_score": 0.4421,
+   "price": 332.78,
+   "chg_1d": 0.0067,
+   "chg_5d": 0.1249,
+   "chg_21d": 0.1623,
+   "mom_12_1": 0.4104,
+   "rsi14": 63.6,
+   "rsi3": 92.9,
+   "zscore10": 1.83,
+   "vs_ma50": 0.0813,
+   "vs_ma200": 0.0239,
+   "atr_pct": 0.0409,
+   "vol_ratio": 1.19,
+   "dollar_vol": 430089168,
+   "from_52w_high": -0.1424,
+   "from_52w_low": 0.6678,
+   "sector": "Information Technology",
+   "rel_chg_5d": 0.0364,
+   "rel_chg_21d": 0.0839
+  },
+  {
+   "rank": 38,
+   "symbol": "CBOE",
+   "rank_score": 0.4372,
+   "price": 370.69,
+   "chg_1d": 0.0178,
+   "chg_5d": -0.0101,
+   "chg_21d": 0.0325,
+   "mom_12_1": 0.449,
+   "rsi14": 55.1,
+   "rsi3": 57.3,
+   "zscore10": -0.45,
+   "vs_ma50": 0.0639,
+   "vs_ma200": 0.2131,
+   "atr_pct": 0.0297,
+   "vol_ratio": 1.6,
+   "dollar_vol": 309263788,
+   "from_52w_high": -0.0464,
+   "from_52w_low": 0.6096,
+   "sector": "Financials",
+   "rel_chg_5d": -0.0164,
+   "rel_chg_21d": 0.0821
+  },
+  {
+   "rank": 39,
+   "symbol": "BDX",
+   "rank_score": 0.4343,
+   "price": 207.93,
+   "chg_1d": 0.003,
+   "chg_5d": -0.0086,
+   "chg_21d": -0.0329,
+   "mom_12_1": 0.4165,
+   "rsi14": 47.8,
+   "rsi3": 52.8,
+   "zscore10": -0.34,
+   "vs_ma50": 0.0111,
+   "vs_ma200": 0.2123,
+   "atr_pct": 0.0235,
+   "vol_ratio": 1.51,
+   "dollar_vol": 363823800,
+   "from_52w_high": -0.0554,
+   "from_52w_low": 0.4939,
+   "sector": "Health Care",
+   "rel_chg_5d": -0.0145,
+   "rel_chg_21d": -0.0271
+  },
+  {
+   "rank": 40,
+   "symbol": "GWW",
+   "rank_score": 0.4305,
+   "price": 1427.24,
+   "chg_1d": 0.0185,
+   "chg_5d": 0.0013,
+   "chg_21d": -0.0144,
+   "mom_12_1": 0.4073,
+   "rsi14": 51.2,
+   "rsi3": 70.9,
+   "zscore10": -0.03,
+   "vs_ma50": 0.0156,
+   "vs_ma200": 0.1089,
+   "atr_pct": 0.0229,
+   "vol_ratio": 1.71,
+   "dollar_vol": 355830030,
+   "from_52w_high": -0.0502,
+   "from_52w_low": 0.4327,
+   "sector": "Industrials",
+   "rel_chg_5d": -0.0015,
+   "rel_chg_21d": -0.015
+  }
+ ],
+ "market_filter_pass": false,
+ "scan": {
+  "gainers": [
+   {
+    "symbol": "APP",
+    "price": 491.71,
+    "chg_1d": 0.0925,
+    "vol_ratio": 2.33,
+    "rsi14": 72.2,
+    "vs_ma200": 0.2173,
+    "from_52w_high": -0.3297
+   },
+   {
+    "symbol": "RDDT",
+    "price": 107.84,
+    "chg_1d": 0.0727,
+    "vol_ratio": 2.88,
+    "rsi14": 60.3,
+    "vs_ma200": -0.2676,
+    "from_52w_high": -0.5835
+   },
+   {
+    "symbol": "NCLH",
+    "price": 19.51,
+    "chg_1d": 0.0696,
+    "vol_ratio": 2.49,
+    "rsi14": 61.0,
+    "vs_ma200": 0.0878,
+    "from_52w_high": -0.2202
+   },
+   {
+    "symbol": "CCL",
+    "price": 31.25,
+    "chg_1d": 0.0651,
+    "vol_ratio": 3.93,
+    "rsi14": 62.9,
+    "vs_ma200": 0.1754,
+    "from_52w_high": -0.0611
+   },
+   {
+    "symbol": "AXON",
+    "price": 440.81,
+    "chg_1d": 0.0632,
+    "vol_ratio": 2.07,
+    "rsi14": 69.4,
+    "vs_ma200": -0.0267,
+    "from_52w_high": -0.3173
+   },
+   {
+    "symbol": "CHTR",
+    "price": 183.91,
+    "chg_1d": 0.0622,
+    "vol_ratio": 1.45,
+    "rsi14": 73.2,
+    "vs_ma200": 0.2036,
+    "from_52w_high": -0.259
+   },
+   {
+    "symbol": "AKAM",
+    "price": 119.17,
+    "chg_1d": 0.06,
+    "vol_ratio": 1.39,
+    "rsi14": 71.6,
+    "vs_ma200": 0.0637,
+    "from_52w_high": -0.2605
+   },
+   {
+    "symbol": "DRI",
+    "price": 245.37,
+    "chg_1d": 0.0599,
+    "vol_ratio": 3.05,
+    "rsi14": 63.2,
+    "vs_ma200": 0.1811,
+    "from_52w_high": 0.0
+   },
+   {
+    "symbol": "RCL",
+    "price": 325.23,
+    "chg_1d": 0.0591,
+    "vol_ratio": 1.82,
+    "rsi14": 54.0,
+    "vs_ma200": 0.1344,
+    "from_52w_high": -0.0501
+   },
+   {
+    "symbol": "CRWD",
+    "price": 255.14,
+    "chg_1d": 0.0582,
+    "vol_ratio": 1.77,
+    "rsi14": 57.2,
+    "vs_ma200": 0.3481,
+    "from_52w_high": -0.0851
+   },
+   {
+    "symbol": "FTNT",
+    "price": 189.82,
+    "chg_1d": 0.0576,
+    "vol_ratio": 2.79,
+    "rsi14": 68.3,
+    "vs_ma200": 0.3606,
+    "from_52w_high": -0.0253
+   },
+   {
+    "symbol": "TTD",
+    "price": 15.5,
+    "chg_1d": 0.0566,
+    "vol_ratio": 1.65,
+    "rsi14": 58.3,
+    "vs_ma200": -0.1226,
+    "from_52w_high": -0.6136
+   },
+   {
+    "symbol": "TMUS",
+    "price": 164.96,
+    "chg_1d": 0.0542,
+    "vol_ratio": 2.62,
+    "rsi14": 53.4,
+    "vs_ma200": -0.0744,
+    "from_52w_high": -0.2418
+   },
+   {
+    "symbol": "NUE",
+    "price": 266.66,
+    "chg_1d": 0.051,
+    "vol_ratio": 2.25,
+    "rsi14": 56.9,
+    "vs_ma200": 0.1293,
+    "from_52w_high": -0.0396
+   },
+   {
+    "symbol": "PLTR",
+    "price": 204.26,
+    "chg_1d": 0.0486,
+    "vol_ratio": 1.98,
+    "rsi14": 67.6,
+    "vs_ma200": 0.294,
+    "from_52w_high": -0.0229
+   }
+  ],
+  "losers": [
+   {
+    "symbol": "NKE",
+    "price": 31.75,
+    "chg_1d": -0.0665,
+    "vol_ratio": 2.74,
+    "rsi14": 34.6,
+    "vs_ma200": -0.2183,
+    "from_52w_high": -0.5028
+   },
+   {
+    "symbol": "MU",
+    "price": 806.37,
+    "chg_1d": -0.0622,
+    "vol_ratio": 1.63,
+    "rsi14": 54.7,
+    "vs_ma200": 0.0051,
+    "from_52w_high": -0.3353
+   },
+   {
+    "symbol": "VIXY",
+    "price": 18.45,
+    "chg_1d": -0.0519,
+    "vol_ratio": 0.6,
+    "rsi14": 44.1,
+    "vs_ma200": -0.181,
+    "from_52w_high": -0.5174
+   },
+   {
+    "symbol": "SNDK",
+    "price": 92.32,
+    "chg_1d": -0.0438,
+    "vol_ratio": 1.16,
+    "rsi14": 45.1,
+    "vs_ma200": -0.4299,
+    "from_52w_high": -0.6837
+   },
+   {
+    "symbol": "WDC",
+    "price": 365.1,
+    "chg_1d": -0.0393,
+    "vol_ratio": 1.84,
+    "rsi14": 59.8,
+    "vs_ma200": -0.1423,
+    "from_52w_high": -0.5103
+   },
+   {
+    "symbol": "PODD",
+    "price": 137.76,
+    "chg_1d": -0.0383,
+    "vol_ratio": 1.32,
+    "rsi14": 47.8,
+    "vs_ma200": -0.1366,
+    "from_52w_high": -0.5395
+   },
+   {
+    "symbol": "TER",
+    "price": 245.48,
+    "chg_1d": -0.0381,
+    "vol_ratio": 1.77,
+    "rsi14": 51.1,
+    "vs_ma200": -0.2799,
+    "from_52w_high": -0.4921
+   },
+   {
+    "symbol": "NVR",
+    "price": 4857.2,
+    "chg_1d": -0.0316,
+    "vol_ratio": 1.93,
+    "rsi14": 28.9,
+    "vs_ma200": -0.2178,
+    "from_52w_high": -0.4001
+   },
+   {
+    "symbol": "LEN",
+    "price": 64.02,
+    "chg_1d": -0.0313,
+    "vol_ratio": 2.12,
+    "rsi14": 24.5,
+    "vs_ma200": -0.2456,
+    "from_52w_high": -0.4692
+   },
+   {
+    "symbol": "GIS",
+    "price": 29.93,
+    "chg_1d": -0.0282,
+    "vol_ratio": 2.32,
+    "rsi14": 29.8,
+    "vs_ma200": -0.136,
+    "from_52w_high": -0.3562
+   },
+   {
+    "symbol": "STX",
+    "price": 613.57,
+    "chg_1d": -0.0273,
+    "vol_ratio": 1.81,
+    "rsi14": 57.5,
+    "vs_ma200": -0.1421,
+    "from_52w_high": -0.4383
+   },
+   {
+    "symbol": "HAS",
+    "price": 112.37,
+    "chg_1d": -0.0241,
+    "vol_ratio": 1.65,
+    "rsi14": 45.4,
+    "vs_ma200": 0.1839,
+    "from_52w_high": -0.0885
+   },
+   {
+    "symbol": "CTVA",
+    "price": 7.73,
+    "chg_1d": -0.0228,
+    "vol_ratio": 1.73,
+    "rsi14": 34.1,
+    "vs_ma200": -0.3356,
+    "from_52w_high": -0.4617
+   },
+   {
+    "symbol": "SLV",
+    "price": 38.51,
+    "chg_1d": -0.0199,
+    "vol_ratio": 0.86,
+    "rsi14": 40.9,
+    "vs_ma200": -0.3323,
+    "from_52w_high": -0.6353
+   },
+   {
+    "symbol": "LULU",
+    "price": 90.66,
+    "chg_1d": -0.0185,
+    "vol_ratio": 1.25,
+    "rsi14": 36.2,
+    "vs_ma200": -0.2474,
+    "from_52w_high": -0.58
+   }
+  ],
+  "unusual_volume": [
+   {
+    "symbol": "ARE",
+    "price": 38.42,
+    "chg_1d": -0.0018,
+    "vol_ratio": 8.8,
+    "rsi14": 40.2,
+    "vs_ma200": -0.173,
+    "from_52w_high": -0.3276
+   },
+   {
+    "symbol": "MOS",
+    "price": 21.41,
+    "chg_1d": 0.0383,
+    "vol_ratio": 8.22,
+    "rsi14": 56.1,
+    "vs_ma200": -0.0373,
+    "from_52w_high": -0.2974
+   },
+   {
+    "symbol": "KMB",
+    "price": 102.83,
+    "chg_1d": 0.0053,
+    "vol_ratio": 7.91,
+    "rsi14": 41.0,
+    "vs_ma200": 0.0168,
+    "from_52w_high": -0.0823
+   },
+   {
+    "symbol": "HLT",
+    "price": 350.59,
+    "chg_1d": 0.0002,
+    "vol_ratio": 7.57,
+    "rsi14": 37.0,
+    "vs_ma200": 0.06,
+    "from_52w_high": -0.0764
+   },
+   {
+    "symbol": "GM",
+    "price": 85.1,
+    "chg_1d": 0.0208,
+    "vol_ratio": 7.34,
+    "rsi14": 54.2,
+    "vs_ma200": 0.0532,
+    "from_52w_high": -0.0773
+   },
+   {
+    "symbol": "ODFL",
+    "price": 168.94,
+    "chg_1d": 0.0075,
+    "vol_ratio": 6.89,
+    "rsi14": 45.2,
+    "vs_ma200": -0.1474,
+    "from_52w_high": -0.3187
+   },
+   {
+    "symbol": "DXCM",
+    "price": 79.15,
+    "chg_1d": -0.0044,
+    "vol_ratio": 5.64,
+    "rsi14": 49.1,
+    "vs_ma200": 0.0404,
+    "from_52w_high": -0.1428
+   },
+   {
+    "symbol": "BRK-B",
+    "price": 576.17,
+    "chg_1d": 0.0169,
+    "vol_ratio": 4.42,
+    "rsi14": 56.8,
+    "vs_ma200": 0.1305,
+    "from_52w_high": -0.0283
+   },
+   {
+    "symbol": "GRMN",
+    "price": 274.54,
+    "chg_1d": 0.0051,
+    "vol_ratio": 4.37,
+    "rsi14": 43.8,
+    "vs_ma200": 0.0472,
+    "from_52w_high": -0.1166
+   },
+   {
+    "symbol": "CCL",
+    "price": 31.25,
+    "chg_1d": 0.0651,
+    "vol_ratio": 3.93,
+    "rsi14": 62.9,
+    "vs_ma200": 0.1754,
+    "from_52w_high": -0.0611
+   },
+   {
+    "symbol": "GL",
+    "price": 138.4,
+    "chg_1d": -0.0063,
+    "vol_ratio": 3.9,
+    "rsi14": 22.1,
+    "vs_ma200": -0.1419,
+    "from_52w_high": -0.2545
+   },
+   {
+    "symbol": "MAS",
+    "price": 77.47,
+    "chg_1d": 0.0048,
+    "vol_ratio": 3.68,
+    "rsi14": 34.7,
+    "vs_ma200": 0.0683,
+    "from_52w_high": -0.119
+   },
+   {
+    "symbol": "ACN",
+    "price": 222.15,
+    "chg_1d": 0.0382,
+    "vol_ratio": 3.67,
+    "rsi14": 42.2,
+    "vs_ma200": 0.1717,
+    "from_52w_high": -0.2079
+   },
+   {
+    "symbol": "ACGL",
+    "price": 100.19,
+    "chg_1d": 0.0048,
+    "vol_ratio": 3.66,
+    "rsi14": 36.1,
+    "vs_ma200": 0.0182,
+    "from_52w_high": -0.0965
+   },
+   {
+    "symbol": "BX",
+    "price": 113.67,
+    "chg_1d": 0.0177,
+    "vol_ratio": 3.5,
+    "rsi14": 45.8,
+    "vs_ma200": -0.0505,
+    "from_52w_high": -0.2761
+   }
+  ],
+  "breakouts": [
+   {
+    "symbol": "ANET",
+    "price": 226.2,
+    "chg_1d": 0.0297,
+    "vol_ratio": 1.8,
+    "rsi14": 68.2,
+    "vs_ma200": 0.3004,
+    "from_52w_high": 0.0
+   },
+   {
+    "symbol": "CSCO",
+    "price": 130.97,
+    "chg_1d": 0.0459,
+    "vol_ratio": 2.66,
+    "rsi14": 76.1,
+    "vs_ma200": 0.2463,
+    "from_52w_high": 0.0
+   },
+   {
+    "symbol": "CDW",
+    "price": 186.1,
+    "chg_1d": 0.0322,
+    "vol_ratio": 2.1,
+    "rsi14": 62.0,
+    "vs_ma200": 0.3364,
+    "from_52w_high": 0.0
+   },
+   {
+    "symbol": "PANW",
+    "price": 487.45,
+    "chg_1d": 0.0461,
+    "vol_ratio": 1.69,
+    "rsi14": 70.0,
+    "vs_ma200": 0.5872,
+    "from_52w_high": 0.0
+   },
+   {
+    "symbol": "CPAY",
+    "price": 471.49,
+    "chg_1d": 0.0194,
+    "vol_ratio": 2.04,
+    "rsi14": 62.8,
+    "vs_ma200": 0.2543,
+    "from_52w_high": 0.0
+   },
+   {
+    "symbol": "DRI",
+    "price": 245.37,
+    "chg_1d": 0.0599,
+    "vol_ratio": 3.05,
+    "rsi14": 63.2,
+    "vs_ma200": 0.1811,
+    "from_52w_high": 0.0
+   },
+   {
+    "symbol": "WAT",
+    "price": 483.29,
+    "chg_1d": -0.0023,
+    "vol_ratio": 1.35,
+    "rsi14": 58.7,
+    "vs_ma200": 0.2428,
+    "from_52w_high": -0.0065
+   },
+   {
+    "symbol": "A",
+    "price": 184.58,
+    "chg_1d": -0.0033,
+    "vol_ratio": 1.79,
+    "rsi14": 57.9,
+    "vs_ma200": 0.2807,
+    "from_52w_high": -0.0033
+   },
+   {
+    "symbol": "AMT",
+    "price": 198.26,
+    "chg_1d": 0.0109,
+    "vol_ratio": 2.05,
+    "rsi14": 67.2,
+    "vs_ma200": 0.1251,
+    "from_52w_high": 0.0
+   },
+   {
+    "symbol": "DGX",
+    "price": 271.81,
+    "chg_1d": 0.0018,
+    "vol_ratio": 1.22,
+    "rsi14": 63.5,
+    "vs_ma200": 0.2226,
+    "from_52w_high": 0.0
+   },
+   {
+    "symbol": "UUP",
+    "price": 30.49,
+    "chg_1d": 0.0049,
+    "vol_ratio": 0.73,
+    "rsi14": 70.6,
+    "vs_ma200": 0.0744,
+    "from_52w_high": -0.0003
+   },
+   {
+    "symbol": "WELL",
+    "price": 253.47,
+    "chg_1d": -0.0039,
+    "vol_ratio": 2.88,
+    "rsi14": 59.0,
+    "vs_ma200": 0.1232,
+    "from_52w_high": -0.004
+   },
+   {
+    "symbol": "PTC",
+    "price": 195.9,
+    "chg_1d": -0.004,
+    "vol_ratio": 3.42,
+    "rsi14": 56.3,
+    "vs_ma200": 0.276,
+    "from_52w_high": -0.0051
+   }
+  ],
+  "breakdowns": [
+   {
+    "symbol": "LEN",
+    "price": 64.02,
+    "chg_1d": -0.0313,
+    "vol_ratio": 2.12,
+    "rsi14": 24.5,
+    "vs_ma200": -0.2456,
+    "from_52w_high": -0.4692
+   },
+   {
+    "symbol": "BLDR",
+    "price": 47.27,
+    "chg_1d": -0.0094,
+    "vol_ratio": 1.56,
+    "rsi14": 32.5,
+    "vs_ma200": -0.3297,
+    "from_52w_high": -0.6335
+   },
+   {
+    "symbol": "DHI",
+    "price": 130.6,
+    "chg_1d": -0.0132,
+    "vol_ratio": 2.17,
+    "rsi14": 31.9,
+    "vs_ma200": -0.0994,
+    "from_52w_high": -0.2143
+   },
+   {
+    "symbol": "NVR",
+    "price": 4857.2,
+    "chg_1d": -0.0316,
+    "vol_ratio": 1.93,
+    "rsi14": 28.9,
+    "vs_ma200": -0.2178,
+    "from_52w_high": -0.4001
+   },
+   {
+    "symbol": "NKE",
+    "price": 31.75,
+    "chg_1d": -0.0665,
+    "vol_ratio": 2.74,
+    "rsi14": 34.6,
+    "vs_ma200": -0.2183,
+    "from_52w_high": -0.5028
+   },
+   {
+    "symbol": "LULU",
+    "price": 90.66,
+    "chg_1d": -0.0185,
+    "vol_ratio": 1.25,
+    "rsi14": 36.2,
+    "vs_ma200": -0.2474,
+    "from_52w_high": -0.58
+   },
+   {
+    "symbol": "GIS",
+    "price": 29.93,
+    "chg_1d": -0.0282,
+    "vol_ratio": 2.32,
+    "rsi14": 29.8,
+    "vs_ma200": -0.136,
+    "from_52w_high": -0.3562
+   },
+   {
+    "symbol": "PCAR",
+    "price": 103.61,
+    "chg_1d": 0.0034,
+    "vol_ratio": 2.04,
+    "rsi14": 41.3,
+    "vs_ma200": -0.1099,
+    "from_52w_high": -0.2459
+   },
+   {
+    "symbol": "L",
+    "price": 103.13,
+    "chg_1d": 0.0059,
+    "vol_ratio": 1.94,
+    "rsi14": 30.4,
+    "vs_ma200": -0.0583,
+    "from_52w_high": -0.1353
+   },
+   {
+    "symbol": "CARR",
+    "price": 49.19,
+    "chg_1d": 0.001,
+    "vol_ratio": 1.92,
+    "rsi14": 36.0,
+    "vs_ma200": -0.1797,
+    "from_52w_high": -0.3477
+   },
+   {
+    "symbol": "HRL",
+    "price": 18.31,
+    "chg_1d": -0.0092,
+    "vol_ratio": 1.58,
+    "rsi14": 30.4,
+    "vs_ma200": -0.1617,
+    "from_52w_high": -0.2903
+   },
+   {
+    "symbol": "CI",
+    "price": 254.72,
+    "chg_1d": 0.0038,
+    "vol_ratio": 1.57,
+    "rsi14": 35.4,
+    "vs_ma200": -0.0834,
+    "from_52w_high": -0.1889
+   },
+   {
+    "symbol": "HIG",
+    "price": 124.31,
+    "chg_1d": 0.0027,
+    "vol_ratio": 2.11,
+    "rsi14": 30.3,
+    "vs_ma200": -0.0696,
+    "from_52w_high": -0.1387
+   },
+   {
+    "symbol": "SNA",
+    "price": 340.58,
+    "chg_1d": 0.0039,
+    "vol_ratio": 2.56,
+    "rsi14": 37.3,
+    "vs_ma200": -0.0854,
+    "from_52w_high": -0.1764
+   },
+   {
+    "symbol": "MTB",
+    "price": 188.84,
+    "chg_1d": 0.0047,
+    "vol_ratio": 1.97,
+    "rsi14": 29.0,
+    "vs_ma200": -0.14,
+    "from_52w_high": -0.2457
+   }
+  ]
+ },
+ "watchlist": {
+  "SPG": "保有中",
+  "CAH": "保有中",
+  "USO": "保有中",
+  "MRNA": "買い候補",
+  "MU": "買い候補",
+  "AMD": "買い候補",
+  "MPC": "買い候補",
+  "VLO": "買い候補",
+  "CRWD": "買い候補",
+  "HPE": "買い候補",
+  "PSX": "買い候補",
+  "PANW": "買い候補",
+  "VTRS": "買い候補",
+  "TGT": "買い候補",
+  "CNC": "買い候補",
+  "TXN": "買い候補",
+  "ARE": "出来高異常",
+  "MOS": "出来高異常",
+  "KMB": "出来高異常",
+  "HLT": "出来高異常",
+  "GM": "出来高異常",
+  "ODFL": "出来高異常",
+  "DXCM": "出来高異常",
+  "APP": "大幅高",
+  "RDDT": "大幅高",
+  "NCLH": "大幅高",
+  "CCL": "大幅高",
+  "AXON": "大幅高",
+  "CHTR": "大幅高",
+  "AKAM": "大幅高",
+  "NKE": "大幅安",
+  "VIXY": "大幅安",
+  "SNDK": "大幅安",
+  "WDC": "大幅安",
+  "PODD": "大幅安",
+  "TER": "大幅安",
+  "ANET": "52週高値圏",
+  "CSCO": "52週高値圏",
+  "CDW": "52週高値圏",
+  "LEN": "52週安値圏",
+  "BLDR": "52週安値圏",
+  "DHI": "52週安値圏"
+ },
+ "news": [
+  {
+   "symbol": "GM",
+   "title": "Ford, General Motors stocks rise for week ending Dec. 18",
+   "summary": "Ford Motor Co. and General Motors stock prices rise, while Jeep-parent Stellantis sees its stock price slide for the week ending Dec. 18.",
+   "publisher": "USA TODAY",
+   "published_at": "2026-12-19T00:19:47+00:00",
+   "url": "https://finance.yahoo.com/video/ford-general-motors-stocks-rise-001947629.html",
+   "scope": "stock",
+   "topic": "出来高異常"
+  },
+  {
+   "symbol": "NCLH",
+   "title": "Norwegian Cruise Line Stock Gets A Lift From Early Booking Push",
+   "summary": "Norwegian Cruise Line Holdings has rolled out a new revenue management system and booking approach for 2027 and 2028 sailings, aiming to rebuild its booking curve, support occupancy and pricing, and reduce customer acquisition costs over time. The shift toward earlier, more disciplined baseload pricing directly targets past yield and occupancy issues at the Norwegian brand, tying commercial execution improvements to the broader turnaround that also relies on cost savings, fleet renewal and...",
+   "publisher": "Simply Wall St.",
+   "published_at": "2026-12-18T23:16:28+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/norwegian-cruise-line-stock-gets-231628142.html",
+   "scope": "stock",
+   "topic": "大幅高"
+  },
+  {
+   "symbol": "CSCO",
+   "title": "Cisco Systems (CSCO) Warns Of Active Exploitation Of A CVSS 10 Firewall Flaw",
+   "summary": "Cisco Systems (NasdaqGS: CSCO) disclosed a maximum severity CVSS 10.0 flaw in Secure Firewall ASA and FTD software now under active attack. The vulnerability enables remote code execution without authentication on devices running IKEv2 remote access VPN client or SSL VPN features. Cisco reported no workaround for affected appliances and instructed customers to apply immediate software upgrades to limit exposure. This active exploitation of Cisco Secure Firewall software runs alongside...",
+   "publisher": "Simply Wall St.",
+   "published_at": "2026-12-18T23:15:30+00:00",
+   "url": "https://finance.yahoo.com/technology/articles/cisco-systems-csco-warns-active-231530692.html",
+   "scope": "stock",
+   "topic": "52週高値圏"
+  },
+  {
+   "symbol": "CRWD",
+   "title": "Stock Market Today, Dec. 18: Stocks Surge Again as S&P 500 Reclaims 7,300. Can the Rally Continue?",
+   "summary": "Wall Street extended its powerful rebound despite weakness in semiconductor stocks, but elevated interest rates and questions about AI spending could test the market's momentum heading into 2027.",
+   "publisher": "Motley Fool",
+   "published_at": "2026-12-18T22:33:01+00:00",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "MPC",
+   "title": "Marathon Petroleum: 3 Key Takeaways for Long-Term Investors",
+   "summary": "MPC reported strong refining margins, driven mainly by higher crack spreads across all regions, while also noting wider discounts on heavy Canadian crude. Whether elevated margins persist beyond mid-2027 remains uncertain.",
+   "publisher": "Motley Fool",
+   "published_at": "2026-12-18T22:25:02+00:00",
+   "url": "https://www.fool.com/earnings/takeaways/2026/12/18/marathon-petroleum-3-key-takeaways-for-long-term-investors/",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "LEN",
+   "title": "Berkshire Is Losing on Its Lennar Investment. What It Might Do Next.",
+   "summary": "Berkshire Hathaway holds a 12% stake in Lennar worth about $1.9 billion, which has lost value since Berkshire accumulated it at higher prices.",
+   "publisher": "Barrons.com",
+   "published_at": "2026-12-18T22:24:00+00:00",
+   "url": "https://www.barrons.com/articles/berkshire-hathaway-stock-lennar-2d4df87b?siteid=yhoof2&yptr=yahoo",
+   "scope": "stock",
+   "topic": "52週安値圏"
+  },
+  {
+   "symbol": "CRWD",
+   "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
+   "summary": "Micron stock slides after fiscal first-quarter earnings spark some concerns that growth may be slowing and the demand in memory chips, fueled by AI, has peaked.",
+   "publisher": "Barrons.com",
+   "published_at": "2026-12-18T22:14:00+00:00",
+   "url": "https://www.barrons.com/articles/stock-movers-3e361d68?siteid=yhoof2&yptr=yahoo",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "CRWD",
+   "title": "5 Top Momentum Stocks for 2027",
+   "summary": "Momentum begets more momentum. Who has it going into 2027?",
+   "publisher": "Zacks",
+   "published_at": "2026-12-18T22:12:00+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/5-top-momentum-stocks-2027-221200370.html",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "ANET",
+   "title": "What Arista Networks (ANET) Bulls Got Right Before A 76% Jump",
+   "summary": "If you only looked at Arista Networks’s latest quarterly headlines, with record Q3 revenue and fatter net margins, you might assume the share price simply tracked textbook business progress. Investors who held Arista Networks over the past year are up 76.3%, including dividends. If you had been deciding on 17 December 2025, with bulls focused on AI networking demand and bears warning about hyperscaler reliance, how would you have weighed that upside against concentration risk and fierce new...",
+   "publisher": "Simply Wall St.",
+   "published_at": "2026-12-18T22:11:20+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/arista-networks-anet-bulls-got-221120138.html",
+   "scope": "stock",
+   "topic": "52週高値圏"
+  },
+  {
+   "symbol": "DHI",
+   "title": "D.R. Horton (DHI) Draws Fresh Focus As Charter Changes Put Valuation In View",
+   "summary": "D.R. Horton (DHI) has put proposed amendments to its amended and restated certificate of incorporation on the agenda for its January 14, 2027 AGM, prompting fresh attention on the stock’s governance profile. D.R. Horton’s proposed charter changes land at a time when momentum has cooled, with the share price at $132.35 and the stock down 7.8% on a 30-day share price return and 11.5% on a 1-year total shareholder return, although the 5-year total shareholder return of 33.0% points to a stronger...",
+   "publisher": "Simply Wall St.",
+   "published_at": "2026-12-18T22:10:59+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/d-r-horton-dhi-draws-221059432.html",
+   "scope": "stock",
+   "topic": "52週安値圏"
+  },
+  {
+   "symbol": "CSCO",
+   "title": "How Investors Are Reacting To Cisco Stock AI Infrastructure Demand",
+   "summary": "Cisco Systems filed a US$31.99m shelf registration for 266,226 common shares tied to an ESOP offering and deepened its AI focus by appointing Turing Award winner Dr. Richard Sutton as Chief AI Advisor while funding a CAD 9m agentic AI research consortium with the University of Alberta and Amii. The combination of ESOP related equity, a new AI leadership role, and the CUACAR consortium points to Cisco using both talent and long term research partnerships to align employees, academic labs, and...",
+   "publisher": "Simply Wall St.",
+   "published_at": "2026-12-18T22:10:01+00:00",
+   "url": "https://finance.yahoo.com/technology/ai/articles/investors-reacting-cisco-stock-ai-221001314.html",
+   "scope": "stock",
+   "topic": "52週高値圏"
+  },
+  {
+   "symbol": "NCLH",
+   "title": "Cruise Stocks Surge After Carnival's Strong Q4: Should Investors Buy the Rally?",
+   "summary": "Cruise stocks are attracting renewed investor attention after Carnival Corporation (CCL) delivered encouraging results for its fiscal fourth quarter on Friday.",
+   "publisher": "Zacks",
+   "published_at": "2026-12-18T22:09:00+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cruise-stocks-surge-carnivals-strong-220900749.html",
+   "scope": "stock",
+   "topic": "大幅高"
+  },
+  {
+   "symbol": "WDC",
+   "title": "Stock Market Today, Dec. 18: Micron Stock Finds Its Footing After Post-Earnings Plunge Despite Record Results",
+   "summary": "Micron's record-breaking earnings weren't enough to satisfy Wall Street as slowing growth expectations and signs of pressure in the memory market raised fresh questions about the chipmaker's outlook.",
+   "publisher": "Motley Fool",
+   "published_at": "2026-12-18T22:06:54+00:00",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-micron-stock-finds-its-footing-after-post-earnings-plunge-despite-record-results/",
+   "scope": "stock",
+   "topic": "大幅安"
+  },
+  {
+   "symbol": "SNDK",
+   "title": "Tech, Media & Telecom Roundup: Market Talk",
+   "summary": "Find insight on Disney, Google, Micron and more in the latest Market Talks covering technology, media and telecom.",
+   "publisher": "The Wall Street Journal",
+   "published_at": "2026-12-18T22:02:00+00:00",
+   "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-adb085d5?siteid=yhoof2&yptr=yahoo",
+   "scope": "stock",
+   "topic": "大幅安"
+  },
+  {
+   "symbol": "ARE",
+   "title": "What To Expect From The New Stocks Joining The S&P 500 And Nasdaq-100",
+   "summary": "The Nasdaq-100 and S&P 500 will undergo a quarterly rebalancing on Friday. Here's the outlook for the new entrants.",
+   "publisher": "Investor's Business Daily",
+   "published_at": "2026-12-18T21:56:20+00:00",
+   "url": "https://www.investors.com/news/anthropic-nasdaq-hilton-gm-general-motors-sp-500-cheniere-kimberly-clark/?src=A00220&yptr=yahoo",
+   "scope": "stock",
+   "topic": "出来高異常"
+  },
+  {
+   "symbol": "GM",
+   "title": "RTX taps GM to supply Tomahawk missile components",
+   "summary": "Yahoo Finance Senior Reporter Brooke DiPalma and Breaking Business News Reporter Jake Conley discuss RTX (RTX) tapping GM (GM) to supply precision-engineered components for Tomahawk missiles as Pentagon munition stocks run low after the war in Iran.",
+   "publisher": "Yahoo Finance Video",
+   "published_at": "2026-12-18T21:55:18+00:00",
+   "url": "https://finance.yahoo.com/video/rtx-taps-gm-to-supply-tomahawk-missile-components-215518951.html",
+   "scope": "stock",
+   "topic": "出来高異常"
+  },
+  {
+   "symbol": "AMD",
+   "title": "Nvidia’s Pricing Power Is “Shrinking Before Our Eyes,” Investors Expect. AMD and Broadcom Get the Opening",
+   "summary": "Key TakeawaysNvidia expects its gross margin to fall to 71% to 72% in the quarter ending in January, down from 74. 8% in its latest quarter.",
+   "publisher": "TIKR",
+   "published_at": "2026-12-18T21:50:22+00:00",
+   "url": "https://www.tikr.com/blog/nvidias-pricing-power-is-shrinking-before-our-eyes-investors-expect-amd-and-broadcom-get-the-opening?ref=yahoofinance&tlnk=yf-261218-hfph6rrw",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "CCL",
+   "title": "Stock Market Today: Dow Jumps 600, Nasdaq Extends Rally; BlackBerry, Carnival Surge",
+   "summary": "The Dow Jones index rises Friday after the release of a key inflation survey. Micron stock dives on earnings just after the market open.",
+   "publisher": "Investor's Business Daily",
+   "published_at": "2026-12-18T21:49:32+00:00",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-inflation-survey-micron-stock-mu-earnings/?src=A00220&yptr=yahoo",
+   "scope": "stock",
+   "topic": "大幅高"
+  },
+  {
+   "symbol": "CRWD",
+   "title": "Stocks to Watch Recap: Micron, Nike, Stellantis",
+   "summary": "↘️ Micron Technology (MU): The memory-chip company’s revenue guidance for the current quarter disappointed some investors and sparked concerns that the AI-driven memory boom may be reaching a peak.",
+   "publisher": "The Wall Street Journal",
+   "published_at": "2026-12-18T21:45:41+00:00",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/stocks-to-watch-micron-nike-nvidia-JWBVxsrBM8Nfh0rZ0pa9?siteid=yhoof2&yptr=yahoo",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "ANET",
+   "title": "Jim Cramer: AI Suppliers From Chips to Gas Turbines “More Than Quadrupled Their Earnings.” The Selloff Ignores That",
+   "summary": "Key TakeawaysJim Cramer said on Mad Money that S&P 500 companies supplying the AI industry, from chips to gas turbines, more than quadrupled their earnings. The selloff in AI stocks looks priced for a profit collapse that hasn’t shown up in earnings or in analysts’ estimates.",
+   "publisher": "TIKR",
+   "published_at": "2026-12-18T21:36:46+00:00",
+   "url": "https://www.tikr.com/blog/jim-cramer-ai-suppliers-from-chips-to-gas-turbines-more-than-quadrupled-their-earnings-the-selloff-ignores-that?ref=yahoofinance&tlnk=yf-261218-grv6qw49",
+   "scope": "stock",
+   "topic": "52週高値圏"
+  },
+  {
+   "symbol": "NCLH",
+   "title": "Stocks Gain To Close out the Week",
+   "summary": "Plus, Micron dips and consumer confidence improves",
+   "publisher": "The Wall Street Journal",
+   "published_at": "2026-12-18T21:31:00+00:00",
+   "url": "https://www.wsj.com/finance/stocks/stocks-gain-to-close-out-the-week-88337bc6?siteid=yhoof2&yptr=yahoo",
+   "scope": "stock",
+   "topic": "大幅高"
+  },
+  {
+   "symbol": "MU",
+   "title": "Markets close out a roller-coaster week as chip stocks rebound",
+   "summary": "Yahoo Finance's Brooke DiPalma and Jake Conley close out the week by recapping the moves in the major market averages (^GSPC, ^IXIC, ^DJI) following another roller-coaster week on Wall Street.\n\nAmong the week's highlights was a sharp rebound in semiconductor stocks, with the iShares Semiconductor ETF (SOXX) posting back-to-back 5% gains on Wednesday and Thursday amid an otherwise turbulent fourth quarter.",
+   "publisher": "Yahoo Finance Video",
+   "published_at": "2026-12-18T21:30:31+00:00",
+   "url": "https://finance.yahoo.com/video/markets-close-out-a-roller-coaster-week-as-chip-stocks-rebound-213031565.html",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "APP",
+   "title": "US Equity Markets End Higher in Broad Rally",
+   "summary": "US equity indexes ended higher Friday as all 11 S&P 500 sectors advanced. * The University of Mic",
+   "publisher": "MT Newswires",
+   "published_at": "2026-12-18T21:30:29+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-higher-213029954.html",
+   "scope": "stock",
+   "topic": "大幅高"
+  },
+  {
+   "symbol": "TGT",
+   "title": "We Priced 27 Groceries at Walmart vs. Target — Here’s Where Target Won",
+   "summary": "You’ve probably shopped at both, but is Walmart or Target cheaper for groceries? Walmart is generally cheaper when it comes to staples like bread, peanut butter and canned goods and household items like laundry detergent. However, there are some key differences to consider before deciding where to do your regular shopping. The Penny Hoarder shopped… This was originally published on The Penny Hoarder, a personal finance website that empowers millions of readers nationwide to make smart decisions",
+   "publisher": "The Penny Hoarder",
+   "published_at": "2026-12-18T21:22:02+00:00",
+   "url": "https://finance.yahoo.com/small-business/articles/walmart-actually-cheaper-target-groceries-180940222.html",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "AMD",
+   "title": "Wells Fargo Names 8 Semiconductor “Top Picks” for 2027, Expects 42% Industry Growth",
+   "summary": "Wells Fargo analyst Joseph Quatrochi has named eight semiconductor stocks as its “Top Picks” for 2027. The list includes Advanced Micro Devices (AMD), Broadcom (AVGO), and ASML (ASML), along with five other stocks discussed below. Wells Fargo expects semiconductor industry revenue to grow about 42% in 2027 to $2.3 trillion. The firm forecasts memory growth of 49%, while the rest of the industry could expand 35%. Still, it expects industry growth to slow to 15% in 2028. Quatrochi, a 5-star analys",
+   "publisher": "TipRanks",
+   "published_at": "2026-12-18T21:15:25+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-names-8-semiconductor-211525851.html",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "TXN",
+   "title": "SEALSQ Targets $50 Million in 2027 Revenue as Texas Instruments Deal Takes Shape",
+   "summary": "SEALSQ (NASDAQ:LAES) expects revenue to rise to at least $28.5 million in 2026 and is targeting $50 million in 2027, as it seeks to turn investments in post-quantum security technology into commercial sales and licensing revenue. During a business update call, executives outlined a series of agreem",
+   "publisher": "MarketBeat",
+   "published_at": "2026-12-18T21:12:18+00:00",
+   "url": "https://www.marketbeat.com/instant-alerts/event-sealsq-targets-50-million-in-2027-revenue-as-texas-instruments-deal-takes-shape-2026-12-18/?utm_source=yahoofinance&utm_medium=yahoofinance",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "WDC",
+   "title": "NAND Prices Are “Cracking Extremely Quickly.” Sandisk’s Contract Floors Are About to Earn Their Keep",
+   "summary": "Key TakeawaysSandisk shares fell 4% today after another memory maker flagged near-term weakness in NAND and an analyst cut its price target. NAND prices are falling fast, which puts Sandisk’s multiyear contracts and their price floors to their first real test.",
+   "publisher": "TIKR",
+   "published_at": "2026-12-18T21:11:15+00:00",
+   "url": "https://www.tikr.com/blog/nand-prices-are-cracking-extremely-quickly-sandisks-contract-floors-are-about-to-earn-their-keep?ref=yahoofinance&tlnk=yf-261218-97vm3xh5",
+   "scope": "stock",
+   "topic": "大幅安"
+  },
+  {
+   "symbol": "DHI",
+   "title": "D.R. Horton (DHI) Stock Looks Stretched On Cash Flow Value",
+   "summary": "D.R. Horton shares have retreated over the past year after a multi year gain, which puts fresh focus on a simple question for investors who care about valuation. Do the cash flows that the homebuilder is expected to generate over time support where the stock trades today? Over the last 5 years the stock has returned about 33.0%, so anyone looking at D.R. Horton now is effectively asking whether that kind of long haul payoff still lines up with the cash the business can produce. The business...",
+   "publisher": "Simply Wall St.",
+   "published_at": "2026-12-18T21:10:30+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/d-r-horton-dhi-stock-211030098.html",
+   "scope": "stock",
+   "topic": "52週安値圏"
+  },
+  {
+   "symbol": "APP",
+   "title": "AppLovin Soars 9%, Trade Desk Up 6% as Zacks Sees AI Stocks Showing “Encouraging Signs of Life”",
+   "summary": "Key TakeawaysAppLovin jumped 9% today with no company news, as The Trade Desk, Unity Software and Arista Networks rose with a rebound in AI and ad-tech stocks. AppLovin has the best numbers behind its bounce, with third-quarter revenue up 55% and net income up 72%.",
+   "publisher": "TIKR",
+   "published_at": "2026-12-18T20:53:17+00:00",
+   "url": "https://www.tikr.com/blog/applovin-soars-9-trade-desk-up-6-as-zacks-sees-ai-stocks-showing-encouraging-signs-of-life?ref=yahoofinance&tlnk=yf-261218-rmg23w9j",
+   "scope": "stock",
+   "topic": "大幅高"
+  },
+  {
+   "symbol": "TXN",
+   "title": "What Changed For Monolithic Power Stock, And What Didn't?",
+   "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+   "publisher": "Trefis",
+   "published_at": "2026-12-18T20:44:53+00:00",
+   "url": "https://www.trefis.com/stock/mpwr/articles/636871/what-changed-for-monolithic-power-stock-and-what-didn-t/2026-12-18",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "MRNA",
+   "title": "Moderna’s Cancer Vaccine Must Be Built Patient by Patient. That’s the Catch Behind Its Rally",
+   "summary": "Key TakeawaysModerna stock jumped 10% after its personalized cancer vaccine with Merck, intismeran, met an interim goal in a Phase 2 bladder-cancer trial. Each dose is made from one patient’s own tumor, so making and delivering it, more than the data, may limit what the vaccine earns.",
+   "publisher": "TIKR",
+   "published_at": "2026-12-18T20:20:24+00:00",
+   "url": "https://www.tikr.com/blog/modernas-cancer-vaccine-must-be-built-patient-by-patient-thats-the-catch-behind-its-rally?ref=yahoofinance&tlnk=yf-261218-7rg2q456",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "AMD",
+   "title": "“22% of Communist Chinese Compute Is Our Chips,” Says Sen. Ricketts. Nvidia’s Export Fight Just Got Harder",
+   "summary": "Key TakeawaysSen. Pete Ricketts said reports put US chips at 22% of China’s computing power.",
+   "publisher": "TIKR",
+   "published_at": "2026-12-18T20:05:17+00:00",
+   "url": "https://www.tikr.com/blog/22-of-communist-chinese-compute-is-our-chips-says-sen-ricketts-nvidias-export-fight-just-got-harder?ref=yahoofinance&tlnk=yf-261218-c236grqm",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "GM",
+   "title": "Rivian’s Self-Driving Could Be “Only Six Months Behind” Tesla Next Year. Tesla’s FSD Lead Is Shrinking",
+   "summary": "Key TakeawaysRivian is taking $8,000 off its 2026 R1 Quad models through Dec. 31 and including its $2,500 Autonomy+ driver-assist package for free.",
+   "publisher": "TIKR",
+   "published_at": "2026-12-18T19:40:30+00:00",
+   "url": "https://www.tikr.com/blog/rivians-self-driving-could-be-only-six-months-behind-tesla-next-year-teslas-fsd-lead-is-shrinking?ref=yahoofinance&tlnk=yf-261218-rm2jgmwm",
+   "scope": "stock",
+   "topic": "出来高異常"
+  },
+  {
+   "symbol": "AXON",
+   "title": "Ondas Soars 9% on $500 Million Army Counter-Drone Contract for Its DZYNE Unit",
+   "summary": "Key TakeawaysOndas shares jumped 9% after the Army gave its DZYNE unit a counter-drone contract worth up to $500 million through 2029. The $500 million is a ceiling, and the first order is under $1 million, so funded orders will decide the award’s value.",
+   "publisher": "TIKR",
+   "published_at": "2026-12-18T19:38:59+00:00",
+   "url": "https://www.tikr.com/blog/ondas-soars-9-on-500-million-army-counter-drone-contract-for-its-dzyne-unit?ref=yahoofinance&tlnk=yf-261218-hp6c8qmg",
+   "scope": "stock",
+   "topic": "大幅高"
+  },
+  {
+   "symbol": "AMD",
+   "title": "GOP Lawmakers Thinking About Lutnick Replacement, Says Allen",
+   "summary": "Greg Allen, founder and CEO of Decision Tree Research, said that Republican lawmakers on Capitol Hill are thinking about who could replace Howard Lutnick as Commerce Secretary after he defended his record on export controls in front of the Senate Banking Committee.  Allen said that no one is 'campaigning for the job', but pushed back on the idea that the only person Lutnick needs to keep happy is President Trump, as the balance of power shifts in Washington.",
+   "publisher": "Bloomberg",
+   "published_at": "2026-12-18T19:28:07+00:00",
+   "url": "https://finance.yahoo.com/video/gop-lawmakers-thinking-lutnick-replacement-192807647.html",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "WDC",
+   "title": "Import Prices “Smashed All Estimates” on Memory Chips. Micron’s Pricing Power Is Now the Fed’s Problem, Too",
+   "summary": "Key TakeawaysUS import prices rose 0. 8% in November, when economists had expected a 0.",
+   "publisher": "TIKR",
+   "published_at": "2026-12-18T19:07:45+00:00",
+   "url": "https://www.tikr.com/blog/import-prices-smashed-all-estimates-on-memory-chips-microns-pricing-power-is-now-the-feds-problem-too?ref=yahoofinance&tlnk=yf-261218-9qvjvq5c",
+   "scope": "stock",
+   "topic": "大幅安"
+  },
+  {
+   "symbol": "KMB",
+   "title": "Anthropic Eyes Another Record High, Nears Bullish Targets",
+   "summary": "The stock market is rallying to close out the final full trading week of 2026.",
+   "publisher": "Barrons.com",
+   "published_at": "2026-12-18T19:04:37+00:00",
+   "url": "https://www.barrons.com/livecoverage/stock-market-news-today-121826/card/anthropic-eyes-another-record-high-nears-bullish-targets-Tjf6PEvemKHy4UBHwUh0?siteid=yhoof2&yptr=yahoo",
+   "scope": "stock",
+   "topic": "出来高異常"
+  },
+  {
+   "symbol": "ANET",
+   "title": "Santa Claus Rally 2026: 3 AI Infrastructure Stocks to Buy Before Year-End",
+   "summary": "A semiconductor rebound is reviving Santa rally hopes. These 3 AI infrastructure stocks offer exposure to power, networking and chipmaking growth in 2027.",
+   "publisher": "Zacks",
+   "published_at": "2026-12-18T19:00:00+00:00",
+   "url": "https://finance.yahoo.com/technology/ai/articles/santa-claus-rally-2026-3-190000299.html",
+   "scope": "stock",
+   "topic": "52週高値圏"
+  },
+  {
+   "symbol": "NKE",
+   "title": "How Nike lost its edge — and its customers",
+   "summary": "Today's Market Hang panel, led by SlateStone Wealth Chief Market Strategist Kenny Polcari, examines Nike's (NKE) fall from grace and the missteps behind its prolonged slump.\n\n\"Nike abandoned its customers,\" says Futurum CEO Daniel Newman, arguing that the sportswear giant shifted its identity from a performance-driven company to an apparel brand focused on political messaging.\n\nToday's panel includes Yahoo Finance's Senior Business Reporter Brooke DiPalma, Futurum CEO Daniel Newman, Barron's Reporter Jacob Sonenshine, and VistaShares Co-Founder and CEOAdam Patti.",
+   "publisher": "Yahoo Finance Video",
+   "published_at": "2026-12-18T18:46:44+00:00",
+   "url": "https://finance.yahoo.com/video/how-nike-lost-its-edge--and-its-customers-184644360.html",
+   "scope": "stock",
+   "topic": "大幅安"
+  },
+  {
+   "symbol": "PANW",
+   "title": "Microsoft, Palo Alto, and More Stocks That Can Survive the Next Wave of AI Selling",
+   "summary": "Some artificial-intelligence stocks are under pressure. A handful of tech stocks are thriving.",
+   "publisher": "Barrons.com",
+   "published_at": "2026-12-18T18:46:00+00:00",
+   "url": "https://www.barrons.com/articles/microsoft-stock-palo-alto-crowdstrike-ai-selling-7b9b92f7?siteid=yhoof2&yptr=yahoo",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "MU",
+   "title": "Wall Street isn't buying Micron's earnings, Anthropic setting pace for AI model revenues",
+   "summary": "Market Hang host and SlateStone Wealth chief market strategist Kenny Polcari, along with his panel of experts, weigh in on how Anthropic (ANT) could be setting the pace for AI model revenues across the broader ecosystem. Plus, the team discusses the Micron (MU) results: Revenue is up 366% year over year; they raised forward guidance and announced stock buybacks, yet the stock is in the red.\n\nToday's panel includes Yahoo Finance's Senior Business Reporter Brooke DiPalma, Futurum CEO Daniel Newman, Barron's Reporter Jacob Sonenshine, and VistaShares Co-Founder and CEO Adam Patti.",
+   "publisher": "Yahoo Finance Video",
+   "published_at": "2026-12-18T18:38:32+00:00",
+   "url": "https://finance.yahoo.com/video/wall-street-isnt-buying-microns-earnings-anthropic-setting-pace-for-ai-model-revenues-183832070.html",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "APP",
+   "title": "3 AI Stocks Leading the Market Rebound (META, APP, ANET)",
+   "summary": "Meta Platforms, AppLovin and Arista Networks shares have shown exceptional outperformance amid the recent market rebound.",
+   "publisher": "Zacks",
+   "published_at": "2026-12-18T18:33:00+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/3-ai-stocks-leading-market-183300042.html",
+   "scope": "stock",
+   "topic": "大幅高"
+  },
+  {
+   "symbol": "PANW",
+   "title": "Cybersecurity’s ‘New Golden Age’ Makes SentinelOne’s Future Look Bright",
+   "summary": "The cybersecurity stock that often gets overshadowed by larger players like CrowdStrike and Palo Alto Networks looks set for even more gains ahead.",
+   "publisher": "Barrons.com",
+   "published_at": "2026-12-18T18:22:00+00:00",
+   "url": "https://www.barrons.com/articles/cybersecurity-sentinelone-stock-price-rating-ai-efc286f3?siteid=yhoof2&yptr=yahoo",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "PANW",
+   "title": "Three Stocks Trade In Buy Zones, Including One You Probably Missed",
+   "summary": "Falling oil prices are giving a boost to airline stocks, and Copa Holdings is in buy range.",
+   "publisher": "Investor's Business Daily",
+   "published_at": "2026-12-18T18:09:09+00:00",
+   "url": "https://www.investors.com/stock-lists/new-highs/copa-airlines-cpa-stock-palo-alto-arista/?src=A00220&yptr=yahoo",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "MRNA",
+   "title": "How Phase 2 Bladder Cancer Results At Merck (MRK) Have Changed Its Investment Story",
+   "summary": "Merck and Moderna reported that their Phase 2 INTerpath-005 trial of personalized mRNA therapy intismeran autogene plus Keytruda in high-risk muscle-invasive urothelial cancer met a pre-specified interim disease-free survival threshold, with safety consistent with prior data and no new signals. The result reinforces Merck’s effort to extend its oncology portfolio beyond Keytruda alone by pairing it with individualized mRNA therapies that could support future post-2028 cancer franchises. We...",
+   "publisher": "Simply Wall St.",
+   "published_at": "2026-12-18T18:09:08+00:00",
+   "url": "https://finance.yahoo.com/healthcare/articles/phase-2-bladder-cancer-results-180908291.html",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "RDDT",
+   "title": "Reddit (RDDT) Valuation Back In Focus As Google Data Deal Nears Final 120 Days",
+   "summary": "Reddit (RDDT) is back in focus after fresh updates on its data licensing agreement with Google, which has entered its final 120 days and remains a key source of revenue and AI related potential. The recent updates around Reddit's Google partnership come after a volatile year, with the share price at $100.53 and short term momentum picking up as the 7 day share price return of 7.5% and 30 day return of 6.4% follow a much steeper 90 day share price decline of 33.4% and a year to date share...",
+   "publisher": "Simply Wall St.",
+   "published_at": "2026-12-18T18:08:23+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/reddit-rddt-valuation-back-focus-180823755.html",
+   "scope": "stock",
+   "topic": "大幅高"
+  },
+  {
+   "symbol": "NKE",
+   "title": "Analyst says Nike has a major problem: 'Big is the enemy of cool'",
+   "summary": "Nike's turnaround is well off in the distance.",
+   "publisher": "Yahoo Finance",
+   "published_at": "2026-12-18T18:07:15+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/article/analyst-says-nike-has-a-major-problem-big-is-the-enemy-of-cool-180715462.html",
+   "scope": "stock",
+   "topic": "大幅安"
+  },
+  {
+   "symbol": "MU",
+   "title": "Micron delivers monster earnings, but Wall Street isn't buying it",
+   "summary": "Today's Market Hang panel, led by SlateStone Wealth Chief Market Strategist Kenny Polcari, chats about Micron  (MU) results; earnings per share (EPS) were up roughly 700%. Revenue is up 366% year over year; they raised forward guidance and announced stock buybacks, yet the stock is in the red.\n\nToday's panel includes Yahoo Finance's Senior Business Reporter Brooke DiPalma, Futurum CEO Daniel Newman, Barron's Reporter Jacob Sonenshine, and VistaShares Co-Founder and CEOAdam Patti.",
+   "publisher": "Yahoo Finance Video",
+   "published_at": "2026-12-18T18:05:25+00:00",
+   "url": "https://finance.yahoo.com/video/micron-delivers-monster-earnings-but-wall-street-isnt-buying-it-180525949.html",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "LEN",
+   "title": "D.R. Horton Raised Its Dividend 11% Despite Falling Orders and These 3 Homebuilder Stocks Deserve a Look",
+   "summary": "Mortgage rates are squeezing margins and orders are sliding, yet one homebuilder just handed shareholders a raise. Another has its payout under the microscope. Which of three builders can keep paying through the slump?",
+   "publisher": "24/7 Wall St.",
+   "published_at": "2026-12-18T17:47:45+00:00",
+   "url": "https://247wallst.com/investing/2026/12/18/d-r-horton-raised-its-dividend-11-despite-falling-orders-and-these-3-homebuilder-stocks-deserve-a-look/",
+   "scope": "stock",
+   "topic": "52週安値圏"
+  },
+  {
+   "symbol": "KMB",
+   "title": "20 Years On Wall Street Taught Me: 5 Large-Cap High-Yield Consumer Staples Giants You Never Sell",
+   "summary": "Soda, snacks, tissues, and tobacco sell in booms and busts alike. A former Wall Street stockbroker screens five consumer staples giants for payout safety first, and one of them runs dangerously thin coverage.",
+   "publisher": "24/7 Wall St.",
+   "published_at": "2026-12-18T17:30:50+00:00",
+   "url": "https://247wallst.com/investing/2026/12/18/20-years-on-wall-street-taught-me-5-large-cap-high-yield-consumer-staples-giants-you-never-sell/",
+   "scope": "stock",
+   "topic": "出来高異常"
+  },
+  {
+   "symbol": "MRNA",
+   "title": "Moderna Stock Closed Up 9.6%. Is It Time to Take Profits?",
+   "summary": "Moderna surged nearly 28% on a bladder cancer headline, then gave back most of it by the closing bell. The partners released no efficacy numbers, and the valuation now leans on drugs nobody has approved.",
+   "publisher": "24/7 Wall St.",
+   "published_at": "2026-12-18T17:28:21+00:00",
+   "url": "https://247wallst.com/investing/2026/12/18/moderna-stock-closed-up-9-6-is-it-time-to-take-profits/",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "MPC",
+   "title": "Will the Bank of England raise UK interest rates again in 2026?",
+   "summary": "Interest rates were hiked in November as high inflation forced the MPC to increase the base rate. Where will UK interest rates go next?",
+   "publisher": "Moneyweek",
+   "published_at": "2026-12-18T17:18:26+00:00",
+   "url": "https://moneyweek.com/economy/uk-economy/605427/when-will-interest-rates-go-up",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "MPC",
+   "title": "Want $11,500 In Passive Income? Invest $75,000 In Each of These 2 Pipeline Stocks",
+   "summary": "Two pipeline partnerships promise cash that lands on schedule, even when markets crash. But one carries a history of distribution cuts, the other a leverage warning, and both come with tax paperwork that can trip up retirees.",
+   "publisher": "24/7 Wall St.",
+   "published_at": "2026-12-18T17:17:06+00:00",
+   "url": "https://247wallst.com/investing/2026/12/18/want-11500-in-passive-income-invest-75000-in-each-of-these-2-pipeline-stocks/",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "LEN",
+   "title": "Lennar (LEN) Acquires 50 Acre Cashman Center For 1,000 Unit Las Vegas Housing",
+   "summary": "Lennar (NYSE:LEN) has acquired the 50 acre Cashman Center site in Las Vegas to build a large affordable housing project. The developer plans more than 1,000 income focused residential units on the former Cashman Center property, alongside supporting community infrastructure. The transaction gives Lennar a major foothold in a competitive Las Vegas housing market where affordability remains a central policy issue. The Cashman Center affordable housing build is only one piece of the wider...",
+   "publisher": "Simply Wall St.",
+   "published_at": "2026-12-18T17:12:34+00:00",
+   "url": "https://finance.yahoo.com/real-estate/articles/lennar-len-acquires-50-acre-171234741.html",
+   "scope": "stock",
+   "topic": "52週安値圏"
+  },
+  {
+   "symbol": "LEN",
+   "title": "Earnings Calendar and Analysis for This Week",
+   "summary": "Check out our earnings calendar for this week, as well as our previews and recaps of the more noteworthy reports.",
+   "publisher": "Kiplinger",
+   "published_at": "2026-12-18T17:12:19+00:00",
+   "url": "https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks",
+   "scope": "stock",
+   "topic": "52週安値圏"
+  },
+  {
+   "symbol": "SPG",
+   "title": "Where are the holiday mall shoppers?",
+   "summary": "There’s one less Saturday in the season this year and Black Friday provided a boost, but footfall began to slow down even earlier for many mall stores.",
+   "publisher": "Retail Dive",
+   "published_at": "2026-12-18T16:59:00+00:00",
+   "url": "https://www.retaildive.com/news/where-are-the-holiday-mall-shoppers/886284/",
+   "scope": "stock",
+   "topic": "保有中"
+  },
+  {
+   "symbol": "MPC",
+   "title": "CVR Energy: 3 Key Takeaways for Long-Term Investors",
+   "summary": "Blending more fuel in-house cuts reliance on costly third-party RIN purchases, a compliance cost that quietly weighs on refiners.",
+   "publisher": "Motley Fool",
+   "published_at": "2026-12-18T16:55:02+00:00",
+   "url": "https://www.fool.com/earnings/takeaways/2026/12/18/cvr-energy-3-key-takeaways-for-long-term-investors/",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "MRNA",
+   "title": "Former FDA Commissioner Scott Gottlieb Says Merck and Moderna’s Cancer Vaccine Could Be Approved in 2027",
+   "summary": "A former FDA chief says a personalized cancer vaccine could reach patients sooner than Wall Street thinks, and a surprise bladder cancer signal hints at a far bigger market. Moderna and Merck face very different stakes, and real risks.",
+   "publisher": "24/7 Wall St.",
+   "published_at": "2026-12-18T16:47:01+00:00",
+   "url": "https://247wallst.com/investing/2026/12/18/former-fda-commissioner-scott-gottlieb-says-merck-and-modernas-cancer-vaccine-could-be-approved-in-2027/",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "RDDT",
+   "title": "Reddit Soars 6% as Analysts Cheer Google Talks Update: “Our Conversations Are Ongoing”",
+   "summary": "Key TakeawaysReddit rose 6% after Citi and B. Riley backed the stock following Reddit’s update that talks on its Google data deal are still going, with the deal now in its final 120 days.",
+   "publisher": "TIKR",
+   "published_at": "2026-12-18T16:39:30+00:00",
+   "url": "https://www.tikr.com/blog/reddit-soars-6-as-analysts-cheer-google-talks-update-our-conversations-are-ongoing?ref=yahoofinance&tlnk=yf-261218-3c5mx9g6",
+   "scope": "stock",
+   "topic": "大幅高"
+  },
+  {
+   "symbol": "TXN",
+   "title": "What Just Happened To Applied Materials Stock?",
+   "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+   "publisher": "Trefis",
+   "published_at": "2026-12-18T16:31:01+00:00",
+   "url": "https://www.trefis.com/stock/amat/articles/636797/what-just-happened-to-applied-materials-stock/2026-12-18",
+   "scope": "stock",
+   "topic": "買い候補"
+  }
+ ],
+ "world_news": [
+  {
+   "symbol": "^GSPC",
+   "title": "The Weekly Bond Spread: AI Rebound Hits Treasuries As Dollar Extends Win Streak To Eight Weeks",
+   "summary": "Renewed appetite for equities, rebounding crude prices and a global wave of central bank tightening pressured U.S. government bonds during the week ending December 18.",
+   "publisher": "Stocktwits",
+   "published_at": "2026-12-19T00:18:36+00:00",
+   "url": "https://stocktwits.com/news-articles/markets/equity/the-weekly-bond-spread-ai-rebound-hits-treasuries-as-dollar-extends-win-streak-to-eight-weeks/cNdIO9RRa5u",
+   "topic": "米国株全体",
+   "scope": "macro"
+  },
+  {
+   "symbol": "GLD",
+   "title": "A 45-Year-Old Had $50,000 and Three Ways to Own Gold in May 2006. Now 65, the Gold Fund Is Worth About $259,700 and Newmont Stock About $149,700",
+   "summary": "Gold itself, the biggest gold miner and a gold miners fund all grew $50,000 over 20 years, with dividends reinvested, and all three beat inflation.",
+   "publisher": "24/7 Wall St.",
+   "published_at": "2026-12-18T23:47:00+00:00",
+   "url": "https://247wallst.com/personal-finance/2026/12/18/a-45-year-old-had-50000-and-three-ways-to-own-gold-in-may-2006-now-65-the-gold-fund-is-worth-about-259700-and-newmont-stock-about-149700/",
+   "topic": "金・実物資産",
+   "scope": "macro"
+  },
+  {
+   "symbol": "QQQ",
+   "title": "SCHG vs QQQ vs VUG: Which Growth ETF Is the Better Buy for Investors in Their 30s?",
+   "summary": "One of these three growth ETFs posted the best returns in every window we tested, yet it may not be the smartest pick for a 30-year horizon. Fees, overlap, and a hidden concentration problem change the math.",
+   "publisher": "24/7 Wall St.",
+   "published_at": "2026-12-18T22:33:17+00:00",
+   "url": "https://247wallst.com/investing/etf/2026/12/18/schg-vs-qqq-vs-vug-which-growth-etf-is-the-better-buy-for-investors-in-their-30s/",
+   "topic": "ハイテク",
+   "scope": "macro"
+  },
+  {
+   "symbol": "^VIX",
+   "title": "Update: US Equity Indexes Jump as Big-Tech Software Helps Outweigh Higher Treasury Yields, Stronger Dollar",
+   "summary": "(Updates with index/price moves, macroeconomic data, and company news from the first paragraph.)",
+   "publisher": "MT Newswires",
+   "published_at": "2026-12-18T21:36:52+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-jump-big-213652832.html",
+   "topic": "リスク認識",
+   "scope": "macro"
+  },
+  {
+   "symbol": "SPY",
+   "title": "$140 Billion of Stock Buying Could Be Coming Before Year-End, JPMorgan Says",
+   "summary": "A brutal quarter has left pension funds and balanced portfolios badly out of balance, and the fix forces them to buy what everyone fears. With a record options expiration and a thin holiday week ahead, the timing could matter more than the size.",
+   "publisher": "24/7 Wall St.",
+   "published_at": "2026-12-18T21:32:16+00:00",
+   "url": "https://247wallst.com/investing/2026/12/18/140-billion-of-stock-buying-could-be-coming-before-year-end-jpmorgan-says/",
+   "topic": "米国株全体",
+   "scope": "macro"
+  },
+  {
+   "symbol": "^GSPC",
+   "title": "Markets close out a roller-coaster week as chip stocks rebound",
+   "summary": "Yahoo Finance's Brooke DiPalma and Jake Conley close out the week by recapping the moves in the major market averages (^GSPC, ^IXIC, ^DJI) following another roller-coaster week on Wall Street.\n\nAmong the week's highlights was a sharp rebound in semiconductor stocks, with the iShares Semiconductor ETF (SOXX) posting back-to-back 5% gains on Wednesday and Thursday amid an otherwise turbulent fourth quarter.",
+   "publisher": "Yahoo Finance Video",
+   "published_at": "2026-12-18T21:30:31+00:00",
+   "url": "https://finance.yahoo.com/video/markets-close-out-a-roller-coaster-week-as-chip-stocks-rebound-213031565.html",
+   "topic": "米国株全体",
+   "scope": "macro"
+  },
+  {
+   "symbol": "QQQ",
+   "title": "Anthropic Stock Soars on Nasdaq-100 Eve",
+   "summary": "Shares of AI-lab Anthropic jumped 13% Friday as the stock prepares to join the Nasdaq-100 index Monday morning.",
+   "publisher": "The Wall Street Journal",
+   "published_at": "2026-12-18T21:15:38+00:00",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/anthropic-stock-soars-on-nasdaq-100-eve-rqv5aO3t5phs6y2yozq3?siteid=yhoof2&yptr=yahoo",
+   "topic": "ハイテク",
+   "scope": "macro"
+  },
+  {
+   "symbol": "XLE",
+   "title": "Sector Update: Energy Stocks Higher Late Afternoon",
+   "summary": "Energy stocks gained late Friday afternoon, with the NYSE Energy Sector Index rising 2% and the Stat",
+   "publisher": "MT Newswires",
+   "published_at": "2026-12-18T21:01:54+00:00",
+   "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-higher-afternoon-210154951.html",
+   "topic": "エネルギー",
+   "scope": "macro"
+  },
+  {
+   "symbol": "XLF",
+   "title": "Sector Update: Financial Stocks Advance Late Afternoon",
+   "summary": "Financial stocks rose in late Friday afternoon trading, with the NYSE Financial Index adding 1.1% an",
+   "publisher": "MT Newswires",
+   "published_at": "2026-12-18T21:00:55+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-advance-afternoon-210055626.html",
+   "topic": "金融",
+   "scope": "macro"
+  },
+  {
+   "symbol": "XLK",
+   "title": "Sector Update: Tech Stocks Rise Late Afternoon",
+   "summary": "Tech stocks rose late Friday afternoon with the State Street Technology Select Sector SPDR ETF (XLK)",
+   "publisher": "MT Newswires",
+   "published_at": "2026-12-18T20:48:46+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-rise-afternoon-204846932.html",
+   "topic": "テクノロジー",
+   "scope": "macro"
+  },
+  {
+   "symbol": "SPY",
+   "title": "Christmas Tree Sales Offer Clues for Consumer Stocks This Holiday Season",
+   "summary": "Christmas tree vendors are reporting slower sales in New York City, a potential warning sign for consumer spending.",
+   "publisher": "Barrons.com",
+   "published_at": "2026-12-18T19:24:00+00:00",
+   "url": "https://www.barrons.com/articles/consumer-stocks-christmas-tree-sales-holiday-spending-93354417?siteid=yhoof2&yptr=yahoo",
+   "topic": "米国株全体",
+   "scope": "macro"
+  },
+  {
+   "symbol": "XLF",
+   "title": "Sector Update: Financial Stocks Advance Friday Afternoon",
+   "summary": "Financial stocks were higher in Friday afternoon trading, with the NYSE Financial Index rising 1.1%",
+   "publisher": "MT Newswires",
+   "published_at": "2026-12-18T18:57:08+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-advance-friday-185708760.html",
+   "topic": "金融",
+   "scope": "macro"
+  },
+  {
+   "symbol": "XLE",
+   "title": "Sector Update: Energy Stocks Higher Friday Afternoon",
+   "summary": "Energy stocks gained Friday afternoon, with the NYSE Energy Sector Index rising 2% and the State Str",
+   "publisher": "MT Newswires",
+   "published_at": "2026-12-18T18:52:35+00:00",
+   "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-higher-friday-185235342.html",
+   "topic": "エネルギー",
+   "scope": "macro"
+  },
+  {
+   "symbol": "^VIX",
+   "title": "Update: US Equity Indexes Rise as Consumer Discretionary, Industrials Extend Stock Rally",
+   "summary": "(Updates with index/price moves, macroeconomic data, and company news throughout the report.) US",
+   "publisher": "MT Newswires",
+   "published_at": "2026-12-18T18:47:33+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-consumer-184733411.html",
+   "topic": "リスク認識",
+   "scope": "macro"
+  },
+  {
+   "symbol": "XLK",
+   "title": "Sector Update: Tech Stocks Rise Friday Afternoon",
+   "summary": "Tech stocks rose Friday afternoon with the State Street Technology Select Sector SPDR ETF (XLK) gain",
+   "publisher": "MT Newswires",
+   "published_at": "2026-12-18T18:36:30+00:00",
+   "url": "https://finance.yahoo.com/technology/ai/articles/sector-tech-stocks-rise-friday-183630134.html",
+   "topic": "テクノロジー",
+   "scope": "macro"
+  },
+  {
+   "symbol": "SPY",
+   "title": "QQQ Beat SPY In Five Years Despite 35% Fall",
+   "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+   "publisher": "Trefis",
+   "published_at": "2026-12-18T18:31:51+00:00",
+   "url": "https://www.trefis.com/stock/qqq/articles/635532/1-million-in-qqq-five-years-ago-what-is-it-worth-now-2/2026-12-18",
+   "topic": "米国株全体",
+   "scope": "macro"
+  },
+  {
+   "symbol": "XLE",
+   "title": "Exchange-Traded Funds Advance as US Equities Rise After Midday",
+   "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV rose. Actively traded I",
+   "publisher": "MT Newswires",
+   "published_at": "2026-12-18T18:08:11+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-advance-us-180811122.html",
+   "topic": "エネルギー",
+   "scope": "macro"
+  },
+  {
+   "symbol": "^VIX",
+   "title": "VIX Today: What Wall Street’s Fear Gauge Is Telling Investors at the Opening Bell",
+   "summary": "Micron crushed earnings estimates and still watched its stock crater at the open. Why a blowout quarter from an AI leader could keep a floor under market fear, even as the VIX retreats from its November panic.",
+   "publisher": "24/7 Wall St.",
+   "published_at": "2026-12-18T15:11:28+00:00",
+   "url": "https://247wallst.com/investing/2026/12/18/vix-today-what-wall-streets-fear-gauge-is-telling-investors-at-the-opening-bell-2/",
+   "topic": "リスク認識",
+   "scope": "macro"
+  },
+  {
+   "symbol": "",
+   "topic": "ECB発表",
+   "scope": "world",
+   "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+   "summary": "",
+   "publisher": "ECB発表",
+   "published_at": "2026-12-18T15:00:00+01:00",
+   "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html"
+  },
+  {
+   "symbol": "USO",
+   "title": "Sector Update: Energy Stocks Rise Premarket Friday",
+   "summary": "Energy stocks were rising premarket Friday, with the State Street Energy Select Sector SPDR ETF (XLE",
+   "publisher": "MT Newswires",
+   "published_at": "2026-12-18T14:26:03+00:00",
+   "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-premarket-142603592.html",
+   "topic": "原油・エネルギー",
+   "scope": "macro"
+  },
+  {
+   "symbol": "TLT",
+   "title": "Buying EDV For Income? One Drop Cost Two Years",
+   "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+   "publisher": "Trefis",
+   "published_at": "2026-12-18T14:22:28+00:00",
+   "url": "https://www.trefis.com/stock/edv/articles/636302/buying-edv-for-income-one-drop-cost-three-years/2026-12-18",
+   "topic": "米国債・金利",
+   "scope": "macro"
+  },
+  {
+   "symbol": "TLT",
+   "title": "Recession Followed 5 Times: S&P 500 After Global Hikes",
+   "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+   "publisher": "Trefis",
+   "published_at": "2026-12-18T13:38:46+00:00",
+   "url": "https://www.trefis.com/stock/spy/articles/635659/all-four-big-central-banks-raised-rates-within-six-months-a-recession-followed-all-5-times/2026-12-18",
+   "topic": "米国債・金利",
+   "scope": "macro"
+  },
+  {
+   "symbol": "GLD",
+   "title": "Gold's Recovery Fades as Rate-Hike Odds Hit 85%",
+   "summary": "A familiar safe haven faces an unfamiliar market dynamic.",
+   "publisher": "GuruFocus.com",
+   "published_at": "2026-12-18T13:32:11+00:00",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/golds-recovery-fades-rate-hike-133211162.html",
+   "topic": "金・実物資産",
+   "scope": "macro"
+  },
+  {
+   "symbol": "TLT",
+   "title": "Trump Vs. Warsh: SPY Owners' Real Risk Is Inflation",
+   "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+   "publisher": "Trefis",
+   "published_at": "2026-12-18T13:03:57+00:00",
+   "url": "https://www.trefis.com/stock/spy/articles/636206/trump-vs-warsh-stocks-rose-in-3-of-4-past-fights-the-risk-was-inflation/2026-12-18",
+   "topic": "米国債・金利",
+   "scope": "macro"
+  },
+  {
+   "symbol": "GLD",
+   "title": "$100,000 In IBIT Became About $98,000; Gold Beat It",
+   "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
+   "publisher": "Trefis",
+   "published_at": "2026-12-18T12:00:25+00:00",
+   "url": "https://www.trefis.com/stock/ibit/articles/635555/100-000-in-ibit-became-91-000-in-gold-176-000/2026-12-18",
+   "topic": "金・実物資産",
+   "scope": "macro"
+  },
+  {
+   "symbol": "^GSPC",
+   "title": "The stock market just staged a monster rally. Don't believe the hype.",
+   "summary": "Be wary of sharp market rallies right now.",
+   "publisher": "Yahoo Finance",
+   "published_at": "2026-12-18T10:49:26+00:00",
+   "url": "https://finance.yahoo.com/markets/article/the-stock-market-just-staged-a-monster-rally-dont-believe-the-hype-104926888.html",
+   "topic": "米国株全体",
+   "scope": "macro"
+  },
+  {
+   "symbol": "",
+   "topic": "ECB発表",
+   "scope": "world",
+   "title": "ECB wage tracker at 2.7% in 2027",
+   "summary": "",
+   "publisher": "ECB発表",
+   "published_at": "2026-12-18T10:00:00+01:00",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html"
+  },
+  {
+   "symbol": "",
+   "topic": "FRB発表",
+   "scope": "world",
+   "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+   "summary": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+   "publisher": "FRB発表",
+   "published_at": "2026-12-17T20:30:00+00:00",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm"
+  },
+  {
+   "symbol": "USO",
+   "title": "Exchange-Traded Funds Higher as US Equities Advance After Midday",
+   "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV rose. Actively traded I",
+   "publisher": "MT Newswires",
+   "published_at": "2026-12-17T18:14:13+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-us-181413943.html",
+   "topic": "原油・エネルギー",
+   "scope": "macro"
+  },
+  {
+   "symbol": "",
+   "topic": "FRB発表",
+   "scope": "world",
+   "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+   "summary": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+   "publisher": "FRB発表",
+   "published_at": "2026-12-17T16:00:00+00:00",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm"
+  },
+  {
+   "symbol": "",
+   "topic": "FRB発表",
+   "scope": "world",
+   "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "summary": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "publisher": "FRB発表",
+   "published_at": "2026-12-17T16:00:00+00:00",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm"
+  },
+  {
+   "symbol": "",
+   "topic": "ECB発表",
+   "scope": "world",
+   "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+   "summary": "",
+   "publisher": "ECB発表",
+   "published_at": "2026-12-17T15:00:00+01:00",
+   "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html"
+  },
+  {
+   "symbol": "USO",
+   "title": "Sector Update: Energy Stocks Mostly Higher Pre-Bell Thursday",
+   "summary": "Energy stocks were mostly higher premarket Thursday, with the State Street Energy Select Sector SPDR",
+   "publisher": "MT Newswires",
+   "published_at": "2026-12-17T14:24:33+00:00",
+   "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-mostly-higher-142433929.html",
+   "topic": "原油・エネルギー",
+   "scope": "macro"
+  },
+  {
+   "symbol": "",
+   "topic": "ECB発表",
+   "scope": "world",
+   "title": "Monetary policy decisions",
+   "summary": "",
+   "publisher": "ECB発表",
+   "published_at": "2026-12-17T14:15:00+01:00",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+  }
+ ],
+ "filings": [],
+ "edgar_fulltext": [],
+ "corporate_events": {
+  "earnings": [
+   {
+    "symbol": "CCL",
+    "date": "2026-12-18",
+    "days_until": -1
+   },
+   {
+    "symbol": "ARE",
+    "date": "2027-01-25",
+    "days_until": 37
+   },
+   {
+    "symbol": "TXN",
+    "date": "2027-01-26",
+    "days_until": 38
+   },
+   {
+    "symbol": "GM",
+    "date": "2027-01-27",
+    "days_until": 39
+   },
+   {
+    "symbol": "VLO",
+    "date": "2027-01-28",
+    "days_until": 40
+   },
+   {
+    "symbol": "WDC",
+    "date": "2027-01-28",
+    "days_until": 40
+   },
+   {
+    "symbol": "CHTR",
+    "date": "2027-01-29",
+    "days_until": 41
+   },
+   {
+    "symbol": "SPG",
+    "date": "2027-02-01",
+    "days_until": 44
+   },
+   {
+    "symbol": "RVTY",
+    "date": "2027-02-01",
+    "days_until": 44
+   },
+   {
+    "symbol": "AMD",
+    "date": "2027-02-02",
+    "days_until": 45
+   },
+   {
+    "symbol": "MPC",
+    "date": "2027-02-02",
+    "days_until": 45
+   },
+   {
+    "symbol": "PSX",
+    "date": "2027-02-02",
+    "days_until": 45
+   },
+   {
+    "symbol": "KMB",
+    "date": "2027-02-02",
+    "days_until": 45
+   },
+   {
+    "symbol": "SWK",
+    "date": "2027-02-03",
+    "days_until": 46
+   },
+   {
+    "symbol": "ODFL",
+    "date": "2027-02-03",
+    "days_until": 46
+   },
+   {
+    "symbol": "CAH",
+    "date": "2027-02-04",
+    "days_until": 47
+   },
+   {
+    "symbol": "FTNT",
+    "date": "2027-02-04",
+    "days_until": 47
+   },
+   {
+    "symbol": "RDDT",
+    "date": "2027-02-04",
+    "days_until": 47
+   },
+   {
+    "symbol": "CNC",
+    "date": "2027-02-09",
+    "days_until": 52
+   },
+   {
+    "symbol": "ANET",
+    "date": "2027-02-09",
+    "days_until": 52
+   },
+   {
+    "symbol": "HLT",
+    "date": "2027-02-10",
+    "days_until": 53
+   },
+   {
+    "symbol": "APP",
+    "date": "2027-02-10",
+    "days_until": 53
+   },
+   {
+    "symbol": "SNDK",
+    "date": "2027-02-10",
+    "days_until": 53
+   },
+   {
+    "symbol": "DXCM",
+    "date": "2027-02-11",
+    "days_until": 54
+   },
+   {
+    "symbol": "MRNA",
+    "date": "2027-02-12",
+    "days_until": 55
+   },
+   {
+    "symbol": "PANW",
+    "date": "2027-02-16",
+    "days_until": 59
+   },
+   {
+    "symbol": "CRL",
+    "date": "2027-02-17",
+    "days_until": 60
+   },
+   {
+    "symbol": "PODD",
+    "date": "2027-02-17",
+    "days_until": 60
+   }
+  ],
+  "ex_dividends": [
+   {
+    "symbol": "ARE",
+    "date": "2026-12-31",
+    "days_until": 12,
+    "amount": null
+   },
+   {
+    "symbol": "CAH",
+    "date": "2027-01-04",
+    "days_until": 16,
+    "amount": null
+   }
+  ],
+  "alerts": [
+   {
+    "symbol": "SPG",
+    "date": "2027-02-01",
+    "days_until": 44,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "CAH",
+    "date": "2027-02-04",
+    "days_until": 47,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "MRNA",
+    "date": "2027-02-12",
+    "days_until": 55,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "AMD",
+    "date": "2027-02-02",
+    "days_until": 45,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "MPC",
+    "date": "2027-02-02",
+    "days_until": 45,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "VLO",
+    "date": "2027-01-28",
+    "days_until": 40,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "PSX",
+    "date": "2027-02-02",
+    "days_until": 45,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "PANW",
+    "date": "2027-02-16",
+    "days_until": 59,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "CNC",
+    "date": "2027-02-09",
+    "days_until": 52,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "TXN",
+    "date": "2027-01-26",
+    "days_until": 38,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "CRL",
+    "date": "2027-02-17",
+    "days_until": 60,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "FTNT",
+    "date": "2027-02-04",
+    "days_until": 47,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "SWK",
+    "date": "2027-02-03",
+    "days_until": 46,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "ANET",
+    "date": "2027-02-09",
+    "days_until": 52,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "RVTY",
+    "date": "2027-02-01",
+    "days_until": 44,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "ARE",
+    "date": "2027-01-25",
+    "days_until": 37,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "KMB",
+    "date": "2027-02-02",
+    "days_until": 45,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "HLT",
+    "date": "2027-02-10",
+    "days_until": 53,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "GM",
+    "date": "2027-01-27",
+    "days_until": 39,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "ODFL",
+    "date": "2027-02-03",
+    "days_until": 46,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "DXCM",
+    "date": "2027-02-11",
+    "days_until": 54,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "APP",
+    "date": "2027-02-10",
+    "days_until": 53,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "RDDT",
+    "date": "2027-02-04",
+    "days_until": 47,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "CHTR",
+    "date": "2027-01-29",
+    "days_until": 41,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "SNDK",
+    "date": "2027-02-10",
+    "days_until": 53,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "WDC",
+    "date": "2027-01-28",
+    "days_until": 40,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "PODD",
+    "date": "2027-02-17",
+    "days_until": 60,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   }
+  ]
+ },
+ "correlation": {
+  "pairs": [
+   {
+    "a": "MPC",
+    "b": "VLO",
+    "corr": 0.92
+   },
+   {
+    "a": "MU",
+    "b": "AMD",
+    "corr": 0.796
+   },
+   {
+    "a": "MU",
+    "b": "HPE",
+    "corr": 0.758
+   }
+  ],
+  "max_corr": 0.92,
+  "lookback_days": 60,
+  "note": "3組が相関0.75以上。実質同じ賭けになっている可能性があります"
+ },
+ "concentration": {
+  "held_by_sector": {
+   "Real Estate": 1,
+   "Health Care": 1,
+   "ETF": 1
+  },
+  "held_plus_candidates_by_sector": {
+   "Real Estate": 1,
+   "Health Care": 2,
+   "ETF": 2,
+   "Information Technology": 4,
+   "Energy": 2
+  },
+  "warnings": [
+   "Information Technology に 4 銘柄が集中"
+  ]
+ },
+ "paper": {
+  "book": "rule",
+  "cash": 1301.49,
+  "market_value": 515.55,
+  "equity": 1817.04,
+  "initial_cash": 2000.0,
+  "return_pct": -0.0915,
+  "positions": [
+   {
+    "symbol": "CAH",
+    "shares": 1.0382,
+    "entry_price": 222.1776,
+    "entry_date": "2026-09-25",
+    "price": 268.2,
+    "pnl_pct": 0.2216,
+    "dividends": 3.33,
+    "bars_held": 47,
+    "stop_price": 201.1934,
+    "exit_flags": [],
+    "action": "継続保有",
+    "reason": "ルールのシグナル"
+   },
+   {
+    "symbol": "USO",
+    "shares": 1.7355,
+    "entry_price": 137.6901,
+    "entry_date": "2026-12-04",
+    "price": 136.62,
+    "pnl_pct": 0.0081,
+    "dividends": 3.78,
+    "bars_held": 9,
+    "stop_price": 124.4949,
+    "exit_flags": [],
+    "action": "継続保有",
+    "reason": "ルールのシグナル"
+   }
+  ],
+  "pending": [],
+  "trades_total": 27,
+  "win_rate": 0.2593,
+  "losing_streak": 10,
+  "skipped": false,
+  "log": [
+   "決済 SPG 221.83 (+9.7%) — 手仕舞いシグナル",
+   "相場フィルタが不通過のため、新規建ては見送ります"
+  ]
+ },
+ "positions": [
+  {
+   "symbol": "CAH",
+   "shares": 1.0382,
+   "entry_price": 222.1776,
+   "entry_date": "2026-09-25",
+   "price": 268.2,
+   "pnl_pct": 0.2216,
+   "dividends": 3.33,
+   "bars_held": 47,
+   "stop_price": 201.1934,
+   "exit_flags": [],
+   "action": "継続保有",
+   "reason": "ルールのシグナル"
+  },
+  {
+   "symbol": "USO",
+   "shares": 1.7355,
+   "entry_price": 137.6901,
+   "entry_date": "2026-12-04",
+   "price": 136.62,
+   "pnl_pct": 0.0081,
+   "dividends": 3.78,
+   "bars_held": 9,
+   "stop_price": 124.4949,
+   "exit_flags": [],
+   "action": "継続保有",
+   "reason": "ルールのシグナル"
+  }
+ ],
+ "cash": 1301.49,
+ "account": {
+  "cash": 1301.49,
+  "initial_cash": 2000.0
+ },
+ "names": {
+  "A": "Agilent Technologies",
+  "ACGL": "Arch Capital Group",
+  "ACN": "Accenture",
+  "AKAM": "Akamai Technologies",
+  "AMD": "Advanced Micro Devices",
+  "AMT": "American Tower",
+  "ANET": "Arista Networks",
+  "APP": "AppLovin",
+  "ARE": "Alexandria Real Estate Equities",
+  "AXON": "Axon Enterprise",
+  "BBY": "Best Buy",
+  "BDX": "Becton Dickinson",
+  "BEN": "Franklin Resources",
+  "BIIB": "Biogen",
+  "BLDR": "Builders FirstSource",
+  "BRK-B": "Berkshire Hathaway",
+  "BX": "Blackstone Inc.",
+  "CAH": "Cardinal Health",
+  "CARR": "Carrier Global",
+  "CBOE": "Cboe Global Markets",
+  "CCL": "Carnival Corporation",
+  "CDW": "CDW Corporation",
+  "CHTR": "Charter Communications",
+  "CI": "Cigna",
+  "CNC": "Centene Corporation",
+  "COP": "ConocoPhillips",
+  "CPAY": "Corpay",
+  "CRL": "Charles River Laboratories",
+  "CRWD": "CrowdStrike",
+  "CSCO": "Cisco",
+  "CTVA": "Corteva",
+  "DGX": "Quest Diagnostics",
+  "DHI": "D. R. Horton",
+  "DRI": "Darden Restaurants",
+  "DXCM": "Dexcom",
+  "EOG": "EOG Resources",
+  "FTNT": "Fortinet",
+  "GIS": "General Mills",
+  "GL": "Globe Life",
+  "GM": "General Motors",
+  "GRMN": "Garmin",
+  "GWW": "W. W. Grainger",
+  "HAS": "Hasbro",
+  "HIG": "Hartford (The)",
+  "HLT": "Hilton Worldwide",
+  "HPE": "Hewlett Packard Enterprise",
+  "HRL": "Hormel Foods",
+  "HST": "Host Hotels & Resorts",
+  "HUM": "Humana",
+  "KEYS": "Keysight Technologies",
+  "KMB": "Kimberly-Clark",
+  "L": "Loews Corporation",
+  "LEN": "Lennar",
+  "LH": "Labcorp",
+  "LULU": "Lululemon Athletica",
+  "MAS": "Masco",
+  "MOS": "Mosaic Company (The)",
+  "MPC": "Marathon Petroleum",
+  "MPWR": "Monolithic Power Systems",
+  "MRNA": "Moderna",
+  "MTB": "M&T Bank",
+  "MU": "Micron Technology",
+  "NCLH": "Norwegian Cruise Line Holdings",
+  "NKE": "Nike, Inc.",
+  "NTAP": "NetApp",
+  "NUE": "Nucor",
+  "NVR": "NVR, Inc.",
+  "ODFL": "Old Dominion",
+  "PANW": "Palo Alto Networks",
+  "PCAR": "Paccar",
+  "PLTR": "Palantir Technologies",
+  "PODD": "Insulet Corporation",
+  "PSX": "Phillips 66",
+  "PTC": "PTC Inc.",
+  "PWR": "Quanta Services",
+  "RCL": "Royal Caribbean Group",
+  "RDDT": "Reddit",
+  "RVTY": "Revvity",
+  "SLV": "銀",
+  "SNA": "Snap-on",
+  "SNDK": "Sandisk",
+  "STX": "Seagate Technology",
+  "SWK": "Stanley Black & Decker",
+  "TER": "Teradyne",
+  "TGT": "Target Corporation",
+  "TMUS": "T-Mobile US",
+  "TRGP": "Targa Resources",
+  "TTD": "Trade Desk (The)",
+  "TXN": "Texas Instruments",
+  "USO": "原油",
+  "UUP": "ドル指数",
+  "VIXY": "VIX短期先物",
+  "VLO": "Valero Energy",
+  "VTRS": "Viatris",
+  "WAT": "Waters Corporation",
+  "WDC": "Western Digital",
+  "WELL": "Welltower",
+  "WST": "West Pharmaceutical Services"
+ },
+ "trades": [
+  {
+   "symbol": "ODFL",
+   "entry_date": "2026-09-01",
+   "exit_date": "2026-09-02",
+   "entry_price": 199.8998,
+   "exit_price": 183.7607,
+   "shares": 1.2506,
+   "pnl": -20.18,
+   "pnl_pct": -0.0807,
+   "bars_held": 1,
+   "exit_reason": "損切り",
+   "book": "rule"
+  },
+  {
+   "symbol": "FRT",
+   "entry_date": "2026-09-02",
+   "exit_date": "2026-09-04",
+   "entry_price": 117.7241,
+   "exit_price": 117.0563,
+   "shares": 2.1062,
+   "pnl": -1.41,
+   "pnl_pct": -0.0057,
+   "bars_held": 2,
+   "exit_reason": "手仕舞いシグナル",
+   "book": "rule"
+  },
+  {
+   "symbol": "HWM",
+   "entry_date": "2026-09-02",
+   "exit_date": "2026-09-08",
+   "entry_price": 257.9762,
+   "exit_price": 237.1482,
+   "shares": 0.9611,
+   "dividends": 0.0,
+   "pnl": -20.02,
+   "pnl_pct": -0.0807,
+   "bars_held": 3,
+   "exit_reason": "損切り",
+   "book": "rule"
+  },
+  {
+   "symbol": "CASY",
+   "entry_date": "2026-09-02",
+   "exit_date": "2026-09-09",
+   "entry_price": 764.2709,
+   "exit_price": 702.5667,
+   "shares": 0.3244,
+   "dividends": 0.0,
+   "pnl": -20.02,
+   "pnl_pct": -0.0807,
+   "bars_held": 4,
+   "exit_reason": "損切り",
+   "book": "rule"
+  },
+  {
+   "symbol": "KLAC",
+   "entry_date": "2026-09-04",
+   "exit_date": "2026-09-10",
+   "entry_price": 178.0974,
+   "exit_price": 176.4487,
+   "shares": 1.3843,
+   "dividends": 0.0,
+   "pnl": -2.28,
+   "pnl_pct": -0.0093,
+   "bars_held": 3,
+   "exit_reason": "手仕舞いシグナル",
+   "book": "rule"
+  },
+  {
+   "symbol": "CAT",
+   "entry_date": "2026-09-03",
+   "exit_date": "2026-09-15",
+   "entry_price": 797.5375,
+   "exit_price": 788.8584,
+   "shares": 0.3096,
+   "dividends": 0.0,
+   "pnl": -2.69,
+   "pnl_pct": -0.0109,
+   "bars_held": 7,
+   "exit_reason": "手仕舞いシグナル",
+   "book": "rule"
+  },
+  {
+   "symbol": "KIM",
+   "entry_date": "2026-09-02",
+   "exit_date": "2026-09-23",
+   "entry_price": 24.2494,
+   "exit_price": 22.2916,
+   "shares": 10.2253,
+   "dividends": 0.0,
+   "pnl": -20.02,
+   "pnl_pct": -0.0807,
+   "bars_held": 14,
+   "exit_reason": "損切り",
+   "book": "rule"
+  },
+  {
+   "symbol": "EXPE",
+   "entry_date": "2026-09-11",
+   "exit_date": "2026-09-23",
+   "entry_price": 280.7244,
+   "exit_price": 258.0598,
+   "shares": 0.8528,
+   "dividends": 0.0,
+   "pnl": -19.33,
+   "pnl_pct": -0.0807,
+   "bars_held": 8,
+   "exit_reason": "損切り",
+   "book": "rule"
+  },
+  {
+   "symbol": "D",
+   "entry_date": "2026-09-01",
+   "exit_date": "2026-09-24",
+   "entry_price": 66.303,
+   "exit_price": 60.95,
+   "shares": 3.7705,
+   "dividends": 0.0,
+   "pnl": -20.18,
+   "pnl_pct": -0.0807,
+   "bars_held": 16,
+   "exit_reason": "損切り",
+   "book": "rule"
+  },
+  {
+   "symbol": "DVA",
+   "entry_date": "2026-09-03",
+   "exit_date": "2026-09-25",
+   "entry_price": 179.8137,
+   "exit_price": 175.2397,
+   "shares": 1.3523,
+   "dividends": 0.0,
+   "pnl": -6.19,
+   "pnl_pct": -0.0254,
+   "bars_held": 15,
+   "exit_reason": "手仕舞いシグナル",
+   "book": "rule"
+  },
+  {
+   "symbol": "BMY",
+   "entry_date": "2026-09-25",
+   "exit_date": "2026-10-26",
+   "entry_price": 61.7994,
+   "exit_price": 61.3409,
+   "shares": 3.7328,
+   "dividends": 5.52,
+   "pnl": 3.81,
+   "pnl_pct": 0.0165,
+   "bars_held": 16,
+   "exit_reason": "手仕舞いシグナル",
+   "book": "rule"
+  },
+  {
+   "symbol": "REG",
+   "entry_date": "2026-09-02",
+   "exit_date": "2026-10-29",
+   "entry_price": 76.5012,
+   "exit_price": 74.0007,
+   "shares": 3.2412,
+   "dividends": 2.17,
+   "pnl": -5.93,
+   "pnl_pct": -0.0239,
+   "bars_held": 35,
+   "exit_reason": "手仕舞いシグナル",
+   "book": "rule"
+  },
+  {
+   "symbol": "SNDK",
+   "entry_date": "2026-10-26",
+   "exit_date": "2026-11-02",
+   "entry_price": 1252.8815,
+   "exit_price": 1151.7289,
+   "shares": 0.1963,
+   "dividends": 0.0,
+   "pnl": -19.86,
+   "pnl_pct": -0.0807,
+   "bars_held": 4,
+   "exit_reason": "損切り",
+   "book": "rule"
+  },
+  {
+   "symbol": "MU",
+   "entry_date": "2026-11-03",
+   "exit_date": "2026-11-04",
+   "entry_price": 860.6179,
+   "exit_price": 791.1351,
+   "shares": 0.2626,
+   "dividends": 0.0,
+   "pnl": -18.25,
+   "pnl_pct": -0.0807,
+   "bars_held": 1,
+   "exit_reason": "損切り",
+   "book": "rule"
+  },
+  {
+   "symbol": "MU",
+   "entry_date": "2026-11-05",
+   "exit_date": "2026-11-05",
+   "entry_price": 753.2922,
+   "exit_price": 692.4744,
+   "shares": 0.2758,
+   "dividends": 0.0,
+   "pnl": -16.77,
+   "pnl_pct": -0.0807,
+   "bars_held": 0,
+   "exit_reason": "損切り",
+   "book": "rule"
+  },
+  {
+   "symbol": "MNST",
+   "entry_date": "2026-09-15",
+   "exit_date": "2026-11-18",
+   "entry_price": 44.0352,
+   "exit_price": 44.0847,
+   "shares": 5.4459,
+   "dividends": 0.0,
+   "pnl": 0.27,
+   "pnl_pct": 0.0011,
+   "bars_held": 38,
+   "exit_reason": "手仕舞いシグナル",
+   "book": "rule"
+  },
+  {
+   "symbol": "NSC",
+   "entry_date": "2026-09-24",
+   "exit_date": "2026-11-18",
+   "entry_price": 315.0018,
+   "exit_price": 318.8347,
+   "shares": 0.705,
+   "dividends": 0.0,
+   "pnl": 2.7,
+   "pnl_pct": 0.0122,
+   "bars_held": 31,
+   "exit_reason": "手仕舞いシグナル",
+   "book": "rule"
+  },
+  {
+   "symbol": "MRNA",
+   "entry_date": "2026-10-29",
+   "exit_date": "2026-11-19",
+   "entry_price": 216.6031,
+   "exit_price": 206.6346,
+   "shares": 1.1107,
+   "dividends": 29.04,
+   "pnl": 17.97,
+   "pnl_pct": 0.0747,
+   "bars_held": 12,
+   "exit_reason": "手仕舞いシグナル",
+   "book": "rule"
+  },
+  {
+   "symbol": "PKG",
+   "entry_date": "2026-09-11",
+   "exit_date": "2026-11-20",
+   "entry_price": 235.6183,
+   "exit_price": 239.1885,
+   "shares": 0.9879,
+   "dividends": 1.23,
+   "pnl": 4.75,
+   "pnl_pct": 0.0204,
+   "bars_held": 42,
+   "exit_reason": "手仕舞いシグナル",
+   "book": "rule"
+  },
+  {
+   "symbol": "CSX",
+   "entry_date": "2026-09-24",
+   "exit_date": "2026-11-23",
+   "entry_price": 47.0676,
+   "exit_price": 49.5403,
+   "shares": 4.8941,
+   "dividends": 0.0,
+   "pnl": 12.1,
+   "pnl_pct": 0.0525,
+   "bars_held": 34,
+   "exit_reason": "手仕舞いシグナル",
+   "book": "rule"
+  },
+  {
+   "symbol": "HPE",
+   "entry_date": "2026-11-09",
+   "exit_date": "2026-11-24",
+   "entry_price": 45.9868,
+   "exit_price": 40.2884,
+   "shares": 4.1546,
+   "dividends": 8.97,
+   "pnl": -14.7,
+   "pnl_pct": -0.0769,
+   "bars_held": 10,
+   "exit_reason": "損切り",
+   "book": "rule"
+  },
+  {
+   "symbol": "DELL",
+   "entry_date": "2026-12-04",
+   "exit_date": "2026-12-07",
+   "entry_price": 357.4557,
+   "exit_price": 328.5962,
+   "shares": 0.6685,
+   "dividends": 0.0,
+   "pnl": -19.29,
+   "pnl_pct": -0.0807,
+   "bars_held": 1,
+   "exit_reason": "損切り",
+   "book": "rule"
+  },
+  {
+   "symbol": "AMD",
+   "entry_date": "2026-12-04",
+   "exit_date": "2026-12-07",
+   "entry_price": 465.5622,
+   "exit_price": 427.9746,
+   "shares": 0.5132,
+   "dividends": 0.0,
+   "pnl": -19.29,
+   "pnl_pct": -0.0807,
+   "bars_held": 1,
+   "exit_reason": "損切り",
+   "book": "rule"
+  },
+  {
+   "symbol": "HPE",
+   "entry_date": "2026-12-04",
+   "exit_date": "2026-12-11",
+   "entry_price": 45.8066,
+   "exit_price": 41.9521,
+   "shares": 5.2169,
+   "dividends": 0.89,
+   "pnl": -19.22,
+   "pnl_pct": -0.0804,
+   "bars_held": 5,
+   "exit_reason": "損切り",
+   "book": "rule"
+  },
+  {
+   "symbol": "MPC",
+   "entry_date": "2026-12-04",
+   "exit_date": "2026-12-11",
+   "entry_price": 375.9906,
+   "exit_price": 345.6346,
+   "shares": 0.4887,
+   "dividends": 0.0,
+   "pnl": -14.83,
+   "pnl_pct": -0.0807,
+   "bars_held": 5,
+   "exit_reason": "損切り",
+   "book": "rule"
+  },
+  {
+   "symbol": "MRNA",
+   "entry_date": "2026-12-04",
+   "exit_date": "2026-12-15",
+   "entry_price": 246.5971,
+   "exit_price": 226.6878,
+   "shares": 0.969,
+   "dividends": 0.0,
+   "pnl": -19.29,
+   "pnl_pct": -0.0807,
+   "bars_held": 6,
+   "exit_reason": "損切り",
+   "book": "rule"
+  },
+  {
+   "symbol": "SPG",
+   "entry_date": "2026-09-09",
+   "exit_date": "2026-12-18",
+   "entry_price": 209.6776,
+   "exit_price": 221.8324,
+   "shares": 1.087,
+   "dividends": 8.95,
+   "pnl": 22.16,
+   "pnl_pct": 0.0972,
+   "bars_held": 58,
+   "exit_reason": "手仕舞いシグナル",
+   "book": "rule"
+  }
+ ],
+ "data_feed": {
+  "dividend_column": true,
+  "dividends_today": 0,
+  "splits_today": 0
+ },
+ "performance": {
+  "initial": 2000,
+  "equity": [
+   [
+    "2026-08-31",
+    2000.0
+   ],
+   [
+    "2026-09-01",
+    1984.17
+   ],
+   [
+    "2026-09-02",
+    1967.06
+   ],
+   [
+    "2026-09-03",
+    1979.04
+   ],
+   [
+    "2026-09-04",
+    1985.7
+   ],
+   [
+    "2026-09-07",
+    1985.7
+   ],
+   [
+    "2026-09-08",
+    1964.35
+   ],
+   [
+    "2026-09-09",
+    1934.09
+   ],
+   [
+    "2026-09-10",
+    1916.61
+   ],
+   [
+    "2026-09-11",
+    1914.31
+   ],
+   [
+    "2026-09-14",
+    1919.53
+   ],
+   [
+    "2026-09-15",
+    1921.75
+   ],
+   [
+    "2026-09-16",
+    1911.19
+   ],
+   [
+    "2026-09-17",
+    1902.25
+   ],
+   [
+    "2026-09-18",
+    1894.47
+   ],
+   [
+    "2026-09-21",
+    1892.21
+   ],
+   [
+    "2026-09-22",
+    1896.86
+   ],
+   [
+    "2026-09-23",
+    1865.59
+   ],
+   [
+    "2026-09-24",
+    1843.05
+   ],
+   [
+    "2026-09-25",
+    1847.41
+   ],
+   [
+    "2026-09-28",
+    1841.8
+   ],
+   [
+    "2026-09-30",
+    1841.8
+   ],
+   [
+    "2026-10-01",
+    1838.23
+   ],
+   [
+    "2026-10-02",
+    1826.39
+   ],
+   [
+    "2026-10-03",
+    1834.87
+   ],
+   [
+    "2026-10-06",
+    1842.87
+   ],
+   [
+    "2026-10-07",
+    1846.19
+   ],
+   [
+    "2026-10-08",
+    1846.19
+   ],
+   [
+    "2026-10-09",
+    1851.83
+   ],
+   [
+    "2026-10-10",
+    1851.83
+   ],
+   [
+    "2026-10-13",
+    1851.5
+   ],
+   [
+    "2026-10-14",
+    1851.5
+   ],
+   [
+    "2026-10-15",
+    1907.11
+   ],
+   [
+    "2026-10-17",
+    1907.11
+   ],
+   [
+    "2026-10-20",
+    1914.22
+   ],
+   [
+    "2026-10-21",
+    1903.28
+   ],
+   [
+    "2026-10-22",
+    1932.73
+   ],
+   [
+    "2026-10-23",
+    1926.99
+   ],
+   [
+    "2026-10-24",
+    1982.78
+   ],
+   [
+    "2026-10-27",
+    1953.18
+   ],
+   [
+    "2026-10-28",
+    1968.48
+   ],
+   [
+    "2026-10-29",
+    1976.98
+   ],
+   [
+    "2026-10-30",
+    1984.28
+   ],
+   [
+    "2026-10-31",
+    2004.46
+   ],
+   [
+    "2026-11-03",
+    1989.78
+   ],
+   [
+    "2026-11-04",
+    1989.78
+   ],
+   [
+    "2026-11-05",
+    1979.76
+   ],
+   [
+    "2026-11-06",
+    2034.01
+   ],
+   [
+    "2026-11-07",
+    1970.72
+   ],
+   [
+    "2026-11-10",
+    2010.98
+   ],
+   [
+    "2026-11-11",
+    2017.78
+   ],
+   [
+    "2026-11-12",
+    2032.65
+   ],
+   [
+    "2026-11-13",
+    2032.65
+   ],
+   [
+    "2026-11-14",
+    2017.5
+   ],
+   [
+    "2026-11-17",
+    2000.75
+   ],
+   [
+    "2026-11-18",
+    1957.67
+   ],
+   [
+    "2026-11-19",
+    1942.18
+   ],
+   [
+    "2026-11-20",
+    1927.64
+   ],
+   [
+    "2026-11-21",
+    1906.04
+   ],
+   [
+    "2026-11-24",
+    1939.83
+   ],
+   [
+    "2026-11-25",
+    1918.68
+   ],
+   [
+    "2026-11-26",
+    1926.57
+   ],
+   [
+    "2026-11-27",
+    1926.57
+   ],
+   [
+    "2026-11-28",
+    1927.92
+   ],
+   [
+    "2026-12-01",
+    1923.59
+   ],
+   [
+    "2026-12-02",
+    1906.35
+   ],
+   [
+    "2026-12-03",
+    1907.59
+   ],
+   [
+    "2026-12-04",
+    1907.59
+   ],
+   [
+    "2026-12-05",
+    1913.19
+   ],
+   [
+    "2026-12-08",
+    1864.21
+   ],
+   [
+    "2026-12-09",
+    1879.95
+   ],
+   [
+    "2026-12-10",
+    1875.43
+   ],
+   [
+    "2026-12-11",
+    1837.86
+   ],
+   [
+    "2026-12-12",
+    1807.04
+   ],
+   [
+    "2026-12-15",
+    1787.09
+   ],
+   [
+    "2026-12-16",
+    1795.76
+   ],
+   [
+    "2026-12-17",
+    1784.36
+   ],
+   [
+    "2026-12-18",
+    1802.04
+   ],
+   [
+    "2026-12-19",
+    1817.04
+   ]
+  ],
+  "stats": {
+   "max_dd": -0.1227,
+   "trades": 27,
+   "win_rate": 0.2593,
+   "losing_streak": 10
+  }
+ }
+}
