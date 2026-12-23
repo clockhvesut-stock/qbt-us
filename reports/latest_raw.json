@@ -1,99 +1,99 @@
 {
- "generated_at": "2026-12-22T02:57:26+00:00",
- "date": "2026-12-22",
+ "generated_at": "2026-12-23T01:53:16+00:00",
+ "date": "2026-12-23",
  "strategy": "米国株_12-1モメンタム_v1",
  "errors": [],
  "data_date": "2026-12-21",
  "macro": {
   "^GSPC": {
    "label": "S&P500",
-   "last": 7349.1602,
-   "chg_1d": 0.00655,
-   "chg_5d": 0.0522,
-   "chg_20d": 0.06349,
-   "vs_ma200": -0.00451,
-   "pctile_1y": 0.458
+   "last": 7318.0698,
+   "chg_1d": -0.00423,
+   "chg_5d": 0.0616,
+   "chg_20d": 0.01118,
+   "vs_ma200": -0.00907,
+   "pctile_1y": 0.438
   },
   "^VIX": {
    "label": "VIX(恐怖指数)",
-   "last": 17.0,
-   "chg_1d": -0.02243,
-   "chg_5d": -0.30922,
-   "chg_20d": -0.36138,
-   "vs_ma200": -0.09578,
-   "pctile_1y": 0.421
+   "last": 17.35,
+   "chg_1d": 0.02059,
+   "chg_5d": -0.31693,
+   "chg_20d": -0.34181,
+   "vs_ma200": -0.07472,
+   "pctile_1y": 0.471
   },
   "^TNX": {
    "label": "米10年金利",
-   "last": 5.01,
-   "chg_1d": 0.00623,
-   "chg_5d": 0.03108,
-   "chg_20d": 0.01995,
-   "vs_ma200": 0.06831,
+   "last": 5.011,
+   "chg_1d": 0.0002,
+   "chg_5d": 0.03554,
+   "chg_20d": 0.01891,
+   "vs_ma200": 0.06753,
    "pctile_1y": 0.869
   },
   "^IRX": {
    "label": "米3ヶ月金利",
-   "last": 4.303,
-   "chg_1d": 0.00303,
-   "chg_5d": 0.00938,
-   "chg_20d": 0.04391,
-   "vs_ma200": 0.1294,
+   "last": 4.33,
+   "chg_1d": 0.00627,
+   "chg_5d": 0.01358,
+   "chg_20d": 0.04413,
+   "vs_ma200": 0.13539,
    "pctile_1y": 0.996
   },
   "DX-Y.NYB": {
    "label": "ドル指数",
-   "last": 106.267,
-   "chg_1d": -0.00022,
-   "chg_5d": 0.00328,
-   "chg_20d": 0.02367,
-   "vs_ma200": 0.05487,
+   "last": 106.172,
+   "chg_1d": 0.00011,
+   "chg_5d": 0.00428,
+   "chg_20d": 0.01775,
+   "vs_ma200": 0.05357,
    "pctile_1y": 0.988
   },
   "CL=F": {
    "label": "WTI原油",
-   "last": 81.63,
-   "chg_1d": 0.00468,
-   "chg_5d": 0.05302,
-   "chg_20d": -0.02798,
-   "vs_ma200": -0.08934,
-   "pctile_1y": 0.347
+   "last": 84.25,
+   "chg_1d": 0.02819,
+   "chg_5d": 0.10739,
+   "chg_20d": 0.05089,
+   "vs_ma200": -0.05958,
+   "pctile_1y": 0.448
   },
   "GC=F": {
    "label": "金",
-   "last": 3632.0,
-   "chg_1d": -0.01248,
-   "chg_5d": -0.01561,
-   "chg_20d": 0.03317,
-   "vs_ma200": -0.15612,
-   "pctile_1y": 0.016
+   "last": 3610.3,
+   "chg_1d": -0.00704,
+   "chg_5d": -0.03419,
+   "chg_20d": -0.01126,
+   "vs_ma200": -0.1597,
+   "pctile_1y": 0.012
   },
   "HG=F": {
    "label": "銅",
-   "last": 5.502,
-   "chg_1d": 0.02211,
-   "chg_5d": 0.051,
-   "chg_20d": 0.00456,
-   "vs_ma200": -0.11035,
-   "pctile_1y": 0.092
+   "last": 5.4705,
+   "chg_1d": 0.01006,
+   "chg_5d": 0.04329,
+   "chg_20d": -0.02781,
+   "vs_ma200": -0.11515,
+   "pctile_1y": 0.071
   },
   "BTC-USD": {
    "label": "ビットコイン",
-   "last": 45403.7617,
-   "chg_1d": -0.0216,
-   "chg_5d": 0.03217,
-   "chg_20d": -0.23847,
-   "vs_ma200": -0.33927,
-   "pctile_1y": 0.014
+   "last": 47049.8516,
+   "chg_1d": 0.04592,
+   "chg_5d": 0.05086,
+   "chg_20d": -0.20076,
+   "vs_ma200": -0.31461,
+   "pctile_1y": 0.036
   },
   "^N225": {
    "label": "日経平均",
-   "last": 61489.3203,
-   "chg_1d": 0.00082,
-   "chg_5d": 0.05655,
-   "chg_20d": 0.04851,
-   "vs_ma200": -0.01858,
-   "pctile_1y": 0.506
+   "last": 60420.5391,
+   "chg_1d": -0.01657,
+   "chg_5d": 0.03819,
+   "chg_20d": 0.03028,
+   "vs_ma200": -0.03556,
+   "pctile_1y": 0.45
   },
   "^STOXX50E": {
    "label": "欧州株",
@@ -118,10 +118,10 @@
   "note": "下降トレンド。買い戦略は成績が落ちる前提で",
   "spy_above_ma200": false,
   "breadth_healthy": true,
-  "vix": 17.0,
-  "vix_percentile_1y": 0.421,
-  "rate_10y": 5.01,
-  "rate_10y_chg_20d": 0.01995
+  "vix": 17.35,
+  "vix_percentile_1y": 0.471,
+  "rate_10y": 5.011,
+  "rate_10y_chg_20d": 0.01891
  },
  "universe_size": 524,
  "sectors": [
@@ -223,15 +223,17 @@
   }
  ],
  "data_quality": {
-  "level": "ok",
+  "level": "warn",
   "usable": true,
   "data_date": "2026-12-21",
-  "expected_trading_day": "2026-12-21",
-  "generated_at_utc": "2026-12-22T02:57:26+00:00",
+  "expected_trading_day": "2026-12-22",
+  "generated_at_utc": "2026-12-23T01:53:16+00:00",
   "market_open_at_fetch": false,
   "volume_ratio_median": 0.82,
-  "problems": [],
-  "summary": "データは大引け後の確定値です"
+  "problems": [
+   "データが1日古いままです（直近の取引日は2026-12-22）。祝日か、データ取得の失敗が考えられます"
+  ],
+  "summary": "データが1日古いままです（直近の取引日は2026-12-22）。祝日か、データ取得の失敗が考えられます"
  },
  "track_a_signals": [
   {
@@ -272,7 +274,7 @@
    "vs_ma50": 0.0264,
    "vs_ma200": 0.1124,
    "atr_pct": 0.0702,
-   "vol_ratio": 0.66,
+   "vol_ratio": 0.67,
    "dollar_vol": 11588533147,
    "from_52w_high": -0.2225,
    "from_52w_low": 1.6444,
@@ -295,7 +297,7 @@
    "vs_ma50": -0.0946,
    "vs_ma200": 0.1298,
    "atr_pct": 0.0386,
-   "vol_ratio": 0.53,
+   "vol_ratio": 0.73,
    "dollar_vol": 821060860,
    "from_52w_high": -0.2504,
    "from_52w_low": 1.2612,
@@ -365,7 +367,7 @@
    "vs_ma200": 0.348,
    "atr_pct": 0.0596,
    "vol_ratio": 0.7,
-   "dollar_vol": 2592203372,
+   "dollar_vol": 2594277944,
    "from_52w_high": -0.0815,
    "from_52w_low": 1.925,
    "sector": "Information Technology",
@@ -387,7 +389,7 @@
    "vs_ma50": 0.2863,
    "vs_ma200": 0.5976,
    "atr_pct": 0.0508,
-   "vol_ratio": 0.85,
+   "vol_ratio": 0.86,
    "dollar_vol": 3499139290,
    "from_52w_high": 0.0,
    "from_52w_low": 2.4818,
@@ -525,7 +527,7 @@
    "vs_ma50": 0.0399,
    "vs_ma200": 0.4126,
    "atr_pct": 0.0394,
-   "vol_ratio": 0.55,
+   "vol_ratio": 0.71,
    "dollar_vol": 275942409,
    "from_52w_high": -0.0692,
    "from_52w_low": 1.3349,
@@ -594,7 +596,7 @@
    "vs_ma50": 0.256,
    "vs_ma200": 0.3931,
    "atr_pct": 0.0502,
-   "vol_ratio": 0.8,
+   "vol_ratio": 0.81,
    "dollar_vol": 991422072,
    "from_52w_high": 0.0,
    "from_52w_low": 1.5938,
@@ -709,7 +711,7 @@
    "vs_ma50": 0.2289,
    "vs_ma200": 0.3224,
    "atr_pct": 0.0502,
-   "vol_ratio": 1.0,
+   "vol_ratio": 1.02,
    "dollar_vol": 1584536213,
    "from_52w_high": 0.0,
    "from_52w_low": 0.9863,
@@ -893,7 +895,7 @@
    "vs_ma50": 0.0564,
    "vs_ma200": 0.2545,
    "atr_pct": 0.0192,
-   "vol_ratio": 0.8,
+   "vol_ratio": 0.83,
    "dollar_vol": 224741865,
    "from_52w_high": -0.0152,
    "from_52w_low": 0.5338,
@@ -985,7 +987,7 @@
    "vs_ma50": -0.0756,
    "vs_ma200": 0.1062,
    "atr_pct": 0.0388,
-   "vol_ratio": 1.65,
+   "vol_ratio": 1.66,
    "dollar_vol": 331170093,
    "from_52w_high": -0.1478,
    "from_52w_low": 0.4037,
@@ -1162,7 +1164,7 @@
     "symbol": "CSGP",
     "price": 33.13,
     "chg_1d": 0.0877,
-    "vol_ratio": 1.22,
+    "vol_ratio": 1.23,
     "rsi14": 55.7,
     "vs_ma200": 0.0094,
     "from_52w_high": -0.5118
@@ -1171,7 +1173,7 @@
     "symbol": "GM",
     "price": 91.43,
     "chg_1d": 0.0744,
-    "vol_ratio": 1.34,
+    "vol_ratio": 1.37,
     "rsi14": 65.1,
     "vs_ma200": 0.1304,
     "from_52w_high": -0.0086
@@ -1180,7 +1182,7 @@
     "symbol": "VST",
     "price": 148.9,
     "chg_1d": 0.0646,
-    "vol_ratio": 1.81,
+    "vol_ratio": 1.82,
     "rsi14": 65.3,
     "vs_ma200": 0.01,
     "from_52w_high": -0.17
@@ -1261,7 +1263,7 @@
     "symbol": "CPRT",
     "price": 33.43,
     "chg_1d": 0.0347,
-    "vol_ratio": 1.2,
+    "vol_ratio": 1.24,
     "rsi14": 62.8,
     "vs_ma200": 0.076,
     "from_52w_high": -0.1952
@@ -1270,7 +1272,7 @@
     "symbol": "COIN",
     "price": 96.83,
     "chg_1d": 0.0337,
-    "vol_ratio": 0.85,
+    "vol_ratio": 0.86,
     "rsi14": 41.4,
     "vs_ma200": -0.4134,
     "from_52w_high": -0.6216
@@ -1299,7 +1301,7 @@
     "symbol": "HAS",
     "price": 105.07,
     "chg_1d": -0.065,
-    "vol_ratio": 1.65,
+    "vol_ratio": 1.66,
     "rsi14": 35.2,
     "vs_ma200": 0.1062,
     "from_52w_high": -0.1478
@@ -1416,7 +1418,7 @@
     "symbol": "FICO",
     "price": 614.04,
     "chg_1d": -0.0302,
-    "vol_ratio": 1.08,
+    "vol_ratio": 1.11,
     "rsi14": 36.8,
     "vs_ma200": -0.3815,
     "from_52w_high": -0.6534
@@ -1437,7 +1439,7 @@
     "symbol": "ANET",
     "price": 230.67,
     "chg_1d": 0.0198,
-    "vol_ratio": 1.0,
+    "vol_ratio": 1.02,
     "rsi14": 69.7,
     "vs_ma200": 0.3224,
     "from_52w_high": 0.0
@@ -1446,7 +1448,7 @@
     "symbol": "PLTR",
     "price": 207.04,
     "chg_1d": 0.0136,
-    "vol_ratio": 1.03,
+    "vol_ratio": 1.05,
     "rsi14": 68.8,
     "vs_ma200": 0.3095,
     "from_52w_high": -0.0096
@@ -1455,7 +1457,7 @@
     "symbol": "FTNT",
     "price": 195.13,
     "chg_1d": 0.028,
-    "vol_ratio": 0.8,
+    "vol_ratio": 0.81,
     "rsi14": 70.3,
     "vs_ma200": 0.3931,
     "from_52w_high": 0.0
@@ -1464,7 +1466,7 @@
     "symbol": "PANW",
     "price": 493.26,
     "chg_1d": 0.0119,
-    "vol_ratio": 0.85,
+    "vol_ratio": 0.86,
     "rsi14": 70.9,
     "vs_ma200": 0.5976,
     "from_52w_high": 0.0
@@ -1473,7 +1475,7 @@
     "symbol": "CSCO",
     "price": 131.5,
     "chg_1d": 0.004,
-    "vol_ratio": 1.07,
+    "vol_ratio": 1.1,
     "rsi14": 76.4,
     "vs_ma200": 0.2482,
     "from_52w_high": 0.0
@@ -1482,7 +1484,7 @@
     "symbol": "GM",
     "price": 91.43,
     "chg_1d": 0.0744,
-    "vol_ratio": 1.34,
+    "vol_ratio": 1.37,
     "rsi14": 65.1,
     "vs_ma200": 0.1304,
     "from_52w_high": -0.0086
@@ -1583,7 +1585,7 @@
     "symbol": "DHI",
     "price": 128.23,
     "chg_1d": -0.0181,
-    "vol_ratio": 1.18,
+    "vol_ratio": 1.28,
     "rsi14": 29.8,
     "vs_ma200": -0.1152,
     "from_52w_high": -0.2285
@@ -1628,7 +1630,7 @@
     "symbol": "NKE",
     "price": 32.39,
     "chg_1d": 0.0202,
-    "vol_ratio": 1.38,
+    "vol_ratio": 1.39,
     "rsi14": 38.4,
     "vs_ma200": -0.2003,
     "from_52w_high": -0.4928
@@ -1700,7 +1702,7 @@
     "symbol": "GLD",
     "price": 331.29,
     "chg_1d": -0.0081,
-    "vol_ratio": 0.75,
+    "vol_ratio": 0.76,
     "rsi14": 40.9,
     "vs_ma200": -0.1565,
     "from_52w_high": -0.3319
@@ -1745,685 +1747,825 @@
  },
  "news": [
   {
-   "symbol": "CLX",
-   "title": "Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar — Here Are 4 Other Stock Picks For 2027",
-   "summary": "Morningstar’s chief U.S. market strategist Dave Sekera said the market is likely underestimating growth in Broadcom’s semiconductors.",
-   "publisher": "Stocktwits",
-   "published_at": "2026-12-22T02:15:43+00:00",
-   "url": "https://stocktwits.com/news-articles/markets/equity/2027-stocks-to-watch-avgo-lhx-clx-lpla-dvn-morningstar/cNdWCu6RaEo",
-   "scope": "stock",
-   "topic": "大幅安"
-  },
-  {
-   "symbol": "VST",
-   "title": "3 Nuclear Energy Stocks for AI Data Center Power",
-   "summary": "Amazon’s plan to back small modular reactors for data center power has pushed nuclear energy from niche to front-page finance story. That move hints at long-lived cash flows, big capital projects, and shifting expectations around clean, firm electricity. If you care about where the next wave of spending might cluster, keep reading. This article walks through 3 U.S. stocks exposed to this news and what that could mean for investors. The three stocks below are just a sample, since the wider...",
-   "publisher": "Simply Wall St.",
-   "published_at": "2026-12-22T00:14:40+00:00",
-   "url": "https://finance.yahoo.com/energy/articles/3-nuclear-energy-stocks-ai-001440348.html",
-   "scope": "stock",
-   "topic": "大幅高"
-  },
-  {
-   "symbol": "CRWD",
-   "title": "Michael Burry Exits Nvidia Completely In Less Than A Week, Re-Shorts Palantir Over ‘Laughable’ Valuation",
-   "summary": "The investor also said that he has added to his shorts in cybersecurity firms CrowdStrike and Palo Alto Networks, which he termed a “well-dressed solitary point of failure.”",
-   "publisher": "Stocktwits",
-   "published_at": "2026-12-21T23:26:49+00:00",
-   "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-exits-nvidia-completely-in-less-than-a-week-re-shorts-palantir-over-laughable-valuation/cNdQ8NDRaEl",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "GM",
-   "title": "Stock Market Today, Dec. 21: Stellantis Rises as It Focuses on Core Business and May Raise U.S. Prices",
-   "summary": "Today, Dec. 21, 2026, Stellantis shares climbed as investors weighed a reported CES pullout and a possible January price increase.",
-   "publisher": "Motley Fool",
-   "published_at": "2026-12-21T22:29:36+00:00",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-stellantis-rises-as-it-focuses-on-core-business-and-may-raise-u-s-prices/",
-   "scope": "stock",
-   "topic": "大幅高"
-  },
-  {
-   "symbol": "GM",
-   "title": "GM Rallies On Nasdaq-100 Inclusion For Best Day Since January As ANT Stock Slides",
-   "summary": "Nasdaq’s annual reconstitution took effect before the market open, adding GM alongside Anthropic, Hilton Worldwide, Kimberly-Clark, and Medline.",
-   "publisher": "Stocktwits",
-   "published_at": "2026-12-21T22:22:42+00:00",
-   "url": "https://stocktwits.com/news-articles/markets/equity/gm-rallies-on-nasdaq-100-inclusion-for-best-day-since-january-as-ant-stock-slides/cNdQVxRRaEk",
-   "scope": "stock",
-   "topic": "大幅高"
-  },
-  {
-   "symbol": "GM",
-   "title": "Toyota Soars 5% as Goldman Sachs Names Toyota Its Top Global Auto Pick",
-   "summary": "Key TakeawaysToyota shares rose 5% today after Goldman Sachs named it the bank’s top pick in global autos. Goldman expects global auto operating profits to rise 20% in 2027, mostly on recovering margins, and Toyota earned a 10% operating margin in the year to March 2025.",
-   "publisher": "TIKR",
-   "published_at": "2026-12-21T22:07:44+00:00",
-   "url": "https://www.tikr.com/blog/toyota-soars-5-as-goldman-sachs-names-toyota-its-top-global-auto-pick?ref=yahoofinance&tlnk=yf-261221-4wv23q8g",
-   "scope": "stock",
-   "topic": "大幅高"
-  },
-  {
-   "symbol": "KLAC",
-   "title": "Is KLA (KLAC) Still Undervalued On Its New Board Appointment?",
-   "summary": "KLA (KLAC) has a fresh governance catalyst. The semiconductor equipment specialist added former Broadcom finance chief Kirsten M. Spears to its Board and Audit Committee, a move that refocuses attention on the stock. Recent trading shows momentum rebuilding in KLA. The 7 day share price return of 12.95% and 30 day return of 20.45% follow a 90 day period where the stock fell 18.85%, while the 1 year total shareholder return of 21.37% and 3 year total shareholder return of 168.27% underline how...",
-   "publisher": "Simply Wall St.",
-   "published_at": "2026-12-21T22:06:27+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/kla-klac-still-undervalued-board-220627776.html",
-   "scope": "stock",
-   "topic": "大幅安"
-  },
-  {
-   "symbol": "CRWD",
-   "title": "CrowdStrike Holdings (CRWD) Joins Perplexity Computer, Is The Stock Fully Valued?",
-   "summary": "CrowdStrike Holdings (CRWD) is back in focus after announcing that its Falcon security platform will run inside Perplexity Computer, protecting autonomous AI agents directly where their workloads execute. That Perplexity Computer tie-up lands at a time when momentum in CrowdStrike Holdings has been strong, with a 1-day share price return of 5.82%, a 7-day share price return of 12.23% and a year-to-date share price return of 125.00%, while the 1-year total shareholder return of 111.23% and...",
-   "publisher": "Simply Wall St.",
-   "published_at": "2026-12-21T22:06:03+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-holdings-crwd-joins-perplexity-220603037.html",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "CRWD",
-   "title": "Cloudflare Soars 6% as Microsoft CEO Warns AI Cyber Costs Could Be a “Permanent Tax”",
-   "summary": "Key TakeawaysCloudflare shares rose 6% today after Microsoft CEO Satya Nadella warned that AI could make cyber defense a “permanent tax” on businesses. CrowdStrike, Zscaler and Fortinet rose on the same warning, but Cloudflare’s 39% revenue growth is faster than any of theirs.",
-   "publisher": "TIKR",
-   "published_at": "2026-12-21T21:50:35+00:00",
-   "url": "https://www.tikr.com/blog/cloudflare-soars-6-as-microsoft-ceo-warns-ai-cyber-costs-could-be-a-permanent-tax?ref=yahoofinance&tlnk=yf-261221-4q2f7fh3",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "PLTR",
-   "title": "Cathie Wood Is Selling Palantir. Is the AI Stock Still a Buy for 2027?",
-   "summary": "Palantir has been posting stellar sales and earnings growth, but Cathie Wood's Ark Invest has been selling the stock recently.",
-   "publisher": "Motley Fool",
-   "published_at": "2026-12-21T21:50:01+00:00",
-   "url": "https://www.fool.com/investing/2026/12/21/cathie-wood-selling-palantir-is-ai-stock-still-buy-2027/",
-   "scope": "stock",
-   "topic": "52週高値圏"
-  },
-  {
-   "symbol": "VST",
-   "title": "Update: Wall Street Stretches Rally as Holiday-Shortened Week Begins",
-   "summary": "(Updates with market moves at the end of the day, and other changes, if any.) Wall Street's main",
-   "publisher": "MT Newswires",
-   "published_at": "2026-12-21T21:45:12+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-stretches-rally-holiday-214512633.html",
-   "scope": "stock",
-   "topic": "大幅高"
-  },
-  {
-   "symbol": "AMD",
-   "title": "Wall Street and oil gain as investors eye AI, inflation risks",
-   "summary": "By Pete Schroeder WASHINGTON, Dec 21 (Reuters) - Wall Street advanced for a fourth day and oil settled higher on Monday as markets showed fresh signs of shaking off recent turmoil, although doubts",
-   "publisher": "Reuters",
-   "published_at": "2026-12-21T21:34:12+00:00",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/shares-rise-asia-inflation-nvidia-005107009.html",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "LEN",
-   "title": "Lennar Stock Just Had Its Worst Week Since April 2020. Is Berkshire Early or Wrong?",
-   "summary": "Berkshire Hathaway kept buying Lennar while the stock slid, and now its newest shares sit deep underwater as housing keeps cracking. Past rate peaks point in two very different directions, and one of them ended in disaster.",
-   "publisher": "24/7 Wall St.",
-   "published_at": "2026-12-21T21:32:16+00:00",
-   "url": "https://247wallst.com/investing/2026/12/21/lennar-stock-just-had-its-worst-week-since-april-2020-is-berkshire-early-or-wrong/",
-   "scope": "stock",
-   "topic": "52週安値圏"
-  },
-  {
-   "symbol": "PLTR",
-   "title": "Anthropic vs. Palantir: Which Valuation Is Harder to Justify?",
-   "summary": "Which of these hypergrowth stocks has a more sustainable valuation?",
-   "publisher": "Motley Fool",
-   "published_at": "2026-12-21T21:25:01+00:00",
-   "url": "https://www.fool.com/investing/2026/12/21/anthropic-vs-palantir-which-valuation-is-harder-to-justify/",
-   "scope": "stock",
-   "topic": "52週高値圏"
-  },
-  {
-   "symbol": "VST",
-   "title": "Amazon's nuclear deal lights up Vistra and X-Energy stocks",
-   "summary": "Amazon bankrolls early work on 12 small reactors in Pennsylvania.",
-   "publisher": "Yahoo Finance",
-   "published_at": "2026-12-21T21:16:24+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/article/amazons-nuclear-deal-lights-up-vistra-and-x-energy-stocks-211624283.html",
-   "scope": "stock",
-   "topic": "大幅高"
-  },
-  {
-   "symbol": "GM",
-   "title": "US Equity Markets End Higher in Broad Rally Led by Communication Services, Energy",
-   "summary": "US equity indexes ended higher Monday as communication services and energy led the gains in a broad",
-   "publisher": "MT Newswires",
-   "published_at": "2026-12-21T21:12:26+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-higher-211226671.html",
-   "scope": "stock",
-   "topic": "大幅高"
-  },
-  {
-   "symbol": "FTNT",
-   "title": "3 Cybersecurity Stocks Investors Are Watching For Post Quantum Bank Security",
-   "summary": "Cyberattacks aimed at banks are getting smarter, faster and harder to spot, and that shift is rattling confidence in parts of the financial system. For investors, that worry can also signal potential opportunity as demand for tougher, post-quantum grade defenses becomes more urgent. This article walks through three stocks from our Post-Quantum and Financial-Grade Cybersecurity Providers screener that appear closely exposed to the latest headlines, and why that matters for your portfolio...",
-   "publisher": "Simply Wall St.",
-   "published_at": "2026-12-21T21:10:49+00:00",
-   "url": "https://finance.yahoo.com/technology/ai/articles/3-cybersecurity-stocks-investors-watching-211049827.html",
-   "scope": "stock",
-   "topic": "52週高値圏"
-  },
-  {
    "symbol": "ANET",
-   "title": "Top Stock Reports for NVIDIA, Walmart & Merck",
-   "summary": "NVIDIA's AI growth, Walmart's digital expansion and Merck's strong drug portfolio support their prospects despite mounting industry-specific risks.",
-   "publisher": "Zacks",
-   "published_at": "2026-12-21T21:05:00+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/top-stock-reports-nvidia-walmart-210500612.html",
+   "title": "Jim Cramer makes emphatic buy call on major airline stock",
+   "summary": "Cramer delivers a strong Delta Air Lines endorsement as investors weigh the airline’s growth prospects.",
+   "publisher": "TheStreet",
+   "published_at": "2026-12-23T01:03:00+00:00",
+   "url": "https://www.thestreet.com/investing/stocks/dal-delta-air-lines-jim-cramer-calls-delta-best-airline-says-he-would-buy-own-stock",
    "scope": "stock",
    "topic": "52週高値圏"
   },
   {
-   "symbol": "CHTR",
-   "title": "Why Did Charter Stock Jump?",
-   "summary": "Charter Communications stock rose 6.2% on Friday, December 18. The S&P 500 gained 1.5% the same day. The earnings calendar and S&P index announcements from December 15 to December 18 showed nothing for the company, and it filed nothing with the SEC on December 17 or 18. Every company on Trefis's peer list for Charter rose the same day, and Charter climbed further than most of them.",
-   "publisher": "Trefis",
-   "published_at": "2026-12-21T20:20:07+00:00",
-   "url": "https://www.trefis.com/stock/chtr/articles/637318/why-did-charter-stock-jump/2026-12-21",
-   "scope": "stock",
-   "topic": "大幅安"
-  },
-  {
-   "symbol": "F",
-   "title": "General Motors Soars 6% as Goldman Sachs Favors GM, Sees 20% Auto Profit Jump in 2027",
-   "summary": "Key TakeawaysGeneral Motors shares rose 6%, with Toyota, Stellantis and Ford also higher, after Goldman Sachs named GM a favored auto stock and forecast a 20% rise in industry profits in 2027. Goldman sees lower costs driving that rebound while demand barely grows.",
-   "publisher": "TIKR",
-   "published_at": "2026-12-21T20:07:20+00:00",
-   "url": "https://www.tikr.com/blog/general-motors-soars-6-as-goldman-sachs-favors-gm-sees-20-auto-profit-jump-in-2027?ref=yahoofinance&tlnk=yf-261221-v9p8vw77",
-   "scope": "stock",
-   "topic": "大幅高"
-  },
-  {
-   "symbol": "PLTR",
-   "title": "Palantir Stock Is Roaring. Here’s How High It Can Go in 2027.",
-   "summary": "Wall Street remains optimistic about Palantir's prospects, supported by accelerating revenue growth and an expanding customer base.",
-   "publisher": "Barchart",
-   "published_at": "2026-12-21T19:45:32+00:00",
-   "url": "https://www.barchart.com/story/news/9384145/palantir-stock-is-roaring-heres-how-high-it-can-go-in-2027",
-   "scope": "stock",
-   "topic": "52週高値圏"
-  },
-  {
-   "symbol": "AMD",
-   "title": "28 of 30 Chip Stocks Are Now Beating Nvidia",
-   "summary": "The chip industry is booming, yet the world's most famous chipmaker sits near the bottom of its own benchmark. A delayed filing, a regulatory cloud, and a strangely cheap valuation raise the question of what the market sees that investors don't.",
-   "publisher": "24/7 Wall St.",
-   "published_at": "2026-12-21T19:32:01+00:00",
-   "url": "https://247wallst.com/investing/2026/12/21/28-of-30-chip-stocks-are-now-beating-nvidia/",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
    "symbol": "KLAC",
-   "title": "Applied Materials Stock's $9 Billion China Risk",
-   "summary": "China paid Applied Materials $9.33 billion in fiscal 2026, 27% of its sales and more than the U.S., Europe and Japan paid together, so the bigger measured risk to the stock is one country’s rules, not AI demand. Losing half of China’s sales would take an estimated $2.3 billion, or 21%, off operating income before any cost cuts. After four U.S. export rules since October 2022, the stock was higher 21 trading days later three times, a small sample.",
-   "publisher": "Trefis",
-   "published_at": "2026-12-21T19:30:11+00:00",
-   "url": "https://www.trefis.com/stock/amat/articles/636944/applied-materials-stock-at-328-china-buys-more-than-the-u-s-europe-and-japan-together/2026-12-21",
-   "scope": "stock",
-   "topic": "大幅安"
-  },
-  {
-   "symbol": "AMD",
-   "title": "OpenAI Unveils GPT-Ada as AI Access Battle With Anthropic Intensifies",
-   "summary": "More than a billion people use ChatGPT every week, but OpenAI’s newest model won’t be available in ChatGPT. OpenAI unveiled GPT-Ada on Monday and is offering it only to a select group of companies and research organizations, including AMD (NASDAQ:AMD),...",
-   "publisher": "Benzinga Prediction Markets",
-   "published_at": "2026-12-21T19:30:08+00:00",
-   "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64356336/openai-gpt-ada-anthropic?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "MRNA",
-   "title": "Beyond Moderna and Merck: 3 Stocks Poised to Benefit From Cancer Vaccines",
-   "summary": "Moderna and Merck's mRNA cancer vaccine cleared a bladder cancer trial checkpoint, renewing interest in personalized medicine plays Evaxion, Tempus AI, and Illumina.",
-   "publisher": "MarketBeat",
-   "published_at": "2026-12-21T19:25:00+00:00",
-   "url": "https://www.marketbeat.com/articles/beyond-moderna-and-merck-3-stocks-poised-to-benefit-from-cancer-vaccines/?utm_source=yahoofinance&utm_medium=yahoofinance",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "CRWD",
-   "title": "Building Resilience: Why Wedbush Loves Rubrik Stock as a Top Pick in 2027",
-   "summary": "The financial services firm has a $130 price target on RBRK stock.",
-   "publisher": "Barchart",
-   "published_at": "2026-12-21T19:22:21+00:00",
-   "url": "https://www.barchart.com/story/news/9383901/building-resilience-why-wedbush-loves-rubrik-stock-as-a-top-pick-in-2027",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "PANW",
-   "title": "As AI creates a cybersecurity nightmare for companies, these stocks could make a fortune: BofA",
-   "summary": "The cybersecurity industry's growth rate looks to seriously accelerate.",
-   "publisher": "Yahoo Finance",
-   "published_at": "2026-12-21T19:20:03+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/article/as-ai-creates-a-cybersecurity-nightmare-for-companies-these-stocks-could-make-a-fortune-bofa-192003447.html",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "ANET",
-   "title": "Arista Networks vs. Salesforce: Which Tech Stock Is Enjoying the Better Revenue Trend?",
-   "summary": "Arista Networks' revenue rose every quarter, while Salesforce's rose in five of seven sequential quarters over the same period.",
-   "publisher": "Motley Fool",
-   "published_at": "2026-12-21T18:55:01+00:00",
-   "url": "https://www.fool.com/coverage/charts/2026/12/21/arista-networks-vs-salesforce-which-tech-stock-is-enjoying-the-better-revenue-trend/",
-   "scope": "stock",
-   "topic": "52週高値圏"
-  },
-  {
-   "symbol": "CHTR",
-   "title": "Why Should Comcast Stock Holders Watch This One Number?",
-   "summary": "If you own Comcast, the number that should worry you most is the 144,000 home internet customers it lost in the three months to September. Comcast's home connectivity business, which sells internet, TV and mobile service to households, brought in a little more than half of the company's revenue in 2025. So what a holder needs to know is why those customers are leaving and whether Comcast's fixes are working.",
-   "publisher": "Trefis",
-   "published_at": "2026-12-21T18:50:08+00:00",
-   "url": "https://www.trefis.com/stock/cmcsa/articles/636898/why-should-comcast-stock-holders-watch-this-one-number/2026-12-21",
-   "scope": "stock",
-   "topic": "大幅安"
-  },
-  {
-   "symbol": "MRNA",
-   "title": "Meet the 3 Healthcare Stocks Crushing the \"Magnificent Seven\" in 2026",
-   "summary": "Moderna, Revolution Medicines, and Gilead have each beaten the tech giants this year. Here's how their growth drivers and risks stack up.",
-   "publisher": "Motley Fool",
-   "published_at": "2026-12-21T18:43:02+00:00",
-   "url": "https://www.fool.com/investing/2026/12/21/meet-the-3-healthcare-stocks-crushing-the-magnificent-seven-in-2026/",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "KLAC",
-   "title": "Nova Stock Falls After Chairman Eitan Oppenhaim Sets Exit Date",
-   "summary": "Nova Taps Technology Industry Veteran to Lead Board Starting in 2027",
-   "publisher": "GuruFocus.com",
-   "published_at": "2026-12-21T17:50:57+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nova-stock-falls-chairman-eitan-175057096.html",
-   "scope": "stock",
-   "topic": "大幅安"
-  },
-  {
-   "symbol": "KLAC",
-   "title": "Micron Trades Below 5x Despite a 735% Earnings Jump. Investors Doubt 80%+ Margins Can Last.",
-   "summary": "Key TakeawaysMicron Technology (MU:NASDAQ)‘s fiscal Q1 adjusted EPS rose 735%, beating the roughly 700% jump analysts expected. The stock trades under 5x forward earnings, while Seagate Technology (STX:NASDAQ) and KLA (KLAC:NASDAQ), which serve the same AI buildout, trade at 13x and 23.",
-   "publisher": "TIKR",
-   "published_at": "2026-12-21T17:50:30+00:00",
-   "url": "https://www.tikr.com/blog/micron-5x-forward-earnings-700-percent-eps-jump-margins?ref=yahoofinance&tlnk=yf-261221-gxjrcm43",
-   "scope": "stock",
-   "topic": "大幅安"
-  },
-  {
-   "symbol": "TGT",
-   "title": "Toy Prices Jumped 8.7% And Hasbro Rose 37%",
-   "summary": "Toy prices rose 8.7% in the 12 months to November 2026, the most since February 1981, after falling every year from 1997 to 2020. Toys are only 0.29% of the household bill, so the rise barely dents a family budget, but it split the two big American toy makers: Hasbro, which mostly sells Magic cards, rose 37% in the year to December 18, while Mattel, which sells only toys, fell 30.",
-   "publisher": "Trefis",
-   "published_at": "2026-12-21T17:50:19+00:00",
-   "url": "https://www.trefis.com/stock/has/articles/636960/toy-prices-jumped-8-7-the-most-since-1981-hasbro-is-up-37-mattel-down-30/2026-12-21",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "TGT",
-   "title": "Amazon opens up to outside AI shopping agents — as long as they leave out rivals",
-   "summary": "Amazon announced Monday that US users of the viral personal AI assistant Instinct can now get product recommendations from Amazon's Alexa for Shopping.",
-   "publisher": "Yahoo Finance",
-   "published_at": "2026-12-21T17:48:00+00:00",
-   "url": "https://finance.yahoo.com/technology/article/amazon-opens-up-to-outside-ai-shopping-agents--as-long-as-they-leave-out-rivals-225305949.html",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "PANW",
-   "title": "Citizens JMP Raises Its Palo Alto Networks Target to $525. Is It Still Too Low?",
-   "summary": "Key TakeawaysCitizens JMP kept its Market Outperform rating on Palo Alto Networks and raised its price target to $525 from $415, 8% above the Dec. 18 close.",
-   "publisher": "TIKR",
-   "published_at": "2026-12-21T17:47:50+00:00",
-   "url": "https://www.tikr.com/blog/citizens-jmp-raises-its-palo-alto-networks-target-to-525-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261221-39323372",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "HPE",
-   "title": "Hewlett Packard Enterprise (HPE): Can Networking, Servers and Storage Accelerate AI Infrastructure Growth?",
-   "summary": "Columbia Threadneedle Investments, an investment management company, released its third-quarter 2026 investor letter for “Columbia Seligman Global Technology Fund”. The letter can be downloaded here. U.S. large-cap equities rose 1.80% in the quarter, as measured by the Russell 1000 Index, supported by strong corporate earnings and gains in the Magnificent Seven stocks. However, geopolitical tensions, […]",
+   "title": "KLA Corp. (KLAC): Why This AI Chip Winner Could Keep Soaring in 2027 as Michael Burry Bets on Nvidia",
+   "summary": "We just published our list of the 10 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound, and KLA Corporation (NASDAQ:KLAC) ranked 9th on this list. Investors’ views on AI expenditure are changing. And one of the key bears has also changed his position. After sounding warnings for some time […]",
    "publisher": "Insider Monkey",
-   "published_at": "2026-12-21T17:35:51+00:00",
-   "url": "https://finance.yahoo.com/technology/articles/hewlett-packard-enterprise-hpe-networking-173551176.html",
+   "published_at": "2026-12-23T00:41:29+00:00",
+   "url": "https://finance.yahoo.com/technology/ai/articles/kla-corp-klac-why-ai-004129733.html",
    "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "RDDT",
-   "title": "Reddit Trades at a Premium Valuation: Buy, Sell or Hold the Stock?",
-   "summary": "RDDT stock still trades at a premium after a 53.7% year-to-date slide, as ad revenue surges and weaker Google referrals weigh on traffic.",
-   "publisher": "Zacks",
-   "published_at": "2026-12-21T16:39:00+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/reddit-trades-premium-valuation-buy-163900581.html",
-   "scope": "stock",
-   "topic": "大幅高"
-  },
-  {
-   "symbol": "TGT",
-   "title": "Is Dollar Tree's Raised FY26 Guidance Signaling Stronger Growth?",
-   "summary": "DLTR raises its fiscal 2026 earnings outlook as rising customer traffic, multi-price initiatives and stronger store execution fuel growth momentum.",
-   "publisher": "Zacks",
-   "published_at": "2026-12-21T16:25:00+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/dollar-trees-raised-fy26-guidance-162500064.html",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "MRNA",
-   "title": "Moderna vs. Sanofi: Which Stock Offers More Upside Potential?",
-   "summary": "MRNA's promising oncology pipeline and expanding vaccine portfolio compete with SNY's Dupixent-led growth and broader business.",
-   "publisher": "Zacks",
-   "published_at": "2026-12-21T15:44:00+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/moderna-vs-sanofi-stock-offers-154400850.html",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "FTNT",
-   "title": "What Sent Rubrik Stock Higher On Friday?",
-   "summary": "Rubrik stock rose 9.7% on Friday, December 18. That day the S&P 500 gained 1.5%, and 34 of the 36 other systems software companies with a market value of $2 billion or more rose too, most of them by far less. The earnings calendar and S&P index releases showed nothing for Rubrik from December 15 to December 18, and it filed nothing with the SEC on December 17 or 18.",
-   "publisher": "Trefis",
-   "published_at": "2026-12-21T15:40:05+00:00",
-   "url": "https://www.trefis.com/stock/rbrk/articles/637129/what-sent-rubrik-stock-higher-on-friday/2026-12-21",
-   "scope": "stock",
-   "topic": "52週高値圏"
-  },
-  {
-   "symbol": "ANET",
-   "title": "Arista Networks Stock Just Had Its Best Week Since 2023. Time to Take Profits?",
-   "summary": "Arista soared to a record without a single press release, and the trailing valuation looks stretched. But one different yardstick tells a calmer story, and a few customer and cash flow details could still change it.",
-   "publisher": "24/7 Wall St.",
-   "published_at": "2026-12-21T15:38:21+00:00",
-   "url": "https://247wallst.com/investing/2026/12/21/arista-networks-stock-just-had-its-best-week-since-2023-time-to-take-profits/",
-   "scope": "stock",
-   "topic": "52週高値圏"
-  },
-  {
-   "symbol": "FTNT",
-   "title": "Did You Miss Palo Alto Networks Stock's Run?",
-   "summary": "If you have been waiting to buy Palo Alto Networks, the cybersecurity company, the wait has cost you. Its shares gained about 31% over the past three months while the S&P 500 slipped, and on Friday, December 18, they closed at their highest level of the past year. At that price, you are paying for fast growth to keep going. The question now is whether you have already missed the run.",
-   "publisher": "Trefis",
-   "published_at": "2026-12-21T15:30:06+00:00",
-   "url": "https://www.trefis.com/stock/panw/articles/637120/did-you-miss-palo-alto-networks-stock-s-run/2026-12-21",
-   "scope": "stock",
-   "topic": "52週高値圏"
-  },
-  {
-   "symbol": "TGT",
-   "title": "Walmart Raises Fiscal 2027 Outlook: Can Profit Growth Outpace Sales?",
-   "summary": "Walmart raises its fiscal 2027 sales, operating income and earnings outlook as digital gains support profitability. Can rising costs and timing effects limit momentum?",
-   "publisher": "Zacks",
-   "published_at": "2026-12-21T15:30:00+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-raises-fiscal-2027-outlook-153000974.html",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "VST",
-   "title": "Why nuclear power is the next frontier of the AI boom",
-   "summary": "Small modular reactors (SMRs) — compact nuclear reactors designed for factory fabrication and on-site assembly — are gaining attention as Amazon (AMZN) looks to back a nuclear project with Vistra (VST).\n\n\"The 8:30\" hosts Jake Conley, Julie Hyman, and Pras Subramanian discuss why nuclear energy could power the next phase of the AI boom as the industry grapples with growing electricity demand and power supply constraints.",
-   "publisher": "Yahoo Finance Video",
-   "published_at": "2026-12-21T14:57:36+00:00",
-   "url": "https://finance.yahoo.com/video/why-nuclear-power-is-the-next-frontier-of-the-ai-boom-145736301.html",
-   "scope": "stock",
-   "topic": "大幅高"
+   "topic": "大幅安"
   },
   {
    "symbol": "F",
-   "title": "Can a Potential Chinese Car Ban in the US Help Detroit Automakers?",
-   "summary": "The proposed Chinese car ban could offer Detroit automakers a long-term defensive advantage but will not resolve their existing market-share challenges.",
-   "publisher": "Zacks",
-   "published_at": "2026-12-21T14:27:00+00:00",
-   "url": "https://finance.yahoo.com/economy/policy/articles/potential-chinese-car-ban-us-142700160.html",
+   "title": "In the Late 1970s, a Young Reporter Lived in His Ford Fairmont and Says He Still Put $100 a Month Into a Mutual Fund. His Name Was Jim Cramer, and Decades Later He Said He’d Never Taken Out a Dime",
+   "summary": "Evicted, robbed and sleeping at highway rest stops, a young reporter still refused to skip one monthly bill. Decades later, he says the account it fed remains untouched, and the story behind it shifts with every telling.",
+   "publisher": "24/7 Wall St.",
+   "published_at": "2026-12-23T00:36:50+00:00",
+   "url": "https://247wallst.com/investing/2026/12/22/in-the-late-1970s-a-young-reporter-lived-in-his-ford-fairmont-and-says-he-still-put-100-a-month-into-a-mutual-fund-his-name-was-jim-cramer-and-decades-later-he-said-hed-never-taken-out-a-dime/",
    "scope": "stock",
    "topic": "大幅高"
   },
   {
-   "symbol": "USO",
-   "title": "Sector Update: Energy Stocks Advance Premarket Monday",
-   "summary": "Energy stocks were advancing premarket Monday, with the State Street Energy Select Sector SPDR ETF (",
-   "publisher": "MT Newswires",
-   "published_at": "2026-12-21T14:25:38+00:00",
-   "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-advance-premarket-142538969.html",
+   "symbol": "VTRS",
+   "title": "VTRS Stock Rises After-Hours On FDA Approval For Non-Opioid Pain Relief Drug",
+   "summary": "FDA on Tuesday approved KLADGLO for adults with moderate-to-severe acute pain, including postoperative pain.",
+   "publisher": "Stocktwits",
+   "published_at": "2026-12-23T00:24:14+00:00",
+   "url": "https://stocktwits.com/news-articles/markets/equity/vtrs-stock-rises-after-hours-on-fda-approval-for-non-opioid-pain-relief-drug/cNdKPG1RaIL",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "PLTR",
+   "title": "5 Stocks That Turned $100 a Month Into Over $30,000 in 5 Years",
+   "summary": "Of the five stocks that turned $100 a month into more than $30,000 in five years, the winner may have been the hardest to keep buying. A year into the plan, the first $1,200 you’d invested was worth just $188. Would you have put in the next $100? After 12 monthly purchases, you owned about […]",
+   "publisher": "Insider Monkey",
+   "published_at": "2026-12-23T00:19:33+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-turned-100-month-001933817.html",
+   "scope": "stock",
+   "topic": "52週高値圏"
+  },
+  {
+   "symbol": "VST",
+   "title": "5 Non-Tech Stocks That Beat Nvidia Over the Last 5 Years",
+   "summary": "A $10,000 investment in the AI chipmaker grew to $46,891 over the five years ended November 30, 2026, with dividends reinvested. A maker of jet engine parts turned the same $10,000 into $79,814 and still finished second. Did November’s selloff make the difference? The chipmaker lost a quarter of its value that month despite a […]",
+   "publisher": "Insider Monkey",
+   "published_at": "2026-12-23T00:17:18+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/5-non-tech-stocks-beat-001718928.html",
+   "scope": "stock",
+   "topic": "大幅高"
+  },
+  {
+   "symbol": "CAH",
+   "title": "Cardinal Health (CAH) Overtook Nvidia in November. What Changed?",
+   "summary": "Cardinal Health, Inc. (NYSE:CAH) holds seventh place on our list of 10 non-tech stocks that beat the leading AI chipmaker over five years. An investor who put $10,000 into the AI chipmaker at the end of November 2021 had $62,903 by the close of October 2026. A month later, that investment was worth $46,891. Even […]",
+   "publisher": "Insider Monkey",
+   "published_at": "2026-12-23T00:13:28+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cardinal-health-cah-overtook-nvidia-001328775.html",
    "scope": "stock",
    "topic": "保有中"
   },
   {
-   "symbol": "HPE",
-   "title": "HPE vs. CSCO: Which AI Networking Stock Has an Edge Right Now?",
-   "summary": "Hewlett Packard Enterprise and Cisco Systems are gaining traction in AI networking. Which stock offers more upside?",
-   "publisher": "Zacks",
-   "published_at": "2026-12-21T14:25:00+00:00",
-   "url": "https://finance.yahoo.com/technology/ai/articles/hpe-vs-csco-ai-networking-142500013.html",
+   "symbol": "VLO",
+   "title": "Even If We Exclude Its Dividends, Valero Energy (VLO) Still Beats Nvidia’s 5-Year Total Return",
+   "summary": "Valero Energy Corporation (NYSE:VLO) ranks tenth on our list of 10 non-tech stocks that beat the leading AI chipmaker over five years. An investor who put $10,000 into Valero at the end of November 2021 saw more than $10,000 disappear from the account in November 2026 alone. Yet the refiner nearly doubled its lead over […]",
+   "publisher": "Insider Monkey",
+   "published_at": "2026-12-23T00:13:09+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/even-exclude-dividends-valero-energy-001309169.html",
    "scope": "stock",
    "topic": "買い候補"
   },
   {
-   "symbol": "MRNA",
-   "title": "The Best-Performing S&P 500 Stock Just Gained 10% in a Day. What's Going On?",
-   "summary": "Moderna announced more good news about its candidate cancer vaccines in development.",
-   "publisher": "Motley Fool",
-   "published_at": "2026-12-21T14:20:02+00:00",
-   "url": "https://www.fool.com/investing/2026/12/21/best-performing-sp-500-stock-gained-10-in-day-what-going-on/",
+   "symbol": "MPC",
+   "title": "Marathon Petroleum (MPC) Earned $26.59 a Share. How Much Did Buybacks Help?",
+   "summary": "Marathon Petroleum Corporation (NYSE:MPC) comes in sixth among the 10 non-tech stocks that beat the leading AI chipmaker over five years. A $10,000 investment in Marathon Petroleum grew to $67,860.83 over the five years ended November 30, 2026. That left the refiner nearly $21,000 ahead of the AI chipmaker, which turned the same investment into […]",
+   "publisher": "Insider Monkey",
+   "published_at": "2026-12-23T00:12:48+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/marathon-petroleum-mpc-earned-26-001248337.html",
    "scope": "stock",
    "topic": "買い候補"
   },
   {
-   "symbol": "RDDT",
-   "title": "Is Reddit Stock Paying You Enough For The Swings?",
-   "summary": "If you own Reddit shares or are about to buy some, they probably sit beside money that already follows the stock market. Reddit makes most of its money selling ads on its online communities, and a stock that moves with the market, only harder, adds to the risk you already carry. So is Reddit stock increasing the market risk in the rest of your money.",
-   "publisher": "Trefis",
-   "published_at": "2026-12-21T13:50:04+00:00",
-   "url": "https://www.trefis.com/stock/rddt/articles/637067/is-reddit-stock-paying-you-enough-for-the-swings/2026-12-21",
+   "symbol": "AMD",
+   "title": "Trump signals skepticism on chip export bill in WSJ interview",
+   "summary": "Investing.com -- President Donald Trump signaled reservations Tuesday over sweeping semiconductor export restrictions passed unanimously by Congress, warning the legislation could inflict substantial damage on the domestic chip industry. According to an interview with The Wall Street Journal, the president said the measure \"could drive these stocks down very substantially,\" adding a fresh layer of policy uncertainty to a sector already navigating heightened geopolitical headwinds.",
+   "publisher": "Investing.com",
+   "published_at": "2026-12-22T23:31:42+00:00",
+   "url": "https://finance.yahoo.com/technology/ai/articles/trump-signals-skepticism-chip-export-233142309.html",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "KLAC",
+   "title": "KLA (KLAC) Is Facing New China Export Limits After Congress Passed 2026 Act",
+   "summary": "On 21 December 2026, U.S. lawmakers unanimously passed the Export Controls Modernization Act of 2026, tightening chip export rules to China, affecting KLA (NasdaqGS:KLAC). The Act introduces stricter controls on advanced semiconductor equipment shipments, including inspection and metrology tools central to KLA's product portfolio. China remains a key end market for semiconductor equipment suppliers, so the legislation directly targets an important demand source for KLA's tools. The Export...",
+   "publisher": "Simply Wall St.",
+   "published_at": "2026-12-22T23:15:03+00:00",
+   "url": "https://finance.yahoo.com/technology/articles/kla-klac-facing-china-export-231503829.html",
+   "scope": "stock",
+   "topic": "大幅安"
+  },
+  {
+   "symbol": "VST",
+   "title": "X Energy (XE) Plans 960 MW Small Modular Reactor Project At Beaver Valley",
+   "summary": "X-Energy (NasdaqGS:XE), Amazon and Vistra plan a 960 MW small modular reactor project at Beaver Valley using up to 12 Xe-100 units. The planned facility is intended to use existing Beaver Valley nuclear infrastructure and support Amazon through a long-term power arrangement. The three parties frame the Beaver Valley SMR project as a major step toward commercial deployment of advanced nuclear technology. There is more to X-Energy than the planned 960 MW Beaver Valley SMR project with Amazon...",
+   "publisher": "Simply Wall St.",
+   "published_at": "2026-12-22T23:14:53+00:00",
+   "url": "https://finance.yahoo.com/energy/articles/x-energy-xe-plans-960-231453387.html",
    "scope": "stock",
    "topic": "大幅高"
   },
   {
-   "symbol": "NVR",
-   "title": "Powell Industries and NVR have been highlighted as Zacks Bull and Bear of the Day",
-   "summary": "POWL, NVR and SOUN highlight contrasting investment outlooks, with power demand and AI growth prospects weighed against housing weakness and profitability concerns.",
+   "symbol": "FOXA",
+   "title": "Why Are Investors Paying A Premium For TKO Stock?",
+   "summary": "TKO, the company behind UFC and WWE, trades at about 56 times its profit over the twelve months to September, against about 21 for the S&P 500. A price like that means buyers are paying today for profit TKO has not earned yet, because only about 5% of its sales turned into net profit over those months. So what are they paying for, and how much would the business have to grow to back it.",
+   "publisher": "Trefis",
+   "published_at": "2026-12-22T23:07:27+00:00",
+   "url": "https://www.trefis.com/stock/tko/articles/637540/why-are-investors-paying-a-premium-for-tko-stock/2026-12-22",
+   "scope": "stock",
+   "topic": "大幅高"
+  },
+  {
+   "symbol": "DHI",
+   "title": "KB Home (KBH) Misses Q4 Earnings Estimates",
+   "summary": "KB Home (KBH) delivered earnings and revenue surprises of -8.55% and +0.79%, respectively, for the quarter ended November 2026. Do the numbers hold clues to what lies ahead for the stock?",
    "publisher": "Zacks",
-   "published_at": "2026-12-21T13:07:00+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/powell-industries-nvr-highlighted-zacks-130700371.html",
+   "published_at": "2026-12-22T23:00:02+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/kb-home-kbh-misses-q4-230002895.html",
    "scope": "stock",
    "topic": "52週安値圏"
   },
   {
-   "symbol": "MPC",
-   "title": "Will MPLX's $748M Midstream Asset Sale Proceeds Boost Future Growth?",
-   "summary": "MPLX's $748 million asset divestiture gives the partnership greater flexibility to fund growth projects and deliver higher returns to unitholders.",
-   "publisher": "Zacks",
-   "published_at": "2026-12-21T13:05:00+00:00",
-   "url": "https://finance.yahoo.com/energy/articles/mplxs-748m-midstream-asset-sale-130500102.html",
+   "symbol": "TGT",
+   "title": "Stark Enterprises sells Jackson Twp. shopping plaza, new stores coming",
+   "summary": "Stark Enterprises has sold one of its high-traffic shopping in Jackson Township and new stores are coming in.",
+   "publisher": "The Repository",
+   "published_at": "2026-12-22T22:41:10+00:00",
+   "url": "https://www.cantonrep.com/story/business/2026/12/22/stark-enterprises-sells-belden-park-crossings-shopping-center/93346290007/",
    "scope": "stock",
    "topic": "買い候補"
   },
   {
-   "symbol": "FOXA",
-   "title": "Is Fox Corporation Stock Underperforming the Nasdaq?",
-   "summary": "Though Fox Corporation has trailed the broader Nasdaq Composite over the past year, Wall Street analysts remain cautiously optimistic about the stock’s prospects.",
-   "publisher": "Barchart",
-   "published_at": "2026-12-21T12:55:30+00:00",
-   "url": "https://www.barchart.com/story/news/9377642/is-fox-corporation-stock-underperforming-the-nasdaq",
+   "symbol": "AMD",
+   "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
+   "summary": "Lawmakers tightened AI chip export controls while S&P Global cut the rating, leaving investors weighing China exposure, today, Dec. 22, 2026.",
+   "publisher": "Motley Fool",
+   "published_at": "2026-12-22T22:40:02+00:00",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "F",
+   "title": "Ford and Ram face a growing problem that could help buyers",
+   "summary": "Nearly 3 million new vehicles are sitting at American dealerships, potentially giving shoppers more negotiating power heading into 2027.",
+   "publisher": "TheStreet",
+   "published_at": "2026-12-22T22:33:00+00:00",
+   "url": "https://www.thestreet.com/automotive/ford-and-ram-face-a-growing-problem-that-could-help-buyers",
    "scope": "stock",
    "topic": "大幅高"
   },
   {
-   "symbol": "CLX",
-   "title": "How Is Clorox’s Stock Performance Compared to Other Consumer Staples Stocks",
-   "summary": "Although Clorox has underperformed its industry peers over the past year, Wall Street analysts remain measured in their outlook on the stock’s future prospects.",
-   "publisher": "Barchart",
-   "published_at": "2026-12-21T12:50:49+00:00",
-   "url": "https://www.barchart.com/story/news/9377616/how-is-cloroxs-stock-performance-compared-to-other-consumer-staples-stocks",
-   "scope": "stock",
-   "topic": "大幅安"
-  },
-  {
-   "symbol": "BBY",
-   "title": "BBY's Domestic Services Gain Ground on Marketplace & Warranty Expansion",
-   "summary": "Best Buy's domestic services growth accelerates as Marketplace and warranty expansion fuel higher-margin revenues and strengthen its fiscal 2027 outlook.",
-   "publisher": "Zacks",
-   "published_at": "2026-12-21T12:33:00+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/bbys-domestic-services-gain-ground-123300004.html",
-   "scope": "stock",
-   "topic": "大幅安"
-  },
-  {
-   "symbol": "HPE",
-   "title": "Dell Stock Is Up 181% and Still Trades at 10 Times Forward Earnings. Buy or Take Profits?",
-   "summary": "Dell has nearly tripled this year, yet its valuation looks surprisingly ordinary. With record AI backlog, rising memory costs, and insiders selling near the peak, one question decides whether the rally has room left.",
-   "publisher": "24/7 Wall St.",
-   "published_at": "2026-12-21T12:13:07+00:00",
-   "url": "https://247wallst.com/investing/2026/12/21/dell-stock-is-up-181-and-still-trades-at-10-times-forward-earnings-buy-or-take-profits/",
+   "symbol": "TGT",
+   "title": "Why Buying 27 Grocery Staples at Target Made Me Rethink My Shopping Strategy",
+   "summary": "Whether you call it Target or by its more formal name Targét, you’ve probably heard of its reputation for hypnotizing shoppers into a spending spree. You show up looking for toothpaste and all of a sudden your cart is overflowing with everything from fun snacks to new pajamas.To see how it stacks up on affordability… This was originally published on The Penny Hoarder, a personal finance website that empowers millions of readers nationwide to make smart decisions with their money through actionab",
+   "publisher": "The Penny Hoarder",
+   "published_at": "2026-12-22T22:16:36+00:00",
+   "url": "https://finance.yahoo.com/news/bought-27-grocery-staples-target-160553836.html",
    "scope": "stock",
    "topic": "買い候補"
   },
   {
    "symbol": "HAS",
-   "title": "Best Growth Stocks to Buy for December 21st",
-   "summary": "SPT, BLCO and HAS made it to the Zacks Rank #1 (Strong Buy) growth stocks list on December 21, 2026.",
+   "title": "Hasbro (HAS) Advances While Market Declines: Some Information for Investors",
+   "summary": "The latest trading day saw Hasbro (HAS) settling at $107.55, representing a +2.36% change from its previous close.",
    "publisher": "Zacks",
-   "published_at": "2026-12-21T12:06:00+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/best-growth-stocks-buy-december-120600745.html",
+   "published_at": "2026-12-22T22:15:04+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/hasbro-advances-while-market-declines-221504610.html",
    "scope": "stock",
    "topic": "大幅安"
   },
   {
-   "symbol": "VTRS",
-   "title": "FDA Decision Watch: Mineralys Eyes First Drug Approval, Gilead’s Cancer Therapy Faces Key Test, Viatris Awaits Pain Treatment Verdict",
-   "summary": "Three drugmakers await crucial FDA decisions this week, while Praxis Precision Medicines suffered a setback for its epilepsy treatment.",
-   "publisher": "Stocktwits",
-   "published_at": "2026-12-21T11:56:00+00:00",
-   "url": "https://stocktwits.com/news-articles/markets/equity/fda-decision-watch-mineralys-eyes-first-drug-approval-gilead-s-cancer-therapy-faces-key-test-viatris-awaits-pain-treatment-verdict/cNdQ4EGRa3s",
+   "symbol": "KLAC",
+   "title": "KLA (KLAC) Declines More Than Market: Some Information for Investors",
+   "summary": "In the closing of the recent trading day, KLA (KLAC) stood at $138.4, denoting a -5.88% move from the preceding trading day.",
+   "publisher": "Zacks",
+   "published_at": "2026-12-22T22:15:04+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/kla-klac-declines-more-market-221504792.html",
+   "scope": "stock",
+   "topic": "大幅安"
+  },
+  {
+   "symbol": "CAH",
+   "title": "Why the Market Dipped But Cardinal Health (CAH) Gained Today",
+   "summary": "The latest trading day saw Cardinal Health (CAH) settling at $275.4, representing a +1.93% change from its previous close.",
+   "publisher": "Zacks",
+   "published_at": "2026-12-22T22:15:03+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-market-dipped-cardinal-health-221503934.html",
+   "scope": "stock",
+   "topic": "保有中"
+  },
+  {
+   "symbol": "VST",
+   "title": "Amazon.com (AMZN), Why Is It Getting Fresh Attention Today?",
+   "summary": "Amazon.com (AMZN) just agreed to help fund a proposed small modular reactor project at Vistra’s Beaver Valley nuclear site in Pennsylvania, with a plan to lock in long term carbon free power. Investors have rewarded this flurry of energy, AI and logistics announcements with a firm bid, with Amazon.com’s share price delivering a 19.04% year to date return and a 30-day share price return of 9.24%, while the 3-year total shareholder return of 75.74% suggests momentum has been building over a...",
+   "publisher": "Simply Wall St.",
+   "published_at": "2026-12-22T22:10:17+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-com-amzn-why-getting-221017841.html",
+   "scope": "stock",
+   "topic": "大幅高"
+  },
+  {
+   "symbol": "TGT",
+   "title": "Meet the Dividend Stock That Keeps Raising Its Payout No Matter What the Market Does",
+   "summary": "Target is a Dividend King, a special group that has raised dividends for a minimum of 50 straight years.",
+   "publisher": "Motley Fool",
+   "published_at": "2026-12-22T22:05:01+00:00",
+   "url": "https://www.fool.com/investing/2026/12/22/meet-the-dividend-stock-that-keeps-raising-its-payout-no-matter-what-the-market-does/",
    "scope": "stock",
    "topic": "買い候補"
   },
   {
-   "symbol": "CLX",
-   "title": "Beat the Markets the Zacks Way: Lyell, Casey's, Disney in Focus",
-   "summary": "LYEL, CASY and DIS showcase the potential of Zacks upgrades, research-driven strategies and focused stock selection to deliver market-beating returns.",
+   "symbol": "VLO",
+   "title": "Why the Market Dipped But Valero Energy (VLO) Gained Today",
+   "summary": "The latest trading day saw Valero Energy (VLO) settling at $365.69, representing a +1.3% change from its previous close.",
    "publisher": "Zacks",
-   "published_at": "2026-12-21T11:24:00+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/beat-markets-zacks-way-lyell-112400254.html",
+   "published_at": "2026-12-22T22:00:07+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-market-dipped-valero-energy-220007094.html",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "MRNA",
+   "title": "Moderna (MRNA) Ascends While Market Falls: Some Facts to Note",
+   "summary": "Moderna (MRNA) concluded the recent trading session at $249.31, signifying a +1.49% move from its prior day's close.",
+   "publisher": "Zacks",
+   "published_at": "2026-12-22T21:50:03+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/moderna-mrna-ascends-while-market-215003738.html",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "MPC",
+   "title": "Marathon Petroleum (MPC) Advances While Market Declines: Some Information for Investors",
+   "summary": "In the most recent trading session, Marathon Petroleum (MPC) closed at $367.45, indicating a +1.37% shift from the previous trading day.",
+   "publisher": "Zacks",
+   "published_at": "2026-12-22T21:45:04+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/marathon-petroleum-mpc-advances-while-214504992.html",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "GM",
+   "title": "Here's Why General Motors (GM) Fell More Than Broader Market",
+   "summary": "In the most recent trading session, General Motors (GM) closed at $89.3, indicating a -2.33% shift from the previous trading day.",
+   "publisher": "Zacks",
+   "published_at": "2026-12-22T21:45:04+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-general-motors-gm-214504393.html",
+   "scope": "stock",
+   "topic": "大幅高"
+  },
+  {
+   "symbol": "ANET",
+   "title": "Arista Networks (ANET) Dips More Than Broader Market: What You Should Know",
+   "summary": "Arista Networks (ANET) reached $226.3 at the closing of the latest trading day, reflecting a -1.89% change compared to its last close.",
+   "publisher": "Zacks",
+   "published_at": "2026-12-22T21:45:03+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/arista-networks-anet-dips-more-214503313.html",
+   "scope": "stock",
+   "topic": "52週高値圏"
+  },
+  {
+   "symbol": "AMD",
+   "title": "Advanced Micro Devices (AMD) Suffers a Larger Drop Than the General Market: Key Insights",
+   "summary": "Advanced Micro Devices (AMD) closed the most recent trading day at $475.64, moving 5.8% from the previous trading session.",
+   "publisher": "Zacks",
+   "published_at": "2026-12-22T21:45:02+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-suffers-214502324.html",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "VST",
+   "title": "Is Vistra (VST) Undervalued Following Its PHLX Utility Sector Index Inclusion?",
+   "summary": "Vistra (VST) just joined the PHLX Utility Sector Index, a move that can shift how large funds treat the stock and influence trading volumes over time. Vistra’s recent index inclusion lands on top of a sharp short term swing, with a 1-day share price return of 6.46% and a 30-day share price return of 29.20%, yet the year to date share price return is still down 9.88% while the 5-year total shareholder return is very large at more than 6x, which points to strong longer term momentum even as...",
+   "publisher": "Simply Wall St.",
+   "published_at": "2026-12-22T21:12:32+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/vistra-vst-undervalued-following-phlx-211232085.html",
+   "scope": "stock",
+   "topic": "大幅高"
+  },
+  {
+   "symbol": "CRWD",
+   "title": "Cybersecurity leads 2027 M&A consolidation as tech deal volume hits $1.09T",
+   "summary": "Investing.com -- Technology, and cybersecurity in particular, has the strongest case for leading consolidation in 2027. Energy and REITs follow.",
+   "publisher": "Investing.com",
+   "published_at": "2026-12-22T21:07:12+00:00",
+   "url": "https://finance.yahoo.com/technology/articles/cybersecurity-leads-2027-m-consolidation-210712529.html",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "GM",
+   "title": "Sector Update: Consumer Stocks Rise Late Afternoon",
+   "summary": "Consumer stocks were higher late Tuesday afternoon, with the State Street Consumer Staples Select Se",
+   "publisher": "MT Newswires",
+   "published_at": "2026-12-22T20:53:47+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-rise-afternoon-205347248.html",
+   "scope": "stock",
+   "topic": "大幅高"
+  },
+  {
+   "symbol": "MRNA",
+   "title": "Sector Update: Healthcare Stocks Advance Late Afternoon",
+   "summary": "Healthcare stocks were higher late Tuesday afternoon, with the NYSE Healthcare Index rising 0.5% and",
+   "publisher": "MT Newswires",
+   "published_at": "2026-12-22T20:53:21+00:00",
+   "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-advance-afternoon-205321190.html",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "CRWD",
+   "title": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks",
+   "summary": "Investing.com -- CrowdStrike agreed to buy Zscaler in an all-stock deal valued at $43.9B. Each Zscaler share converts into 1.135 CrowdStrike shares, and closing is expected in the second half of 2027. It is the largest cybersecurity deal on record. Read more (Nov 23, 2026)",
+   "publisher": "Investing.com",
+   "published_at": "2026-12-22T20:51:03+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-43-9b-stock-acquisition-205103974.html",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "VLO",
+   "title": "Valero Stock Just Topped a $100 Billion Market Cap in Its Best Year Since 2005. Time to Take Profits?",
+   "summary": "Valero's record profits and a $100 billion valuation look like a victory lap, but a shrinking refining spread and sliding analyst forecasts tell a different story. The stock's cheap multiple may be hiding a bigger problem.",
+   "publisher": "24/7 Wall St.",
+   "published_at": "2026-12-22T20:32:24+00:00",
+   "url": "https://247wallst.com/investing/2026/12/22/valero-stock-just-topped-a-100-billion-market-cap-in-its-best-year-since-2005-time-to-take-profits/",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "CRWD",
+   "title": "What You Really Own In The HACK Cybersecurity ETF",
+   "summary": "The Amplify Cybersecurity ETF (HACK), a fund of companies that protect business computers from hackers, closed at a record on Monday. It rose about 12% in five trading days, while an S&P 500 fund, which holds the 500 largest US companies, gained about 5%. For people who own a lot of HACK, that is good news with a catch. The run has made the fund a bigger part of their savings than many of them chose.",
+   "publisher": "Trefis",
+   "published_at": "2026-12-22T20:27:08+00:00",
+   "url": "https://www.trefis.com/stock/hack/articles/637680/what-you-really-own-in-the-hack-cybersecurity-etf/2026-12-22",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "PLTR",
+   "title": "Michael Burry Dumps Nvidia and Bets Against Palantir Again",
+   "summary": "Michael Burry Reopens His $208 Palantir Short as His AI Stock Skepticism Deepens",
+   "publisher": "GuruFocus.com",
+   "published_at": "2026-12-22T20:20:01+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-dumps-nvidia-bets-202001434.html",
+   "scope": "stock",
+   "topic": "52週高値圏"
+  },
+  {
+   "symbol": "PLTR",
+   "title": "Michael Burry Makes $208 Bet Against Palantir Stock",
+   "summary": "A powerful AI stock rebound faces a fresh test.",
+   "publisher": "GuruFocus.com",
+   "published_at": "2026-12-22T20:18:56+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-makes-208-bet-201856760.html",
+   "scope": "stock",
+   "topic": "52週高値圏"
+  },
+  {
+   "symbol": "PLTR",
+   "title": "Top Analyst Reports for JPMorgan Chase, Palantir & Caterpillar",
+   "summary": "JPMorgan Chase, Palantir and Caterpillar benefit from diversified operations, rising AI adoption and strong infrastructure demand despite economic headwinds.",
+   "publisher": "Zacks",
+   "published_at": "2026-12-22T20:17:00+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/top-analyst-reports-jpmorgan-chase-201700903.html",
+   "scope": "stock",
+   "topic": "52週高値圏"
+  },
+  {
+   "symbol": "TGT",
+   "title": "Costco shares big expansion plans as competition heats up",
+   "summary": "The warehouse club giant has no intention of slowing down.",
+   "publisher": "TheStreet",
+   "published_at": "2026-12-22T20:13:00+00:00",
+   "url": "https://www.thestreet.com/retail/costco-shares-big-expansion-plans-as-competition-heats-up",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "CRWD",
+   "title": "Should Fortinet Stock's New High Stop You From Buying?",
+   "summary": "The old rule says buy low and never buy at the top. By that rule, now looks like a poor time to buy Fortinet, which closed at a 52-week high on Monday, December 21. The more useful thing to know is what happened to people who bought at its earlier highs. Does the rule hold for this stock.",
+   "publisher": "Trefis",
+   "published_at": "2026-12-22T20:10:03+00:00",
+   "url": "https://www.trefis.com/stock/ftnt/articles/637584/should-fortinet-stock-s-new-high-stop-you-from-buying/2026-12-22",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "KLAC",
+   "title": "KLA Stock Is 51% Below Its June 30 Close. Time to Buy Before Trump Decides on the Chip Bill?",
+   "summary": "Congress just passed a chip export bill without a single dissenting vote, and KLA's stock is already far below its peak. Cheaper rivals fell even harder, so one overlooked line in KLA's China business may decide who wins.",
+   "publisher": "24/7 Wall St.",
+   "published_at": "2026-12-22T20:02:21+00:00",
+   "url": "https://247wallst.com/investing/2026/12/22/kla-stock-is-51-below-its-june-30-close-time-to-buy-before-trump-decides-on-the-chip-bill/",
    "scope": "stock",
    "topic": "大幅安"
   },
   {
-   "symbol": "HPE",
-   "title": "How Far Could HPE Stock Fall In A Year?",
-   "summary": "Hewlett Packard Enterprise sells the servers, storage and network gear that companies use to run AI. On November 23, it told investors it expects memory and other key parts to stay scarce until at least the second half of 2028. When parts are short, how fast HPE can ship the orders it already holds, and what it pays to build them, both get harder to predict, and so does the stock. If you own the shares, how far could they move on you over the coming year.",
+   "symbol": "ANET",
+   "title": "Are You Overpaying For Ondas Stock Versus Its Rivals?",
+   "summary": "Ondas sells drones, counter-drone systems and ground robots, mostly to armed forces. Among four communications-equipment companies, it grew its sales the fastest over its latest four reported quarters, but it lost the most on each dollar of those sales and its stock did the worst over the past year. So what are you actually paying for at today's price.",
    "publisher": "Trefis",
-   "published_at": "2026-12-21T11:00:18+00:00",
-   "url": "https://www.trefis.com/stock/hpe/articles/637089/how-far-could-hpe-stock-fall-in-a-year/2026-12-21",
+   "published_at": "2026-12-22T19:38:25+00:00",
+   "url": "https://www.trefis.com/stock/onds/articles/637478/are-you-overpaying-for-ondas-stock-versus-its-rivals/2026-12-22",
+   "scope": "stock",
+   "topic": "52週高値圏"
+  },
+  {
+   "symbol": "BBY",
+   "title": "Costco Cuts Prices After Receiving $305 Million in Tariff Refunds",
+   "summary": "The retailer is passing tariff savings on to shoppers.",
+   "publisher": "GuruFocus.com",
+   "published_at": "2026-12-22T19:15:27+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/costco-cuts-prices-receiving-305-191527984.html",
+   "scope": "stock",
+   "topic": "大幅安"
+  },
+  {
+   "symbol": "PANW",
+   "title": "Post-Quantum Cryptography Gains Urgency: 3 Stocks Poised to Benefit",
+   "summary": "Quantum threats are accelerating the shift to safer encryption. Explore three stocks positioned to benefit from rising post-quantum cybersecurity demand.",
+   "publisher": "Zacks",
+   "published_at": "2026-12-22T19:00:00+00:00",
+   "url": "https://finance.yahoo.com/technology/ai/articles/post-quantum-cryptography-gains-urgency-190000270.html",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "MRNA",
+   "title": "Sector Update: Healthcare Stocks Higher Tuesday Afternoon",
+   "summary": "Healthcare stocks advanced Tuesday afternoon with the NYSE Healthcare Index rising 0.7% and the Stat",
+   "publisher": "MT Newswires",
+   "published_at": "2026-12-22T18:58:25+00:00",
+   "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-higher-tuesday-185825106.html",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "MPC",
+   "title": "Can Advance Auto Parts’ (AAP) Restructuring Strategy Turn the Business Around?",
+   "summary": "TCW Funds, an investment management company, released its third-quarter 2026 investor letter for “TCW Relative Value Mid Cap Fund”. The letter can be downloaded here. U.S. equities advanced modestly during the quarter, supported by strong corporate earnings and resilient economic activity, despite rising energy prices and persistent inflation. The Federal Reserve raised interest rates by […]",
+   "publisher": "Insider Monkey",
+   "published_at": "2026-12-22T18:30:14+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/advance-auto-parts-aap-restructuring-183014878.html",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "MPC",
+   "title": "Jabil (JBL) Retracts as Market Scrutinizes Valuation After Strong Advance",
+   "summary": "TCW Funds, an investment management company, released its third-quarter 2026 investor letter for “TCW Relative Value Mid Cap Fund”. The letter can be downloaded here. U.S. equities advanced modestly during the quarter, supported by strong corporate earnings and resilient economic activity, despite rising energy prices and persistent inflation. The Federal Reserve raised interest rates by […]",
+   "publisher": "Insider Monkey",
+   "published_at": "2026-12-22T18:23:30+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jabil-jbl-retracts-market-scrutinizes-182330170.html",
    "scope": "stock",
    "topic": "買い候補"
   },
   {
    "symbol": "F",
-   "title": "Ford recalls over 340,000 US Mustangs over faulty passenger airbags",
-   "summary": "Ford explained that the instrument panel airbag door might not separate along its intended tear seam when the passenger airbag is triggered.",
-   "publisher": "Just Auto",
-   "published_at": "2026-12-21T10:43:56+00:00",
-   "url": "https://www.just-auto.com/news/ford-recalls-over-340000-us-mustangs/",
+   "title": "Ford (F) Recalls 340,000 Mustangs As Exhaust Leak Lawsuit Adds Pressure",
+   "summary": "Ford Motor (NYSE:F) recalled more than 340,000 Mustang vehicles over faulty airbags that may not deploy as intended. A separate class action lawsuit accuses Ford of concealing an exhaust leak defect affecting Escape and Bronco Sport models for years. Plaintiffs in the new case allege prolonged exposure to exhaust fumes inside affected vehicles created serious health and safety risks. The Mustang airbag recall and exhaust leak lawsuit matter, but investors also need a wider view of Ford's...",
+   "publisher": "Simply Wall St.",
+   "published_at": "2026-12-22T18:12:27+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ford-f-recalls-340-000-181227270.html",
+   "scope": "stock",
+   "topic": "大幅高"
+  },
+  {
+   "symbol": "ANET",
+   "title": "Learn Why The Bull Case For Arista Networks Stock Could Change Following AI Networking Demand",
+   "summary": "Arista Networks was removed from the Russell Top 50 Index on 11 December 2026 while continuing to report strong AI focused networking demand, new Etherlink R4 offerings and an expanded rack scale Ethernet portfolio for AI fabrics. The company is managing chip and component cost pressure while keeping operating margins high, refilling a large deferred revenue base and securing long term purchase commitments tied to cloud and AI data center buildouts. We will now look at how Arista Networks'...",
+   "publisher": "Simply Wall St.",
+   "published_at": "2026-12-22T18:11:51+00:00",
+   "url": "https://finance.yahoo.com/technology/ai/articles/learn-why-bull-case-arista-181151860.html",
+   "scope": "stock",
+   "topic": "52週高値圏"
+  },
+  {
+   "symbol": "MRNA",
+   "title": "The Best Stock in the S&P 500 This Year Is Up 733%, and It Isn’t an AI Stock",
+   "summary": "While AI hardware names grabbed the headlines, a money-losing vaccine maker quietly outran them all on the strength of one cancer trial. Wall Street analysts still refuse to believe it, and the numbers show why.",
+   "publisher": "24/7 Wall St.",
+   "published_at": "2026-12-22T18:02:55+00:00",
+   "url": "https://247wallst.com/investing/2026/12/22/the-best-stock-in-the-sp-500-this-year-is-up-733-and-it-isnt-an-ai-stock/",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "GM",
+   "title": "Is GM Stock Riskier Than Its Price Suggests?",
+   "summary": "The biggest risk to General Motors stock sits in its costs rather than its sales, because management has warned that rising prices for the metals and parts in its vehicles are getting harder to absorb. That matters now because the shares closed on Monday about 1% below their highest close of the past year, so the price appears to assume profits keep improving. So how big is that cost, and where is it coming from.",
+   "publisher": "Trefis",
+   "published_at": "2026-12-22T17:40:06+00:00",
+   "url": "https://www.trefis.com/stock/gm/articles/637514/is-gm-stock-riskier-than-its-price-suggests/2026-12-22",
+   "scope": "stock",
+   "topic": "大幅高"
+  },
+  {
+   "symbol": "GM",
+   "title": "Can Ford Stock Rise 30% From Here?",
+   "summary": "Ford Motor closed at $12.50 on Monday, December 21. Its May 29 high of $17.44 is about 40% above that, so even a 30% jump would leave the shares short of it. Ford has made moves that size often: in seven of the last ten calendar years, its share price rose 30% or more from one close to a later close in the same year.",
+   "publisher": "Trefis",
+   "published_at": "2026-12-22T17:29:57+00:00",
+   "url": "https://www.trefis.com/stock/f/articles/637546/can-ford-stock-rise-30-from-here/2026-12-22",
+   "scope": "stock",
+   "topic": "大幅高"
+  },
+  {
+   "symbol": "HPE",
+   "title": "The AI Boom Could Put Cisco Back in the Spotlight",
+   "summary": "Cisco has surged more than 70% this year, yet one rival still commands a far richer multiple and another sits at a steep discount. Where the networking giant lands between them, and what could break the rally, decides whether the run has legs.",
+   "publisher": "24/7 Wall St.",
+   "published_at": "2026-12-22T17:03:52+00:00",
+   "url": "https://247wallst.com/investing/2026/12/22/the-ai-boom-could-put-cisco-back-in-the-spotlight/",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "HAS",
+   "title": "Hasbro Was the S&P 500’s Worst Stock Monday, Days Before Christmas",
+   "summary": "Hasbro offered no explanation for its slide, but one analyst note from the previous Friday points to a single product quietly driving most of the company's profit. Is that engine finally losing steam?",
+   "publisher": "24/7 Wall St.",
+   "published_at": "2026-12-22T16:57:43+00:00",
+   "url": "https://247wallst.com/investing/2026/12/22/hasbro-was-the-sp-500s-worst-stock-monday-days-before-christmas/",
+   "scope": "stock",
+   "topic": "大幅安"
+  },
+  {
+   "symbol": "LEN",
+   "title": "Lennar Profit Outlook Cut on Weaker 2027 Prices, Deliveries, Morgan Stanley Says",
+   "summary": "Lennar (LEN, LEN.B) will have fewer projected home deliveries and lower average selling prices in fi",
+   "publisher": "MT Newswires",
+   "published_at": "2026-12-22T16:35:14+00:00",
+   "url": "https://finance.yahoo.com/real-estate/articles/lennar-profit-outlook-cut-weaker-163514958.html",
+   "scope": "stock",
+   "topic": "52週安値圏"
+  },
+  {
+   "symbol": "PANW",
+   "title": "Palo Alto Networks (PANW) Integrated Prisma AIRS Into A Major AI Services Platform",
+   "summary": "Palo Alto Networks (NasdaqGS:PANW) and Cognizant have expanded their alliance to integrate Prisma AIRS into Cognizant's Secure AI Services portfolio. The upgraded relationship aims to provide clients with end to end security for enterprise AI models, data pipelines, and supporting infrastructure. Prisma AIRS now supports discovery, risk assessment, runtime protection, and governance for AI systems deployed through Cognizant's managed services. The deeper Prisma AIRS integration with...",
+   "publisher": "Simply Wall St.",
+   "published_at": "2026-12-22T16:09:59+00:00",
+   "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-panw-integrated-160959166.html",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "LEN",
+   "title": "Lennar Faces Weaker Demand, Margin Pressure, Morgan Stanley Says",
+   "summary": "Lennar (LEN) faces continued earnings pressure from weaker demand and deteriorating home sales margi",
+   "publisher": "MT Newswires",
+   "published_at": "2026-12-22T16:01:25+00:00",
+   "url": "https://finance.yahoo.com/real-estate/articles/lennar-faces-weaker-demand-margin-160125448.html",
+   "scope": "stock",
+   "topic": "52週安値圏"
+  },
+  {
+   "symbol": "LEN",
+   "title": "Lennar Stock Dives 29% in Past 6 Months: Should Investors Steer Clear?",
+   "summary": "LEN's falling shares reflect affordability and margin pressures, while its scale and asset-light land model support operating efficiency.",
+   "publisher": "Zacks",
+   "published_at": "2026-12-22T15:58:00+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/lennar-stock-dives-29-past-155800307.html",
+   "scope": "stock",
+   "topic": "52週安値圏"
+  },
+  {
+   "symbol": "CSGP",
+   "title": "A 118-Year-Old Carmaker Beat the Hottest AI IPO on Their First Day in the Nasdaq-100",
+   "summary": "Two newcomers joined the Nasdaq-100 on the same morning, and only one of them pleased the crowd. The winner has a fraction of its rival's valuation, five times the sales, and a tariff deadline that could still undo the rally.",
+   "publisher": "24/7 Wall St.",
+   "published_at": "2026-12-22T15:57:53+00:00",
+   "url": "https://247wallst.com/investing/2026/12/22/a-118-year-old-carmaker-beat-the-hottest-ai-ipo-on-their-first-day-in-the-nasdaq-100/",
    "scope": "stock",
    "topic": "大幅高"
   }
  ],
  "world_news": [
   {
-   "symbol": "^GSPC",
-   "title": "History Says This Simple Investing Strategy Is the Best Way to Survive a Bear Market or Recession",
-   "summary": "Nobody can call the bottom, but you don't have to. A simple routine set up before the next market decline has a long record of working.",
-   "publisher": "Motley Fool",
-   "published_at": "2026-12-22T02:20:02+00:00",
-   "url": "https://www.fool.com/investing/2026/12/21/history-says-this-simple-investing-strategy-best-way-survive-bear-market-recession/",
-   "topic": "米国株全体",
-   "scope": "macro"
-  },
-  {
-   "symbol": "^GSPC",
-   "title": "Buffett Named Vanguard for His 90/10 Plan. 2 iShares ETFs Do It for $180 a Year on $500,000",
-   "summary": "Buffett's famous one-sentence portfolio came with a brand name attached, but the two funds that copy it here carry a quirk he never mentioned. One sleeve is shorter than he described, and the other rides almost entirely on stocks.",
-   "publisher": "24/7 Wall St.",
-   "published_at": "2026-12-22T02:03:57+00:00",
-   "url": "https://247wallst.com/investing/etf/2026/12/21/buffett-named-vanguard-for-his-90-10-plan-2-ishares-etfs-do-it-for-180-a-year-on-500000/",
-   "topic": "米国株全体",
-   "scope": "macro"
-  },
-  {
    "symbol": "SPY",
-   "title": "S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally — NVDA, ANT, DKNG, AMZN, UBER In Focus",
-   "summary": "U.S. Senators approved and sent a bipartisan package of artificial intelligence export restrictions to President Donald Trump on Monday.",
+   "title": "S&P 500, Nasdaq Drop On Chip Export Jitters, While Futures Gain Ahead Of PCE Data — NVDA, SPCX, BAC, INFQ, COHR In Focus",
+   "summary": "S&P downgraded Nvidia’s credit rating to AA-, and cautioned that additional rating cuts may follow over the next two years.",
    "publisher": "Stocktwits",
-   "published_at": "2026-12-22T00:17:46+00:00",
-   "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-jumps-for-fourth-session-amid-a-resurgence-in-ai-rally-nvda-ant-dkng-amzn-uber-in-focus/cNdWDooRaEV",
+   "published_at": "2026-12-23T00:30:20+00:00",
+   "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-on-chip-export-jitters-while-futures-gain-ahead-of-pce-data-nvda-spcx-bac-infq-cohr-in-focus/cNdKPEBRaIi",
    "topic": "米国株全体",
    "scope": "macro"
   },
   {
    "symbol": "GLD",
-   "title": "A 44-Year-Old Bought $10,000 of Gold the Day It Became as Easy to Buy as a Stock in 2004. Now 66, She Has About $76,400 and Saw It Rise in 2008 as Stocks Sank",
-   "summary": "A 44-year-old who put $10,000 into the first U.S. gold ETF on its first day in 2004 has about $76,400 at 66, and her gold rose in 2008 as stocks sank.",
+   "title": "She Bought $100,000 of Agnico Eagle Gold Stock in 2016 at Age 60. Now 70, the Shares Are Worth About $620,900 and Her Dividend Checks Are Five Times Bigger",
+   "summary": "At 60, she put $100,000 into gold miner Agnico Eagle on Jan. 4, 2016, and took every dividend as cash. As of the Dec. 18 close her shares were worth about $620,900, and her yearly dividends had grown from about $1,336 to about $6,682.",
    "publisher": "24/7 Wall St.",
-   "published_at": "2026-12-21T23:52:00+00:00",
-   "url": "https://247wallst.com/personal-finance/2026/12/21/a-44-year-old-bought-10000-of-gold-the-day-it-became-as-easy-to-buy-as-a-stock-in-2004-now-66-she-has-about-76400-and-saw-it-rise-in-2008-as-stocks-sank/",
+   "published_at": "2026-12-22T23:47:00+00:00",
+   "url": "https://247wallst.com/personal-finance/2026/12/22/she-bought-100000-of-agnico-eagle-gold-stock-in-2016-at-age-60-now-70-the-shares-are-worth-about-620900-and-her-dividend-checks-are-five-times-bigger/",
    "topic": "金・実物資産",
    "scope": "macro"
   },
   {
-   "symbol": "SPY",
-   "title": "Morgan Stanley’s Wilson Is ‘Very’ Bullish On S&P 500, Thinks Bull Market ‘Has Resumed In Earnest’",
-   "summary": "Morgan Stanley’s Mike Wilson argues that a sharp rebound from recent lows signals the end of a months-long pullback and sets up an 8,700 S&P 500 target for 2027.",
-   "publisher": "Stocktwits",
-   "published_at": "2026-12-21T22:17:20+00:00",
-   "url": "https://stocktwits.com/news-articles/markets/equity/morgan-stanley-s-wilson-is-very-bullish-on-s-and-p-500-thinks-bull-market-has-resumed-in-earnest/cNdQVrVRaEj",
+   "symbol": "^GSPC",
+   "title": "Consumer confidence has biggest monthly drop since April 2020",
+   "summary": "Yahoo Finance Senior Reporter Brooke DiPalma and Julie Hyman discuss consumer confidence dropping about 10 points to 92.2 in December,  the biggest monthly fall since April 2020, despite Americans' spending habits.",
+   "publisher": "Yahoo Finance Video",
+   "published_at": "2026-12-22T21:40:53+00:00",
+   "url": "https://finance.yahoo.com/video/consumer-confidence-has-biggest-monthly-drop-since-april-2020-214103545.html",
    "topic": "米国株全体",
    "scope": "macro"
   },
   {
-   "symbol": "SPY",
-   "title": "He’s Gen X and Has Survived Three Market Crashes, So at 58 He Keeps His $800,000 401(k) in Cash. Playing It Safe Costs Him About $308,000 Before He Even Retires",
-   "summary": "Three crashes taught him to flee the stock market, and moving to cash felt painless because his statement showed no fee, no tax, and no loss. The real bill arrives quietly, and it has nothing to do with red days.",
-   "publisher": "24/7 Wall St.",
-   "published_at": "2026-12-21T22:01:40+00:00",
-   "url": "https://247wallst.com/personal-finance/2026/12/21/hes-gen-x-and-has-survived-three-market-crashes-so-at-58-he-keeps-his-800000-401k-in-cash-playing-it-safe-costs-him-about-308000-before-he-even-retires/",
-   "topic": "米国株全体",
-   "scope": "macro"
-  },
-  {
-   "symbol": "XLE",
-   "title": "Which sector faces the clearest downside risk among US sectors in 2027?",
-   "summary": "Investing.com -- When evaluating which sector presents the greatest downside risk in 2027, no sector is a clean call. The evidence points to Energy as the most exposed to a drawdown. Technology is the one with the widest range of outcomes. Everything below is a data-based read, not a forecast.",
-   "publisher": "Investing.com",
-   "published_at": "2026-12-21T21:27:49+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/sector-faces-clearest-downside-risk-212749197.html",
-   "topic": "エネルギー",
-   "scope": "macro"
-  },
-  {
-   "symbol": "XLE",
-   "title": "Sector Update: Energy Stocks Gain Monday",
-   "summary": "Energy stocks rose Monday with the NYSE Energy Sector Index advancing 1.6% and the State Street Ener",
+   "symbol": "XLF",
+   "title": "Sector Update: Financial Stocks Higher Late Afternoon",
+   "summary": "Financial stocks advanced in late Tuesday afternoon trading, with the NYSE Financial Index up 0.4% a",
    "publisher": "MT Newswires",
-   "published_at": "2026-12-21T21:03:35+00:00",
-   "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-gain-monday-210335088.html",
+   "published_at": "2026-12-22T21:01:46+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-higher-afternoon-210146378.html",
+   "topic": "金融",
+   "scope": "macro"
+  },
+  {
+   "symbol": "XLE",
+   "title": "Sector Update: Energy Stocks Gain Late Afternoon",
+   "summary": "Energy stocks rose late Tuesday afternoon with the NYSE Energy Sector Index and the State Street Ene",
+   "publisher": "MT Newswires",
+   "published_at": "2026-12-22T21:00:06+00:00",
+   "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-gain-afternoon-210006614.html",
    "topic": "エネルギー",
+   "scope": "macro"
+  },
+  {
+   "symbol": "XLK",
+   "title": "Sector Update: Tech Stocks Fall Late Afternoon",
+   "summary": "Tech stocks fell late Tuesday afternoon, with the State Street Technology Select Sector SPDR ETF (XL",
+   "publisher": "MT Newswires",
+   "published_at": "2026-12-22T20:53:28+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-afternoon-205328951.html",
+   "topic": "テクノロジー",
+   "scope": "macro"
+  },
+  {
+   "symbol": "SPY",
+   "title": "Is $2 Million Enough To Retire At 65?",
+   "summary": "You have worked and saved for decades, and the day you stop is now in sight. Your savings come to about $2 million, and you would like to stop at 65. The decision in front of you is whether that money can pay for the life you want for as long as you live. It depends mostly on how much you take out each year and on how the market does in your first years.",
+   "publisher": "Trefis",
+   "published_at": "2026-12-22T20:50:04+00:00",
+   "url": "https://www.trefis.com/stock/spy/articles/637751/is-2-million-enough-to-retire-at-65/2026-12-22",
+   "topic": "米国株全体",
+   "scope": "macro"
+  },
+  {
+   "symbol": "SPY",
+   "title": "Is 65 Too Late For A Roth Conversion?",
+   "summary": "You've stopped working, or will soon, and most of your savings sit in a traditional IRA or workplace plan that has never been taxed. All of it will be taxed when it comes out, by you or by your children. Moving some into a Roth lets you pay part of that tax on your own terms, and whether that still pays at 65 depends on your income in the years ahead.",
+   "publisher": "Trefis",
+   "published_at": "2026-12-22T20:40:04+00:00",
+   "url": "https://www.trefis.com/stock/spy/articles/637732/is-65-too-late-for-a-roth-conversion/2026-12-22",
+   "topic": "米国株全体",
+   "scope": "macro"
+  },
+  {
+   "symbol": "QQQ",
+   "title": "Three 401(k) Rollover Choices That Are Hard To Undo",
+   "summary": "If you have left your job or plan to soon, the largest pile of money you own may sit in your old employer's retirement plan. Moving it into an IRA, an individual retirement account you control, is mostly paperwork. But three choices are hard to undo, and one of them can hold back a fifth of the money before it reaches you. Which one matters most depends on your age and what you hold.",
+   "publisher": "Trefis",
+   "published_at": "2026-12-22T20:40:04+00:00",
+   "url": "https://www.trefis.com/stock/qqq/articles/637754/moving-your-401-k-three-choices-that-are-hard-to-undo/2026-12-22",
+   "topic": "ハイテク",
+   "scope": "macro"
+  },
+  {
+   "symbol": "XLK",
+   "title": "Oppenheimer Warns Chip Stock Selling May Not Be Over",
+   "summary": "Oppenheimer Flags New Order for US and China Tech Ties",
+   "publisher": "GuruFocus.com",
+   "published_at": "2026-12-22T20:18:53+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/oppenheimer-warns-chip-stock-selling-201853331.html",
+   "topic": "テクノロジー",
+   "scope": "macro"
+  },
+  {
+   "symbol": "XLF",
+   "title": "Sector Update: Financial Stocks Rise Tuesday Afternoon",
+   "summary": "Financial stocks advanced in Tuesday afternoon trading, with the NYSE Financial Index and the State",
+   "publisher": "MT Newswires",
+   "published_at": "2026-12-22T19:01:39+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-rise-tuesday-190139766.html",
+   "topic": "金融",
+   "scope": "macro"
+  },
+  {
+   "symbol": "QQQ",
+   "title": "Move Over, QQQ: Why Nasdaq-100 Investors Are Pouring More Money Into QQQM in 2026",
+   "summary": "Quick Read Investors are increasingly choosing Invesco’s QQQM over its larger sibling QQQ, with QQQM attracting $35.6 billion in inflows in 2026 compared with more than $26 billion for QQQ. The appeal is largely lower fees: QQQM charges a 0.15%...",
+   "publisher": "Benzinga",
+   "published_at": "2026-12-22T19:00:06+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/move-over-qqq-why-nasdaq-190006139.html",
+   "topic": "ハイテク",
+   "scope": "macro"
+  },
+  {
+   "symbol": "XLE",
+   "title": "Sector Update: Energy Stocks Rise Tuesday Afternoon",
+   "summary": "Energy stocks were higher Tuesday afternoon, with the NYSE Energy Sector Index and the State Street",
+   "publisher": "MT Newswires",
+   "published_at": "2026-12-22T18:46:15+00:00",
+   "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-tuesday-184615472.html",
+   "topic": "エネルギー",
+   "scope": "macro"
+  },
+  {
+   "symbol": "XLK",
+   "title": "Sector Update: Tech Stocks Fall Tuesday Afternoon",
+   "summary": "Tech stocks were lower Tuesday afternoon, with the State Street Technology Select Sector SPDR ETF (X",
+   "publisher": "MT Newswires",
+   "published_at": "2026-12-22T18:39:00+00:00",
+   "url": "https://finance.yahoo.com/technology/ai/articles/sector-tech-stocks-fall-tuesday-183900711.html",
+   "topic": "テクノロジー",
+   "scope": "macro"
+  },
+  {
+   "symbol": "XLE",
+   "title": "Exchange-Traded Funds Lower as US Equities Drop After Midday",
+   "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV fell. Actively traded Inv",
+   "publisher": "MT Newswires",
+   "published_at": "2026-12-22T18:10:21+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-lower-us-181021631.html",
+   "topic": "エネルギー",
+   "scope": "macro"
+  },
+  {
+   "symbol": "^GSPC",
+   "title": "Citi is bullish on the S&P 500 for 2027. The damage beneath the surface says be careful.",
+   "summary": "Making money in the market will be tougher in 2027.",
+   "publisher": "Yahoo Finance",
+   "published_at": "2026-12-22T16:44:03+00:00",
+   "url": "https://finance.yahoo.com/markets/article/citi-is-bullish-on-the-sp-500-for-2027-the-damage-beneath-the-surface-says-be-careful-164403214.html",
+   "topic": "米国株全体",
+   "scope": "macro"
+  },
+  {
+   "symbol": "^GSPC",
+   "title": "Consumer confidence plunges in largest monthly drop since 2020",
+   "summary": "Consumer confidence plunged from the previous month as Americans' near-term outlook for income, business, and labor market conditions soured.",
+   "publisher": "Yahoo Finance",
+   "published_at": "2026-12-22T16:22:17+00:00",
+   "url": "https://finance.yahoo.com/economy/article/consumer-confidence-plunges-in-largest-monthly-drop-since-2020-162217743.html",
+   "topic": "米国株全体",
+   "scope": "macro"
+  },
+  {
+   "symbol": "GLD",
+   "title": "Gold ETF or Gold IRA? A $100,000 Side-by-Side for a 63-Year-Old",
+   "summary": "Same $100,000, same gold, same price risk, yet two IRA routes lead to very different bills, withdrawal headaches, and a few rules that can turn a purchase into a taxable event. Which one fits a 63-year-old saver?",
+   "publisher": "24/7 Wall St.",
+   "published_at": "2026-12-22T15:00:50+00:00",
+   "url": "https://247wallst.com/personal-finance/2026/12/22/gold-etf-or-gold-ira-a-100000-side-by-side-for-a-63-year-old/",
+   "topic": "金・実物資産",
+   "scope": "macro"
+  },
+  {
+   "symbol": "USO",
+   "title": "Sector Update: Energy Stocks Rise Early Tuesday",
+   "summary": "Energy stocks were rising in early trading Tuesday, with the State Street Energy Select Sector SPDR",
+   "publisher": "MT Newswires",
+   "published_at": "2026-12-22T14:33:41+00:00",
+   "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-early-143341445.html",
+   "topic": "原油・エネルギー",
+   "scope": "macro"
+  },
+  {
+   "symbol": "GLD",
+   "title": "Gold Prices Today: What Investors Need to Know About Gold’s Latest Move",
+   "summary": "Gold has shed a third of its value this year, and one number has tracked the damage better than any headline. With a key inflation report landing before Christmas, thin holiday trading could turn a surprise into a bigger swing.",
+   "publisher": "24/7 Wall St.",
+   "published_at": "2026-12-22T14:30:57+00:00",
+   "url": "https://247wallst.com/investing/2026/12/22/gold-prices-today-what-investors-need-to-know-about-golds-latest-move-4/",
+   "topic": "金・実物資産",
+   "scope": "macro"
+  },
+  {
+   "symbol": "USO",
+   "title": "Carnival Rose 6.5% On Bookings; Fuel Is The Risk",
+   "summary": "Carnival paid $668 million for fuel in September to November, up from $425 million, and its adjusted profit fell from $454 million to $320 million, even as bookings hit records and the stock rose 6.5% to $31.25 on Friday. Its 2027 outlook of about $2.50 a share assumes fuel 16% cheaper than last quarter's. After each of its last three December report-day jumps, the stock was lower three months later.",
+   "publisher": "Trefis",
+   "published_at": "2026-12-22T12:10:32+00:00",
+   "url": "https://www.trefis.com/stock/ccl/articles/636826/carnival-paid-57-more-for-fuel-and-its-stock-still-jumped-7-its-last-3-december-jumps-all/2026-12-21",
+   "topic": "原油・エネルギー",
+   "scope": "macro"
+  },
+  {
+   "symbol": "USO",
+   "title": "4 Big ETF Takeaways as 2026 Comes to a Close",
+   "summary": "<p>A fund called DOOM really sets the mood for 2026 markets, but it isn't all gloom on this last episode of the year for <em>ETF Zoo</em>. From bitcoin down by half and diamond hand investors to the ongoing, outsized growth of active ETF strategies this year, this is an episode you don't want to miss. </p>",
+   "publisher": "etf.com",
+   "published_at": "2026-12-22T01:27:45+00:00",
+   "url": "http://www.etf.com/sections/podcasts/4-big-etf-takeaways-2026-comes-close?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss",
+   "topic": "原油・エネルギー",
    "scope": "macro"
   },
   {
@@ -2435,156 +2577,6 @@
    "publisher": "FRB発表",
    "published_at": "2026-12-21T21:00:00+00:00",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
-  },
-  {
-   "symbol": "XLF",
-   "title": "Sector Update: Financial Stocks Higher Late Afternoon",
-   "summary": "Financial stocks advanced in late Monday afternoon trading, with the NYSE Financial Index adding 0.5",
-   "publisher": "MT Newswires",
-   "published_at": "2026-12-21T20:55:17+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-higher-afternoon-205517221.html",
-   "topic": "金融",
-   "scope": "macro"
-  },
-  {
-   "symbol": "XLK",
-   "title": "Sector Update: Tech Stocks Decline Late Afternoon",
-   "summary": "Tech stocks were lower late Monday afternoon, with the State Street Technology Select Sector SPDR ET",
-   "publisher": "MT Newswires",
-   "published_at": "2026-12-21T20:50:02+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-decline-afternoon-205002280.html",
-   "topic": "テクノロジー",
-   "scope": "macro"
-  },
-  {
-   "symbol": "QQQ",
-   "title": "Anthropic, Inflation And Santa: 3 Things To Watch",
-   "summary": "Last week the S&P 500 rose 5.9% in three days, its best three days since April 2025, yet the S&P 500 fund is only back where it stood on Nov 18. Three things this week show whether that jump holds: Anthropic's first days in the Nasdaq-100 after a 12.8% index-day jump to $155.07, Wednesday's November reading of the Fed's preferred inflation gauge after core prices rose 3.3% in the year to October, and a Santa window that missed in 2023, 2024 and 2025.",
-   "publisher": "Trefis",
-   "published_at": "2026-12-21T20:30:04+00:00",
-   "url": "https://www.trefis.com/stock/ant/articles/636985/3-things-to-watch-this-week-anthropic-s-155-inflation-s-0-3-and-santa-s-3-year-miss/2026-12-21",
-   "topic": "ハイテク",
-   "scope": "macro"
-  },
-  {
-   "symbol": "XLE",
-   "title": "After XLE's Best Years, 8 Of 14 Lost Money",
-   "summary": "The big energy fund XLE returned 40% in the year to Dec 18, dividends included, yet closed Friday 14.2% below its Oct 30 high as US crude fell 27.7%. After its past years of 30% or more, the next three years lost money 8 times in 14, but the cases closest to today, a big year followed by a deep fall, were higher a year later 7 times in 8.",
-   "publisher": "Trefis",
-   "published_at": "2026-12-21T19:40:04+00:00",
-   "url": "https://www.trefis.com/stock/xle/articles/636998/xle-rose-40-in-a-year-after-14-such-years-8-lost-money-over-the-next-3/2026-12-21",
-   "topic": "エネルギー",
-   "scope": "macro"
-  },
-  {
-   "symbol": "GLD",
-   "title": "XLB: No Five-Year Win Over The Market Since 2009",
-   "summary": "$10,000 put in the materials fund XLB ten years ago is $23,500 today, against $37,700 in an S&P 500 fund. XLB beat the S&P 500 in 60 of 203 one-year holds since 2009 and 15 of 179 three-year holds, but in none of the five-year holds that started after December 2008. Good single years for materials are common; a winning five years has not come since then.",
-   "publisher": "Trefis",
-   "published_at": "2026-12-21T19:30:11+00:00",
-   "url": "https://www.trefis.com/stock/xlb/articles/637002/keep-xlb-10-000-became-23-500-in-10-years-the-s-p-500-fund-37-700/2026-12-21",
-   "topic": "金・実物資産",
-   "scope": "macro"
-  },
-  {
-   "symbol": "QQQ",
-   "title": "Equal Weight Beat The S&P 500. Switch Now?",
-   "summary": "The average S&P 500 stock beat the index by 5.8 points so far in 2026, counting dividends, the widest lead in a rising year since 2010. Rebuilt from its holdings, the index got just 0.3 points of its gain from its ten largest companies, about 41% of it on New Year’s Eve, and 8.3 points from the other 492. A lead this big has come five times since 2004, and it said nothing reliable about the next year.",
-   "publisher": "Trefis",
-   "published_at": "2026-12-21T19:00:09+00:00",
-   "url": "https://www.trefis.com/stock/rsp/articles/637018/equal-weight-beat-the-s-p-500-switch-now/2026-12-21",
-   "topic": "ハイテク",
-   "scope": "macro"
-  },
-  {
-   "symbol": "XLF",
-   "title": "Sector Update: Financial Stocks Advance Monday Afternoon",
-   "summary": "Financial stocks were higher in Monday afternoon trading, with the NYSE Financial Index adding 0.5%",
-   "publisher": "MT Newswires",
-   "published_at": "2026-12-21T18:56:58+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-advance-monday-185658400.html",
-   "topic": "金融",
-   "scope": "macro"
-  },
-  {
-   "symbol": "XLK",
-   "title": "Sector Update: Tech Stocks Decline Monday Afternoon",
-   "summary": "Tech stocks were lower Monday afternoon, with the State Street Technology Select Sector SPDR ETF (XL",
-   "publisher": "MT Newswires",
-   "published_at": "2026-12-21T18:40:02+00:00",
-   "url": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-decline-monday-184002461.html",
-   "topic": "テクノロジー",
-   "scope": "macro"
-  },
-  {
-   "symbol": "QQQ",
-   "title": "Exchange-Traded Funds Higher as US Equities Rise After Midday",
-   "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV rose. Actively traded Inve",
-   "publisher": "MT Newswires",
-   "published_at": "2026-12-21T18:06:36+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-us-180636449.html",
-   "topic": "ハイテク",
-   "scope": "macro"
-  },
-  {
-   "symbol": "GLD",
-   "title": "Own B2Gold? Its Gold Lever Cuts Both Ways",
-   "summary": "If you own B2Gold and are wondering whether the stock will go up if gold does, its record gives a fairly clear answer. Over the past three years, B2Gold moved about 2% for each 1% move in gold, week to week. That's because a miner earns the gap between the gold price and its cost of getting gold out of the ground, so a small change in gold becomes a bigger change in profit. The catch is that the lever works just as hard when gold falls, and that is what an owner needs to plan for.",
-   "publisher": "Trefis",
-   "published_at": "2026-12-21T17:15:40+00:00",
-   "url": "https://www.trefis.com/stock/btg/articles/637111/own-b2gold-expect-twice-gold-s-move-either-way/2026-12-21",
-   "topic": "金・実物資産",
-   "scope": "macro"
-  },
-  {
-   "symbol": "USO",
-   "title": "Sector Update: Energy Stocks Advance Premarket Monday",
-   "summary": "Energy stocks were advancing premarket Monday, with the State Street Energy Select Sector SPDR ETF (",
-   "publisher": "MT Newswires",
-   "published_at": "2026-12-21T14:25:38+00:00",
-   "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-advance-premarket-142538969.html",
-   "topic": "原油・エネルギー",
-   "scope": "macro"
-  },
-  {
-   "symbol": "",
-   "topic": "ECB発表",
-   "scope": "world",
-   "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
-   "summary": "",
-   "publisher": "ECB発表",
-   "published_at": "2026-12-21T12:00:00+01:00",
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html"
-  },
-  {
-   "symbol": "",
-   "topic": "ECB発表",
-   "scope": "world",
-   "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
-   "summary": "",
-   "publisher": "ECB発表",
-   "published_at": "2026-12-21T12:00:00+01:00",
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html"
-  },
-  {
-   "symbol": "^GSPC",
-   "title": "Stock market today: Dow, S&P 500, Nasdaq rise for 4th straight day to kick off shortened Christmas week",
-   "summary": "Stocks head into a shortened Christmas trading week as investors look for signs of a Santa Claus rally.",
-   "publisher": "Yahoo Finance",
-   "published_at": "2026-12-21T09:00:00+00:00",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html",
-   "topic": "米国株全体",
-   "scope": "macro"
-  },
-  {
-   "symbol": "",
-   "topic": "ECB発表",
-   "scope": "world",
-   "title": "Philip R. Lane: The December 2026 monetary policy decision",
-   "summary": "",
-   "publisher": "ECB発表",
-   "published_at": "2026-12-21T01:00:00+01:00",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf"
   }
  ],
  "filings": [],
@@ -2594,162 +2586,174 @@
    {
     "symbol": "DHI",
     "date": "2027-01-19",
-    "days_until": 28
+    "days_until": 27
    },
    {
     "symbol": "TXN",
     "date": "2027-01-26",
-    "days_until": 35
+    "days_until": 34
    },
    {
     "symbol": "NUE",
     "date": "2027-01-27",
-    "days_until": 36
+    "days_until": 35
    },
    {
     "symbol": "GM",
     "date": "2027-01-27",
-    "days_until": 36
+    "days_until": 35
    },
    {
     "symbol": "NVR",
     "date": "2027-01-27",
-    "days_until": 36
+    "days_until": 35
    },
    {
     "symbol": "VLO",
     "date": "2027-01-28",
-    "days_until": 37
+    "days_until": 36
    },
    {
     "symbol": "KLAC",
     "date": "2027-01-28",
-    "days_until": 37
+    "days_until": 36
    },
    {
     "symbol": "CHTR",
     "date": "2027-01-29",
-    "days_until": 38
+    "days_until": 37
    },
    {
     "symbol": "RVTY",
     "date": "2027-02-01",
-    "days_until": 41
+    "days_until": 40
    },
    {
     "symbol": "PLTR",
     "date": "2027-02-01",
-    "days_until": 41
+    "days_until": 40
    },
    {
     "symbol": "AMD",
     "date": "2027-02-02",
-    "days_until": 42
+    "days_until": 41
    },
    {
     "symbol": "MPC",
     "date": "2027-02-02",
-    "days_until": 42
+    "days_until": 41
    },
    {
     "symbol": "PSX",
     "date": "2027-02-02",
-    "days_until": 42
+    "days_until": 41
    },
    {
     "symbol": "CLX",
     "date": "2027-02-02",
-    "days_until": 42
+    "days_until": 41
    },
    {
     "symbol": "CAH",
     "date": "2027-02-04",
-    "days_until": 44
+    "days_until": 43
    },
    {
     "symbol": "FTNT",
     "date": "2027-02-04",
-    "days_until": 44
+    "days_until": 43
    },
    {
     "symbol": "RDDT",
     "date": "2027-02-04",
-    "days_until": 44
+    "days_until": 43
    },
    {
     "symbol": "FOXA",
     "date": "2027-02-04",
-    "days_until": 44
+    "days_until": 43
    },
    {
     "symbol": "FOX",
     "date": "2027-02-04",
-    "days_until": 44
+    "days_until": 43
    },
    {
     "symbol": "CNC",
     "date": "2027-02-09",
-    "days_until": 49
+    "days_until": 48
    },
    {
     "symbol": "HAS",
     "date": "2027-02-09",
-    "days_until": 49
+    "days_until": 48
    },
    {
     "symbol": "ANET",
     "date": "2027-02-09",
-    "days_until": 49
+    "days_until": 48
    },
    {
     "symbol": "F",
     "date": "2027-02-10",
-    "days_until": 50
+    "days_until": 49
    },
    {
     "symbol": "MRNA",
     "date": "2027-02-12",
-    "days_until": 52
+    "days_until": 51
    },
    {
     "symbol": "PANW",
     "date": "2027-02-16",
-    "days_until": 56
+    "days_until": 55
    },
    {
     "symbol": "CRL",
     "date": "2027-02-17",
-    "days_until": 57
+    "days_until": 56
    },
    {
     "symbol": "TRGP",
     "date": "2027-02-18",
-    "days_until": 58
+    "days_until": 57
    }
   ],
   "ex_dividends": [
    {
     "symbol": "VST",
     "date": "2026-12-22",
-    "days_until": 0,
+    "days_until": -1,
     "amount": null
    },
    {
     "symbol": "NUE",
     "date": "2026-12-31",
-    "days_until": 9,
+    "days_until": 8,
     "amount": null
    },
    {
     "symbol": "CAH",
     "date": "2027-01-04",
-    "days_until": 13,
+    "days_until": 12,
     "amount": null
    },
    {
     "symbol": "NTAP",
     "date": "2027-01-08",
-    "days_until": 17,
+    "days_until": 16,
+    "amount": null
+   },
+   {
+    "symbol": "APA",
+    "date": "2027-01-22",
+    "days_until": 30,
+    "amount": null
+   },
+   {
+    "symbol": "RVTY",
+    "date": "2027-01-22",
+    "days_until": 30,
     "amount": null
    }
   ],
@@ -2757,112 +2761,112 @@
    {
     "symbol": "CAH",
     "date": "2027-02-04",
-    "days_until": 44,
+    "days_until": 43,
     "risk": "決算跨ぎ",
     "note": "保有期間(60日)の中に決算がある"
    },
    {
     "symbol": "MRNA",
     "date": "2027-02-12",
-    "days_until": 52,
+    "days_until": 51,
     "risk": "決算跨ぎ",
     "note": "保有期間(60日)の中に決算がある"
    },
    {
     "symbol": "AMD",
     "date": "2027-02-02",
-    "days_until": 42,
+    "days_until": 41,
     "risk": "決算跨ぎ",
     "note": "保有期間(60日)の中に決算がある"
    },
    {
     "symbol": "MPC",
     "date": "2027-02-02",
-    "days_until": 42,
+    "days_until": 41,
     "risk": "決算跨ぎ",
     "note": "保有期間(60日)の中に決算がある"
    },
    {
     "symbol": "VLO",
     "date": "2027-01-28",
-    "days_until": 37,
+    "days_until": 36,
     "risk": "決算跨ぎ",
     "note": "保有期間(60日)の中に決算がある"
    },
    {
     "symbol": "PANW",
     "date": "2027-02-16",
-    "days_until": 56,
+    "days_until": 55,
     "risk": "決算跨ぎ",
     "note": "保有期間(60日)の中に決算がある"
    },
    {
     "symbol": "PSX",
     "date": "2027-02-02",
-    "days_until": 42,
+    "days_until": 41,
     "risk": "決算跨ぎ",
     "note": "保有期間(60日)の中に決算がある"
    },
    {
     "symbol": "CRL",
     "date": "2027-02-17",
-    "days_until": 57,
+    "days_until": 56,
     "risk": "決算跨ぎ",
     "note": "保有期間(60日)の中に決算がある"
    },
    {
     "symbol": "CNC",
     "date": "2027-02-09",
-    "days_until": 49,
+    "days_until": 48,
     "risk": "決算跨ぎ",
     "note": "保有期間(60日)の中に決算がある"
    },
    {
     "symbol": "TXN",
     "date": "2027-01-26",
-    "days_until": 35,
+    "days_until": 34,
     "risk": "決算跨ぎ",
     "note": "保有期間(60日)の中に決算がある"
    },
    {
     "symbol": "FTNT",
     "date": "2027-02-04",
-    "days_until": 44,
+    "days_until": 43,
     "risk": "決算跨ぎ",
     "note": "保有期間(60日)の中に決算がある"
    },
    {
     "symbol": "TRGP",
     "date": "2027-02-18",
-    "days_until": 58,
+    "days_until": 57,
     "risk": "決算跨ぎ",
     "note": "保有期間(60日)の中に決算がある"
    },
    {
     "symbol": "NUE",
     "date": "2027-01-27",
-    "days_until": 36,
+    "days_until": 35,
     "risk": "決算跨ぎ",
     "note": "保有期間(60日)の中に決算がある"
    },
    {
     "symbol": "RVTY",
     "date": "2027-02-01",
-    "days_until": 41,
+    "days_until": 40,
     "risk": "決算跨ぎ",
     "note": "保有期間(60日)の中に決算がある"
    },
    {
     "symbol": "GM",
     "date": "2027-01-27",
-    "days_until": 36,
+    "days_until": 35,
     "risk": "決算跨ぎ",
     "note": "保有期間(60日)の中に決算がある"
    },
    {
     "symbol": "VST",
     "date": "2026-12-22",
-    "days_until": 0,
+    "days_until": -1,
     "amount": null,
     "risk": "配当落ち",
     "note": "権利落ちによる機械的な下げ。押し目ではない"
@@ -2870,84 +2874,84 @@
    {
     "symbol": "F",
     "date": "2027-02-10",
-    "days_until": 50,
+    "days_until": 49,
     "risk": "決算跨ぎ",
     "note": "保有期間(60日)の中に決算がある"
    },
    {
     "symbol": "RDDT",
     "date": "2027-02-04",
-    "days_until": 44,
+    "days_until": 43,
     "risk": "決算跨ぎ",
     "note": "保有期間(60日)の中に決算がある"
    },
    {
     "symbol": "FOXA",
     "date": "2027-02-04",
-    "days_until": 44,
+    "days_until": 43,
     "risk": "決算跨ぎ",
     "note": "保有期間(60日)の中に決算がある"
    },
    {
     "symbol": "FOX",
     "date": "2027-02-04",
-    "days_until": 44,
+    "days_until": 43,
     "risk": "決算跨ぎ",
     "note": "保有期間(60日)の中に決算がある"
    },
    {
     "symbol": "HAS",
     "date": "2027-02-09",
-    "days_until": 49,
+    "days_until": 48,
     "risk": "決算跨ぎ",
     "note": "保有期間(60日)の中に決算がある"
    },
    {
     "symbol": "CHTR",
     "date": "2027-01-29",
-    "days_until": 38,
+    "days_until": 37,
     "risk": "決算跨ぎ",
     "note": "保有期間(60日)の中に決算がある"
    },
    {
     "symbol": "CLX",
     "date": "2027-02-02",
-    "days_until": 42,
+    "days_until": 41,
     "risk": "決算跨ぎ",
     "note": "保有期間(60日)の中に決算がある"
    },
    {
     "symbol": "KLAC",
     "date": "2027-01-28",
-    "days_until": 37,
+    "days_until": 36,
     "risk": "決算跨ぎ",
     "note": "保有期間(60日)の中に決算がある"
    },
    {
     "symbol": "ANET",
     "date": "2027-02-09",
-    "days_until": 49,
+    "days_until": 48,
     "risk": "決算跨ぎ",
     "note": "保有期間(60日)の中に決算がある"
    },
    {
     "symbol": "PLTR",
     "date": "2027-02-01",
-    "days_until": 41,
+    "days_until": 40,
     "risk": "決算跨ぎ",
     "note": "保有期間(60日)の中に決算がある"
    },
    {
     "symbol": "DHI",
     "date": "2027-01-19",
-    "days_until": 28,
+    "days_until": 27,
     "risk": "決算跨ぎ",
     "note": "保有期間(60日)の中に決算がある"
    },
    {
     "symbol": "NVR",
     "date": "2027-01-27",
-    "days_until": 36,
+    "days_until": 35,
     "risk": "決算跨ぎ",
     "note": "保有期間(60日)の中に決算がある"
    }
@@ -3028,6 +3032,7 @@
   "losing_streak": 10,
   "skipped": false,
   "log": [
+   "2026-12-21 はすでに処理済みのため、何もしません",
    "相場フィルタが不通過のため、新規建ては見送ります"
   ]
  },
@@ -3864,6 +3869,10 @@
    ],
    [
     "2026-12-22",
+    1821.39
+   ],
+   [
+    "2026-12-23",
     1821.39
    ]
   ],
