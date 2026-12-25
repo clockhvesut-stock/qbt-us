@@ -1,1 +1,32 @@
-[]
+[
+ {
+  "symbol": "MRNA",
+  "rank": 1,
+  "reason": "ルールのシグナル"
+ },
+ {
+  "symbol": "MPC",
+  "rank": 2,
+  "reason": "ルールのシグナル"
+ },
+ {
+  "symbol": "AMD",
+  "rank": 3,
+  "reason": "ルールのシグナル"
+ },
+ {
+  "symbol": "VLO",
+  "rank": 4,
+  "reason": "ルールのシグナル"
+ },
+ {
+  "symbol": "HPE",
+  "rank": 5,
+  "reason": "ルールのシグナル"
+ },
+ {
+  "symbol": "PSX",
+  "rank": 7,
+  "reason": "ルールのシグナル"
+ }
+]
