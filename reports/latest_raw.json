@@ -1,99 +1,99 @@
 {
- "generated_at": "2026-12-29T04:04:53+00:00",
- "date": "2026-12-29",
+ "generated_at": "2026-12-30T02:20:38+00:00",
+ "date": "2026-12-30",
  "strategy": "米国株_12-1モメンタム_v1",
  "errors": [],
  "data_date": "2026-12-28",
  "macro": {
   "^GSPC": {
    "label": "S&P500",
-   "last": 7418.9702,
-   "chg_1d": -0.00161,
-   "chg_5d": 0.01611,
-   "chg_20d": 0.01665,
-   "vs_ma200": 0.00323,
-   "pctile_1y": 0.55
+   "last": 7393.3999,
+   "chg_1d": -0.00345,
+   "chg_5d": 0.00602,
+   "chg_20d": 0.00663,
+   "vs_ma200": -0.00074,
+   "pctile_1y": 0.49
   },
   "^VIX": {
    "label": "VIX(恐怖指数)",
-   "last": 15.43,
-   "chg_1d": 0.04116,
-   "chg_5d": -0.11271,
-   "chg_20d": -0.35195,
-   "vs_ma200": -0.17111,
-   "pctile_1y": 0.165
+   "last": 15.55,
+   "chg_1d": 0.00778,
+   "chg_5d": -0.08529,
+   "chg_20d": -0.29189,
+   "vs_ma200": -0.16252,
+   "pctile_1y": 0.188
   },
   "^TNX": {
    "label": "米10年金利",
-   "last": 5.036,
-   "chg_1d": 0.00159,
-   "chg_5d": 0.01145,
-   "chg_20d": 0.02026,
-   "vs_ma200": 0.07004,
-   "pctile_1y": 0.873
+   "last": 5.064,
+   "chg_1d": 0.00556,
+   "chg_5d": 0.01078,
+   "chg_20d": 0.02864,
+   "vs_ma200": 0.0751,
+   "pctile_1y": 0.885
   },
   "^IRX": {
    "label": "米3ヶ月金利",
-   "last": 4.31,
-   "chg_1d": -0.00462,
-   "chg_5d": 0.00466,
-   "chg_20d": 0.0378,
-   "vs_ma200": 0.12693,
+   "last": 4.325,
+   "chg_1d": 0.00348,
+   "chg_5d": 0.00511,
+   "chg_20d": 0.04292,
+   "vs_ma200": 0.12979,
    "pctile_1y": 0.984
   },
   "DX-Y.NYB": {
    "label": "ドル指数",
-   "last": 106.458,
-   "chg_1d": 0.00375,
-   "chg_5d": 0.00158,
-   "chg_20d": 0.02354,
-   "vs_ma200": 0.05531,
-   "pctile_1y": 0.992
+   "last": 106.776,
+   "chg_1d": 0.00353,
+   "chg_5d": 0.0058,
+   "chg_20d": 0.02286,
+   "vs_ma200": 0.05813,
+   "pctile_1y": 0.996
   },
   "CL=F": {
    "label": "WTI原油",
-   "last": 80.82,
-   "chg_1d": -0.00136,
-   "chg_5d": -0.00529,
-   "chg_20d": -0.0272,
-   "vs_ma200": -0.09669,
-   "pctile_1y": 0.311
+   "last": 78.28,
+   "chg_1d": -0.02015,
+   "chg_5d": -0.04467,
+   "chg_20d": -0.05,
+   "vs_ma200": -0.12404,
+   "pctile_1y": 0.278
   },
   "GC=F": {
    "label": "金",
-   "last": 3626.3999,
-   "chg_1d": -0.00557,
-   "chg_5d": -0.014,
-   "chg_20d": -0.00363,
-   "vs_ma200": -0.15136,
-   "pctile_1y": 0.02
+   "last": 3558.1001,
+   "chg_1d": -0.01249,
+   "chg_5d": -0.0214,
+   "chg_20d": -0.02938,
+   "vs_ma200": -0.16585,
+   "pctile_1y": 0.008
   },
   "HG=F": {
    "label": "銅",
-   "last": 5.4865,
-   "chg_1d": 0.00577,
-   "chg_5d": 0.01923,
-   "chg_20d": -0.00553,
-   "vs_ma200": -0.11162,
-   "pctile_1y": 0.092
+   "last": 5.4425,
+   "chg_1d": 0.0088,
+   "chg_5d": 0.00489,
+   "chg_20d": -0.00357,
+   "vs_ma200": -0.11849,
+   "pctile_1y": 0.063
   },
   "BTC-USD": {
    "label": "ビットコイン",
-   "last": 49126.9688,
-   "chg_1d": -0.00223,
-   "chg_5d": 0.04528,
-   "chg_20d": 0.03868,
-   "vs_ma200": -0.2802,
+   "last": 48153.3984,
+   "chg_1d": -0.01658,
+   "chg_5d": -0.02102,
+   "chg_20d": -0.04496,
+   "vs_ma200": -0.29366,
    "pctile_1y": 0.052
   },
   "^N225": {
    "label": "日経平均",
-   "last": 60457.1094,
-   "chg_1d": 0.0085,
-   "chg_5d": -0.00912,
-   "chg_20d": 0.00168,
-   "vs_ma200": -0.03646,
-   "pctile_1y": 0.444
+   "last": 61057.0,
+   "chg_1d": 0.01851,
+   "chg_5d": 0.00071,
+   "chg_20d": 0.01162,
+   "vs_ma200": -0.02695,
+   "pctile_1y": 0.479
   },
   "^STOXX50E": {
    "label": "欧州株",
@@ -114,14 +114,14 @@
   "symbols_counted": 524
  },
  "regime": {
-  "regime": "順行",
-  "note": "トレンドフォロー・モメンタムが効きやすい局面",
-  "spy_above_ma200": true,
+  "regime": "調整",
+  "note": "下降トレンド。買い戦略は成績が落ちる前提で",
+  "spy_above_ma200": false,
   "breadth_healthy": true,
-  "vix": 15.43,
-  "vix_percentile_1y": 0.165,
-  "rate_10y": 5.036,
-  "rate_10y_chg_20d": 0.02026
+  "vix": 15.55,
+  "vix_percentile_1y": 0.188,
+  "rate_10y": 5.064,
+  "rate_10y_chg_20d": 0.02864
  },
  "universe_size": 524,
  "sectors": [
@@ -223,15 +223,17 @@
   }
  ],
  "data_quality": {
-  "level": "ok",
+  "level": "warn",
   "usable": true,
   "data_date": "2026-12-28",
-  "expected_trading_day": "2026-12-28",
-  "generated_at_utc": "2026-12-29T04:04:53+00:00",
+  "expected_trading_day": "2026-12-29",
+  "generated_at_utc": "2026-12-30T02:20:38+00:00",
   "market_open_at_fetch": false,
   "volume_ratio_median": 0.55,
-  "problems": [],
-  "summary": "データは大引け後の確定値です"
+  "problems": [
+   "データが1日古いままです（直近の取引日は2026-12-29）。祝日か、データ取得の失敗が考えられます"
+  ],
+  "summary": "データが1日古いままです（直近の取引日は2026-12-29）。祝日か、データ取得の失敗が考えられます"
  },
  "track_a_signals": [
   {
@@ -1123,7 +1125,7 @@
    "vs_ma50": 0.0008,
    "vs_ma200": 0.1172,
    "atr_pct": 0.015,
-   "vol_ratio": 0.5,
+   "vol_ratio": 0.51,
    "dollar_vol": 1632198524,
    "from_52w_high": -0.0411,
    "from_52w_low": 0.4397,
@@ -1155,7 +1157,7 @@
    "rel_chg_21d": -0.0457
   }
  ],
- "market_filter_pass": true,
+ "market_filter_pass": false,
  "scan": {
   "gainers": [
    {
@@ -1299,7 +1301,7 @@
     "symbol": "UNG",
     "price": 8.97,
     "chg_1d": -0.1145,
-    "vol_ratio": 2.46,
+    "vol_ratio": 2.47,
     "rsi14": 34.6,
     "vs_ma200": -0.1616,
     "from_52w_high": -0.4692
@@ -1344,7 +1346,7 @@
     "symbol": "COIN",
     "price": 98.08,
     "chg_1d": -0.0358,
-    "vol_ratio": 0.65,
+    "vol_ratio": 0.66,
     "rsi14": 43.3,
     "vs_ma200": -0.3987,
     "from_52w_high": -0.6167
@@ -1436,7 +1438,7 @@
     "symbol": "UNG",
     "price": 8.97,
     "chg_1d": -0.1145,
-    "vol_ratio": 2.46,
+    "vol_ratio": 2.47,
     "rsi14": 34.6,
     "vs_ma200": -0.1616,
     "from_52w_high": -0.4692
@@ -1584,7 +1586,7 @@
     "symbol": "UNG",
     "price": 8.97,
     "chg_1d": -0.1145,
-    "vol_ratio": 2.46,
+    "vol_ratio": 2.47,
     "rsi14": 34.6,
     "vs_ma200": -0.1616,
     "from_52w_high": -0.4692
@@ -1684,16 +1686,16 @@
  "watchlist": {
   "CAH": "保有中",
   "USO": "保有中",
-  "MRNA": "買い候補",
-  "MPC": "買い候補",
-  "VLO": "買い候補",
+  "MRNA": "保有中",
+  "MPC": "保有中",
+  "AMD": "保有中",
+  "VLO": "保有中",
+  "HPE": "保有中",
+  "PSX": "保有中",
   "APA": "買い候補",
   "PANW": "買い候補",
-  "AMD": "買い候補",
-  "PSX": "買い候補",
   "TGT": "買い候補",
   "CRWD": "買い候補",
-  "HPE": "買い候補",
   "VTRS": "買い候補",
   "FTNT": "買い候補",
   "CRL": "買い候補",
@@ -1716,735 +1718,835 @@
  },
  "news": [
   {
-   "symbol": "AMD",
-   "title": "TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders",
-   "summary": "TSMC's 2nm and 3nm production lines are already committed to major AI accelerator customers and leading smartphone chipmakers, Commercial Times reported.",
+   "symbol": "PANW",
+   "title": "CRWD, PANW, RBRK Stocks Could Ride This AI-Driven Cybersecurity Wave In 2027 — What Wedbush Sees Coming",
+   "summary": "Wedbush sees CrowdStrike, Palo Alto and Rubrik benefiting from rising AI threats, higher cybersecurity budgets and growing recovery demand.",
    "publisher": "Stocktwits",
-   "published_at": "2026-12-29T03:52:20+00:00",
-   "url": "https://stocktwits.com/news-articles/markets/equity/tsmc-reportedly-eyes-up-to-10-hike-in-advanced-chip-prices-surcharge-for-extra-hpc-orders/cNdwhhMRaau",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "MRNA",
-   "title": "Moderna (MRNA) Hits a Wall Before 2027 After an 858% Run",
-   "summary": "Moderna Inc. (NASDAQ:MRNA) is one of the 10 Stocks Investors Are Dumping Ahead of 2027. Moderna dropped for a second day on Monday, losing 6.39 percent to close at $234.82 apiece, on what appeared to be caused by profit-taking following this year’s impressive run. The stock soared by as much as 858 percent this year […]",
-   "publisher": "Insider Monkey",
-   "published_at": "2026-12-29T03:31:11+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/moderna-mrna-hits-wall-2027-033111399.html",
+   "published_at": "2026-12-30T02:05:21+00:00",
+   "url": "https://stocktwits.com/news-articles/markets/equity/crwd-panw-rbrk-stocks-cybersecurity-wedbush-2027-playbook/cNdykqrRaf0",
    "scope": "stock",
    "topic": "買い候補"
   },
   {
    "symbol": "COIN",
-   "title": "Holiday Glitch Reportedly Cost Coinbase Nearly $86M In Corporate Funds",
-   "summary": "A Christmas Day deposit-processing flaw at Coinbase enabled attackers to reportedly drain roughly $86 million in company assets without touching client balances, WSJ reported.",
-   "publisher": "Stocktwits",
-   "published_at": "2026-12-29T00:24:45+00:00",
-   "url": "https://stocktwits.com/news-articles/markets/equity/holiday-glitch-reportedly-cost-coinbase-nearly-86-m-in-corporate-funds/cNdwBD4Raak",
+   "title": "BTIG Cuts Coinbase Target on Security Worries but Sees Strong Q4 Trading",
+   "summary": "BTIG analyst Andrew Harte cut his price target on Coinbase (NASDAQ: $COIN) by 29% to $170 from $240 on Tuesday, cit...",
+   "publisher": "CryptoProwl",
+   "published_at": "2026-12-30T01:54:00+00:00",
+   "url": "https://www.cryptoprowl.com/releases/btig-cuts-coinbase-target-on-security-worries-but-sees-strong-q4-trading-8567",
    "scope": "stock",
    "topic": "大幅安"
   },
   {
-   "symbol": "GLD",
-   "title": "At 61, He Put $80,000 Into Wheaton Precious Metals, a Company That Buys Gold From Other People’s Mines. Now 70, He Has About $510,100 and a Dividend Twice as Big",
-   "summary": "At 61, a retiree put $80,000 into Wheaton Precious Metals and took every dividend in cash. Now 70, his shares are worth about $510,100 and his yearly dividends have more than doubled.",
-   "publisher": "24/7 Wall St.",
-   "published_at": "2026-12-28T23:46:00+00:00",
-   "url": "https://247wallst.com/personal-finance/2026/12/28/at-61-he-put-80000-into-wheaton-precious-metals-a-company-that-buys-gold-from-other-peoples-mines-now-70-he-has-about-510100-and-a-dividend-twice-as-big/",
-   "scope": "stock",
-   "topic": "52週安値圏"
-  },
-  {
-   "symbol": "LULU",
-   "title": "Lululemon Faces ‘Terrible Holiday’ As Privately Held Alo Opens Nearby Stores, Says Analyst",
-   "summary": "Hedgeye Retail analyst Brian McGough attributed much of the damage to Lululemon in the holiday season to Alo.",
-   "publisher": "Stocktwits",
-   "published_at": "2026-12-28T23:22:10+00:00",
-   "url": "https://stocktwits.com/news-articles/markets/equity/lululemon-faces-terrible-holiday-as-privately-held-alo-opens-nearby-stores-says-analyst/cNduRjRRaaK",
-   "scope": "stock",
-   "topic": "大幅高"
-  },
-  {
-   "symbol": "LRCX",
-   "title": "Can KLA Stock Bounce Off Its Shaky Support?",
-   "summary": "KLA stock closed at about $139 on Thursday, less than half its June peak of about $302. That puts it back in the price range where its big rally of early 2026 began. So you want to know whether this price can hold again, and what you could make if it does.",
-   "publisher": "Trefis",
-   "published_at": "2026-12-28T22:59:56+00:00",
-   "url": "https://www.trefis.com/stock/klac/articles/638941/can-kla-stock-bounce-off-its-shaky-support/2026-12-28",
-   "scope": "stock",
-   "topic": "大幅高"
-  },
-  {
-   "symbol": "HOOD",
-   "title": "He Rolls His $900,000 401(k) Into an App at 66 and Hands the Trading to an AI Agent. The Fine Print Says Nobody Answers for Its Losses",
-   "summary": "A retiree flips on a brokerage app's AI trading agent, and the fine print quietly moves every loss onto him. Then a single paperwork error could hand the IRS, Social Security, and Medicare a bigger bite than any market crash.",
-   "publisher": "24/7 Wall St.",
-   "published_at": "2026-12-28T22:39:31+00:00",
-   "url": "https://247wallst.com/personal-finance/2026/12/28/he-rolls-his-900000-401k-into-an-app-at-66-and-hands-the-trading-to-an-ai-agent-the-fine-print-says-nobody-answers-for-its-losses/",
-   "scope": "stock",
-   "topic": "大幅安"
-  },
-  {
-   "symbol": "HOOD",
-   "title": "'Nice looking guy' Robinhood's Vlad Tenev Gets Trump's Praise as CEO Calls Trump Accounts 'Most Powerful' Charitable Giving Vehicle",
-   "summary": "Quick Read President Donald Trump praised Robinhood CEO Vlad Tenev as the company promotes Trump Accounts, a new savings program designed to give eligible children a financial head start through investment accounts. Tenev described the accounts as a powerful charitable-giving...",
-   "publisher": "Benzinga",
-   "published_at": "2026-12-28T22:30:04+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nice-looking-guy-robinhoods-vlad-223004258.html",
-   "scope": "stock",
-   "topic": "大幅安"
-  },
-  {
-   "symbol": "MPC",
-   "title": "Vanguard Mid-Cap ETF's Decade Without Giants Cost $990,000",
-   "summary": "After a good month, would-be buyers worry they missed the move. The Vanguard Mid-Cap ETF (VO), which holds hundreds of mid-size US companies, rose about 3.6% over the past month. Its record says such months told buyers little. We think the bigger choice is that it owns none of the largest US companies, and over ten years that left its owners well behind an S&P 500 fund.",
-   "publisher": "Trefis",
-   "published_at": "2026-12-28T22:23:08+00:00",
-   "url": "https://www.trefis.com/stock/vo/articles/639010/1-million-in-vanguard-mid-cap-etf-980-000-behind-s-p-500/2026-12-28",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "TGT",
-   "title": "Target, Best Buy And Kohl’s Shorts Pocket $600M In December Through Christmas Eve, Says S3 Partners",
-   "summary": "Short sellers in Target, Best Buy and Kohl’s booked roughly $600 million in mark-to-market profits during December through Christmas Eve, according to S3 Partners.",
-   "publisher": "Stocktwits",
-   "published_at": "2026-12-28T21:51:48+00:00",
-   "url": "https://stocktwits.com/news-articles/markets/equity/target-best-buy-and-kohl-s-shorts-pocket-600-m-in-december-through-christmas-eve-says-s3-partners/cNdMCcHRaaL",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "TGT",
-   "title": "Stocks End Lower After US Attacks Cuba: Stock Market Today",
-   "summary": "The Santa Claus rally remains intact despite the S&P 500's modest Monday decline as investors scooped up defensive stocks.",
-   "publisher": "Kiplinger",
-   "published_at": "2026-12-28T21:11:20+00:00",
-   "url": "https://www.kiplinger.com/investing/stocks/stocks-end-lower-after-us-attacks-cuba-stock-market-today",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "AMD",
-   "title": "“They Need the Money”: OpenAI’s Reported Q4 Miss Tests AMD’s Up-to-6-Gigawatt Deal",
-   "summary": "Key TakeawaysOpenAI’s fourth-quarter results reportedly fell short of its own internal targets, and Oracle, CoreWeave and Nebius fell before the open. AMD slipped with other chip stocks, a move tied mainly to a China export bill, but its deal for OpenAI to deploy up to 6 gigawatts of its GPUs makes OpenAI a key part of its 2027 growth.",
-   "publisher": "TIKR",
-   "published_at": "2026-12-28T20:50:20+00:00",
-   "url": "https://www.tikr.com/blog/they-need-the-money-openais-reported-q4-miss-tests-amds-up-to-6-gigawatt-deal?ref=yahoofinance&tlnk=yf-261228-2jvqqq87",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "HOOD",
-   "title": "Semiconductor stocks just had their wildest year since the dot-com bust",
-   "summary": "Volatility has been the name of the game for chips stocks this year.",
-   "publisher": "Yahoo Finance",
-   "published_at": "2026-12-28T20:45:55+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/article/semiconductor-stocks-just-had-their-wildest-year-since-the-dot-com-bust-204555033.html",
-   "scope": "stock",
-   "topic": "大幅安"
-  },
-  {
-   "symbol": "AMD",
-   "title": "AMD's $17 Billion Forecast Meets New Chip Export Rules on January 1",
-   "summary": "Shares fall 2.52% to $469.00 premarket, though AMD says its data center AI chip sales in China are immaterial.",
-   "publisher": "GuruFocus.com",
-   "published_at": "2026-12-28T20:37:51+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/amds-17-billion-forecast-meets-203751369.html",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "TGT",
-   "title": "How One Firm Is Using AI to Help Retailers Source Shoe Inventory",
-   "summary": "A proprietary AI platform was built to change the thinking behind wholesale volumes.",
-   "publisher": "Footwear News",
-   "published_at": "2026-12-28T20:34:12+00:00",
-   "url": "https://wwd.com/footwear-news/shoe-industry-news/ai-platform-diva-wholesale-volume-inventory-brett-rose-1239466613/",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "CRWD",
-   "title": "Why CrowdStrike Stock (CRWD) Could Stall Despite Strong Demand",
-   "summary": "CrowdStrike (CRWD) stock could stall in 2027, in my view, as its rich valuation leaves little room for upside despite growing demand for the cybersecurity leader’s software. Companies already paying CrowdStrike to defend against attacks powered by artificial intelligence (AI) are now turning to it to monitor their own AI tools, backed by the November 2026 launch of the AI Kill Switch in Falcon Guardian, according to CrowdStrike’s press release. I like how naturally one sale can lead to another,",
-   "publisher": "TipRanks",
-   "published_at": "2026-12-28T20:33:00+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/why-crowdstrike-stock-crwd-could-203300446.html",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "PANW",
-   "title": "Google's Gemini Crackdown Reveals a Bigger Threat",
-   "summary": "AI's growing capabilities could reshape the cybersecurity market.",
-   "publisher": "GuruFocus.com",
-   "published_at": "2026-12-28T20:32:55+00:00",
-   "url": "https://finance.yahoo.com/technology/ai/articles/googles-gemini-crackdown-reveals-bigger-203255324.html",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "TGT",
-   "title": "Target Stock Is Beating Nvidia by 86% in 2026",
-   "summary": "Nvidia's sales doubled while its stock was cut in half, and a discount retailer pulled off a historic run. One boost behind Target's surge will not come around again, and it changes how the rally looks.",
-   "publisher": "24/7 Wall St.",
-   "published_at": "2026-12-28T20:32:43+00:00",
-   "url": "https://247wallst.com/investing/2026/12/28/target-stock-is-beating-nvidia-by-86-in-2026/",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "AMD",
-   "title": "Dear AMD Stock Fans, Mark Your Calendars for January 1",
-   "summary": "AMD stock sinks ahead of bipartisan chip export bill becoming law on Jan. 1. Here’s why AMD shares are worth buying on the dip today.",
-   "publisher": "Barchart",
-   "published_at": "2026-12-28T20:25:34+00:00",
-   "url": "https://www.barchart.com/story/news/9457401/dear-amd-stock-fans-mark-your-calendars-for-january-1",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "PANW",
-   "title": "Palo Alto Networks’ (PANW) Accelerating Growth Could Push the Stock Higher in 2027",
-   "summary": "Palo Alto Networks’ (PANW) accelerating sales growth could push the stock higher in 2027 as businesses give artificial intelligence (AI) agents more responsibility. AI agent traffic across its network platform jumped ninefold, and Fiscal Q1 revenue growth accelerated 39% year-over-year to $3.44 billion, per the enterprise cybersecurity leader’s Q1 FY2027 earnings report. Companies already paying Palo Alto to protect their networks must now decide which systems those agents can use and when to re",
-   "publisher": "TipRanks",
-   "published_at": "2026-12-28T20:23:00+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-panw-accelerating-202300864.html",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "CRWD",
-   "title": "3 US Software Stocks Worth Watching If Lower Rates Lift Growth Valuations",
-   "summary": "AI spending has gone from story to macro driver, reshaping growth, rates, and expectations for what comes next. Now that forecasts point to slower AI investment after 2027 and the prospect of lower yields and Fed cuts, investors face a rare reset moment that could reward patience or punish complacency. This article unpacks that setup and walks through three US growth stocks that look closely tied to this shifting rate and AI narrative. The three stocks covered next are just a first cut, while...",
+   "symbol": "VLO",
+   "title": "Valero (VLO) Stock May Be A Bargain Despite $100 Billion Milestone",
+   "summary": "Valero Energy has turned into one of the strongest performers in the large-cap energy space this year, which naturally raises a harder question for anyone looking at the stock today, are the current cash flows strong and durable enough to justify this price. Over the past 5 years the stock has returned about 456.6%, which puts a lot of accumulated optimism on trial against the cash the business can generate. Recent coverage highlights very large earnings growth and a relatively low P/E...",
    "publisher": "Simply Wall St.",
-   "published_at": "2026-12-28T20:08:22+00:00",
-   "url": "https://finance.yahoo.com/technology/articles/3-us-software-stocks-worth-200822245.html",
+   "published_at": "2026-12-30T00:12:03+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/valero-vlo-stock-may-bargain-001203134.html",
    "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "CRWD",
-   "title": "CrowdStrike (CRWD) Stock Still Looks Pricey Even After A 424% Run",
-   "summary": "CrowdStrike Holdings has delivered very strong share-price gains in recent years, and the current level invites a simple question for you as an investor. Is the stock price you see today adequately grounded in the sales it generates. Over the past 5 years, CrowdStrike has returned about 423.7%, which puts a lot of weight on whether its revenue base can carry that kind of share-price performance. Fresh recognition as a Visionary Leader in Frost Radar and prominent roles in AI driven...",
-   "publisher": "Simply Wall St.",
-   "published_at": "2026-12-28T20:07:24+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-crwd-stock-still-looks-200724833.html",
-   "scope": "stock",
-   "topic": "買い候補"
+   "topic": "保有中"
   },
   {
    "symbol": "DIS",
-   "title": "Morgan Stanley Says Disney Is Safe From AI. Why DIS Stock Just Hit a 52-Week High.",
-   "summary": "Morgan Stanley calls Disney “AI-safe,” and the record Avengers opening helped push the stock to a 52-week high.",
-   "publisher": "Barchart",
-   "published_at": "2026-12-28T19:56:48+00:00",
-   "url": "https://www.barchart.com/story/news/9457111/morgan-stanley-says-disney-is-safe-from-ai-why-dis-stock-just-hit-a-52-week-high",
+   "title": "Disney Just Crossed $6 Billion at the Global Box Office and Wall Street Has Another Reason to Pay Attention",
+   "summary": "Disney's blockbuster year silenced the doubters who said Star Wars and Marvel were running out of steam. But the stock already trades near its high, and analysts see little room left. What would it take for shares to keep climbing?",
+   "publisher": "24/7 Wall St.",
+   "published_at": "2026-12-30T00:08:11+00:00",
+   "url": "https://247wallst.com/investing/2026/12/29/disney-just-crossed-6-billion-at-the-global-box-office-and-wall-street-has-another-reason-to-pay-attention/",
    "scope": "stock",
    "topic": "52週高値圏"
   },
   {
-   "symbol": "DIS",
-   "title": "The Call Walt Disney (DIS) Bulls Got Right",
-   "summary": "If you were watching Walt Disney this year, the moment investors focused on was not a new character or film but the decision to pour billions into expanding Shanghai Disney Resort with a second park. For Walt Disney shareholders, the return from the start of the year was 23.7%, including dividends. If you were buying on 1 January, you had to believe those global park bets and streaming plans would turn into durable cash, not just headlines. If the move has made Walt Disney harder to judge,...",
-   "publisher": "Simply Wall St.",
-   "published_at": "2026-12-28T19:09:05+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/call-walt-disney-dis-bulls-190905879.html",
-   "scope": "stock",
-   "topic": "52週高値圏"
-  },
-  {
-   "symbol": "COIN",
-   "title": "Coinbase downplays Christmas Day theft as crypto sleuths peg haul at $86M",
-   "summary": "Shares of Coinbase sank 4% to $97.63 shortly after noon Monday on the first trading day since the holiday heist.",
-   "publisher": "NY Post",
-   "published_at": "2026-12-28T18:52:19+00:00",
-   "url": "https://nypost.com/2026/12/28/business/coinbase-downplays-christmas-day-theft-as-crypto-sleuths-peg-haul-at-86m/",
-   "scope": "stock",
-   "topic": "大幅安"
-  },
-  {
-   "symbol": "DIS",
-   "title": "Disney Stock Signal Could Mean More Gains in 2027",
-   "summary": "DIS has been on quite the run since testing $100 in October",
-   "publisher": "Schaeffer's Investment Research",
-   "published_at": "2026-12-28T18:34:28+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/disney-stock-signal-could-mean-183428627.html",
-   "scope": "stock",
-   "topic": "52週高値圏"
-  },
-  {
-   "symbol": "LULU",
-   "title": "The Worst Stock Of The Year: Nike",
-   "summary": "Nike has shed nearly half its value, and China is only the first crack in the foundation. Strained retailers, recycled ideas, and a retired basketball star still on the payroll point to trouble that may run deeper than anyone at headquarters admits.",
-   "publisher": "24/7 Wall St.",
-   "published_at": "2026-12-28T18:03:53+00:00",
-   "url": "https://247wallst.com/investing/2026/12/28/the-worst-stock-of-the-year-nike/",
-   "scope": "stock",
-   "topic": "大幅高"
-  },
-  {
-   "symbol": "PSX",
-   "title": "Will The Cuba Strike Raise Gas Prices From $3.32 A Gallon?",
-   "summary": "The U.S. struck Cuba early on Monday, and you may be bracing for higher gas prices. On gas, you can relax a little. Cuba sells the world very little oil, and the price hardly moved. A barrel of Brent, the world oil price, was about $90 by midday Monday, little changed from $90.80 before the strike. At the pump, $1 on a barrel is about 2 cents a gallon.",
-   "publisher": "Trefis",
-   "published_at": "2026-12-28T17:50:05+00:00",
-   "url": "https://www.trefis.com/stock/xom/articles/639213/will-the-cuba-strike-raise-gas-prices-from-3-32-a-gallon/2026-12-28",
+   "symbol": "FTNT",
+   "title": "Why Fortinet Stock Was Up Today",
+   "summary": "A hack at Google is giving cybersecurity stocks a lift, and Fortinet was already on a tear.",
+   "publisher": "Motley Fool",
+   "published_at": "2026-12-29T23:53:02+00:00",
+   "url": "https://www.fool.com/investing/2026/12/29/why-fortinet-stock-is-up-today/",
    "scope": "stock",
    "topic": "買い候補"
   },
   {
    "symbol": "HPE",
-   "title": "3 Top-Ranked AI Networking Stocks to Buy in 2027",
-   "summary": "ANET, CSCO and HPE are poised to benefit from surging AI networking demand, high-speed Ethernet adoption and expanding data center infrastructure in 2027.",
-   "publisher": "Zacks",
-   "published_at": "2026-12-28T16:53:00+00:00",
-   "url": "https://finance.yahoo.com/technology/ai/articles/3-top-ranked-ai-networking-165300816.html",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "HOOD",
-   "title": "Crypto had a terrible year. Wall Street is pushing ahead anyway.",
-   "summary": "Crypto investors are nursing heavy losses heading into 2027. But some of the biggest names on Wall Street and in the digital asset industry are still pressing ahead with plans to meld traditional finance with crypto.",
-   "publisher": "Yahoo Finance",
-   "published_at": "2026-12-28T16:47:56+00:00",
-   "url": "https://finance.yahoo.com/markets/crypto/article/crypto-had-a-terrible-year-wall-street-is-pushing-ahead-anyway-164756022.html",
-   "scope": "stock",
-   "topic": "大幅安"
-  },
-  {
-   "symbol": "LULU",
-   "title": "Can LULU's 2027 Footwear Exit Sharpen Its Focus on Technical Apparel?",
-   "summary": "lululemon's planned 2027 footwear exit aims to sharpen its technical apparel focus, but transition costs and weak demand raise questions about its recovery timing.",
-   "publisher": "Zacks",
-   "published_at": "2026-12-28T16:37:00+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/lulus-2027-footwear-exit-sharpen-163700980.html",
-   "scope": "stock",
-   "topic": "大幅高"
-  },
-  {
-   "symbol": "LULU",
-   "title": "Is LULU Stock Worth Buying at a Discount Despite Its Recovery Risks?",
-   "summary": "lululemon's discounted valuation, profitable China growth and strong capital returns offer appeal, but weak Americas demand and a prolonged recovery raise questions.",
-   "publisher": "Zacks",
-   "published_at": "2026-12-28T16:33:00+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/lulu-stock-worth-buying-discount-163300931.html",
-   "scope": "stock",
-   "topic": "大幅高"
-  },
-  {
-   "symbol": "LRCX",
-   "title": "Trump: China Chip Bill “Is Not Necessary,” but He Won’t Veto It. SK hynix’s China Fabs Get No Reprieve",
-   "summary": "Key TakeawaysOn Dec. 27, President Trump said he won’t sign the China chip export bill, calling it not necessary, but he won’t veto it either.",
+   "title": "Scott Bessent: America’s “Investment Supercycle Is in Full Swing.” Dell and Nvidia Are Cashing the Checks",
+   "summary": "Key TakeawaysTreasury Secretary Scott Bessent says real business fixed investment grew at an 11. 4% annualized rate through the third quarter of 2026.",
    "publisher": "TIKR",
-   "published_at": "2026-12-28T16:21:25+00:00",
-   "url": "https://www.tikr.com/blog/trump-china-chip-bill-is-not-necessary-but-he-wont-veto-it-sk-hynixs-china-fabs-get-no-reprieve?ref=yahoofinance&tlnk=yf-261228-m82hpqgm",
+   "published_at": "2026-12-29T23:48:47+00:00",
+   "url": "https://www.tikr.com/blog/scott-bessent-americas-investment-supercycle-is-in-full-swing-dell-and-nvidia-are-cashing-the-checks?ref=yahoofinance&tlnk=yf-261229-g37cv6c5",
    "scope": "stock",
-   "topic": "大幅高"
+   "topic": "保有中"
   },
   {
-   "symbol": "SLV",
-   "title": "Gold, Silver Or Copper For $100,000 In 2027?",
-   "summary": "Silver has lost almost two-thirds of its price since its January 2026 high. If you like a bargain, you may be asking which metal bounces first in 2027: silver, gold or copper.",
-   "publisher": "Trefis",
-   "published_at": "2026-12-28T16:20:06+00:00",
-   "url": "https://www.trefis.com/stock/gld/articles/638359/gold-silver-or-copper-for-100-000-in-2027/2026-12-28",
+   "symbol": "GLD",
+   "title": "His Father Paid About $8,411 for 15 Gold Coins in 2006 and Hid Them in a Hollowed-Out Book. His 67-Year-Old Son Found Them Worth $54,551, and One Coin Covers a Year of Medicare Part B",
+   "summary": "A 67-year-old found 15 American Buffalo gold coins in his late father's hollowed-out book. Selling one would cover his standard Medicare Part B premiums and deductible for all of 2027.",
+   "publisher": "24/7 Wall St.",
+   "published_at": "2026-12-29T23:41:00+00:00",
+   "url": "https://247wallst.com/personal-finance/2026/12/29/his-father-paid-about-8411-for-15-gold-coins-in-2006-and-hid-them-in-a-hollowed-out-book-his-67-year-old-son-found-them-worth-54551-and-one-coin-covers-a-year-of-medicare-part-b/",
    "scope": "stock",
    "topic": "52週安値圏"
   },
   {
-   "symbol": "DG",
-   "title": "Can Dollar General's AI Investments Unlock New Productivity Gains?",
-   "summary": "Dollar General expands AI across its operations to boost efficiency, improve inventory planning and cut costs. Can these investments deliver lasting gains?",
-   "publisher": "Zacks",
-   "published_at": "2026-12-28T16:15:00+00:00",
-   "url": "https://finance.yahoo.com/technology/ai/articles/dollar-generals-ai-investments-unlock-161500982.html",
+   "symbol": "MRNA",
+   "title": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise",
+   "summary": "Geopolitical tensions and renewed pressure on technology stocks rattled Wall Street as investors reassessed the outlook for equities heading into 2027.",
+   "publisher": "Motley Fool",
+   "published_at": "2026-12-29T23:40:08+00:00",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/",
    "scope": "stock",
-   "topic": "大幅高"
+   "topic": "保有中"
   },
   {
-   "symbol": "DG",
-   "title": "Will Target Beauty Studio Lift Sales Across Its 600-Plus Stores?",
-   "summary": "Target Beauty Studio is expanding the retailer's beauty appeal with new brands and personalized service. Can strong category momentum translate into lasting sales?",
-   "publisher": "Zacks",
-   "published_at": "2026-12-28T16:09:00+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/target-beauty-studio-lift-sales-160900630.html",
+   "symbol": "AMD",
+   "title": "AMD vs. Nvidia: Here's the Deciding Factor on Which Is the Better Buy for 2027",
+   "summary": "AMD is the safer pick while Nvidia has more upside potential.",
+   "publisher": "Motley Fool",
+   "published_at": "2026-12-29T23:25:02+00:00",
+   "url": "https://www.fool.com/investing/2026/12/29/amd-vs-nvidia-here-s-the-deciding-factor-on-which-is-the-better-buy-for-2027/",
    "scope": "stock",
-   "topic": "大幅高"
+   "topic": "保有中"
   },
   {
    "symbol": "PANW",
-   "title": "SentinelOne Is Up 130% in 2026 and Still Below Its 2021 IPO Price",
-   "summary": "SentinelOne has nearly tripled from its record low, yet one number from 2021 still hangs over the stock. Behind a strong quarter, slowing growth and a rich valuation raise a question that the next earnings report will settle.",
-   "publisher": "24/7 Wall St.",
-   "published_at": "2026-12-28T15:53:27+00:00",
-   "url": "https://247wallst.com/investing/2026/12/28/sentinelone-is-up-130-in-2026-and-still-below-its-2021-ipo-price/",
+   "title": "After 167%, Palo Alto Networks' Upside Starts Small",
+   "summary": "Most people who own Palo Alto Networks see a cybersecurity stock that has already had its big year, and that's fair, since the shares returned about 167% over the past year, against about 8% for the S&P 500. What could push them meaningfully higher from here is a product that is still small. We think it is real and selling, but the price appears to assume it gets big, and Palo Alto's profit hasn't kept up with its sales.",
+   "publisher": "Trefis",
+   "published_at": "2026-12-29T22:23:19+00:00",
+   "url": "https://www.trefis.com/stock/panw/articles/639739/after-167-palo-alto-networks-upside-starts-small/2026-12-29",
    "scope": "stock",
    "topic": "買い候補"
   },
   {
-   "symbol": "VTRS",
-   "title": "VTRS vs. DHR: Which Stock Is the Better Value Option?",
-   "summary": "VTRS vs. DHR: Which Stock Is the Better Value Option?",
-   "publisher": "Zacks",
-   "published_at": "2026-12-28T15:40:03+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/vtrs-vs-dhr-stock-better-154003163.html",
+   "symbol": "AMD",
+   "title": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
+   "summary": "Google (GOOG) said a hacker copied code from two of its Gemini 4 models over the holiday, exploiting a vulnerability involving an employee credential. Deirdre Bosa argues that this is more than another corporate cyber headline: if it can happen at Google (GOOG), every company guarding frontier models is at risk, a scenario Anthropic (ANT) warned about in its S-1 before going public. Patrick Moorhead, founder, CEO, and chief analyst at Moor Insights &amp; Strategy, joins to discuss.",
+   "publisher": "Yahoo Finance Video",
+   "published_at": "2026-12-29T22:14:31+00:00",
+   "url": "https://finance.yahoo.com/video/googles-gemini-breach-can-ai-labs-protect-their-most-valuable-asset-221431581.html",
+   "scope": "stock",
+   "topic": "保有中"
+  },
+  {
+   "symbol": "PANW",
+   "title": "How Doppel is taking on the next generation of cyberattacks",
+   "summary": "As AI-powered cyberattacks become increasingly sophisticated, Doppel CEO Kevin Tian joins Deirdre Bosa Live to discuss the growing threat of AI-driven social engineering attacks and how his startup is helping businesses strengthen their defenses.",
+   "publisher": "Yahoo Finance Video",
+   "published_at": "2026-12-29T22:03:22+00:00",
+   "url": "https://finance.yahoo.com/video/how-doppel-is-taking-on-the-next-generation-of-cyberattacks-220322100.html",
    "scope": "stock",
    "topic": "買い候補"
   },
   {
    "symbol": "TER",
-   "title": "MKSI vs. TER: Which Stock Is the Better Value Option?",
-   "summary": "MKSI vs. TER: Which Stock Is the Better Value Option?",
+   "title": "Teradyne (TER) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
+   "summary": "In the closing of the recent trading day, Teradyne (TER) stood at $220.31, denoting a -3.4% move from the preceding trading day.",
    "publisher": "Zacks",
-   "published_at": "2026-12-28T15:40:02+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/mksi-vs-ter-stock-better-154002605.html",
+   "published_at": "2026-12-29T22:00:05+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/teradyne-ter-sees-more-significant-220005535.html",
    "scope": "stock",
    "topic": "大幅高"
   },
   {
-   "symbol": "DIS",
-   "title": "Disney cuts health coverage for some employee spouses starting in 2027",
-   "summary": "Former Medtronic (MDT) CEO Bill George joins Yahoo Finance Executive Editor Brian Sozzi to discuss rising healthcare costs and Disney's (DIS) plan to drop coverage for some spouses and partners, showing how serious the problem has become.",
-   "publisher": "Yahoo Finance Video",
-   "published_at": "2026-12-28T15:24:59+00:00",
-   "url": "https://finance.yahoo.com/video/disney-cuts-health-coverage-for-some-employee-spouses-starting-in-2027-152459166.html",
-   "scope": "stock",
-   "topic": "52週高値圏"
-  },
-  {
-   "symbol": "LRCX",
-   "title": "How Much Nvidia Stock Is Too Much?",
-   "summary": "Say you have $1 million saved. You hold 20% of it in Nvidia stock. After its 2021 peak, Nvidia fell 66%. A repeat would cost you $133,000. With 5% in Nvidia, it would cost about $33,000.",
-   "publisher": "Trefis",
-   "published_at": "2026-12-28T15:15:05+00:00",
-   "url": "https://www.trefis.com/stock/nvda/articles/638194/how-much-nvidia-stock-is-too-much-the-133-000-risk/2026-12-28",
-   "scope": "stock",
-   "topic": "大幅高"
-  },
-  {
-   "symbol": "VLO",
-   "title": "Is ExxonMobil Stock A Good Long-Term Investment?",
-   "summary": "Many ExxonMobil owners close to living on their savings see it as a stock you never have to sell. It has had a strong year, and $100,000 put in it a year ago is now about $138,000, counting dividends. Over longer stretches it grew owners' money, but it trailed an S&P 500 fund, which holds the biggest US companies, and once made owners wait most of a decade to get back to even. So it can be a good stock and still be wrong for money you will need soon.",
-   "publisher": "Trefis",
-   "published_at": "2026-12-28T15:10:04+00:00",
-   "url": "https://www.trefis.com/stock/xom/articles/639098/is-exxonmobil-stock-a-good-long-term-investment/2026-12-28",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "DG",
-   "title": "Food Stamp Cut: What It Could Cost Kroger Stock",
-   "summary": "Your grocery store may soon see less food stamp money. A proposed federal rule would end benefits for some families. The Agriculture Department estimates it would save nearly $45 billion over five years. If you own Kroger stock, should you worry.",
-   "publisher": "Trefis",
-   "published_at": "2026-12-28T15:10:04+00:00",
-   "url": "https://www.trefis.com/stock/kr/articles/638594/a-45-billion-food-stamp-cut-could-cost-kroger-3-to-4-of-a-year-s-profit/2026-12-28",
-   "scope": "stock",
-   "topic": "大幅高"
-  },
-  {
-   "symbol": "MRNA",
-   "title": "Moderna, Recordati Post Positive Results for Rare Metabolic Disorder",
-   "summary": "MRNA's mRNA-3927 reduced metabolic crises in a pivotal study, advancing its rare-disease program with Recordati.",
-   "publisher": "Zacks",
-   "published_at": "2026-12-28T14:59:00+00:00",
-   "url": "https://finance.yahoo.com/healthcare/articles/moderna-recordati-post-positive-results-145900192.html",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "MPC",
-   "title": "How Much Chevron Stock Is Too Much?",
-   "summary": "It usually happens slowly. You bought some Chevron years ago, or got it at work, and it grew into a big part of your savings. Over the past year, $100,000 in Chevron grew to about $144,000, counting dividends. That beat the market, while an S&P 500 fund, which holds the 500 largest US companies, grew the same money to about $108,000.",
-   "publisher": "Trefis",
-   "published_at": "2026-12-28T14:55:05+00:00",
-   "url": "https://www.trefis.com/stock/cvx/articles/639146/how-much-chevron-stock-is-too-much/2026-12-28",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "PANW",
-   "title": "Cognizant Enhances Security Partnership With Palo Alto. What This Means for CTSH’s Security Apparatus.",
-   "summary": "The extended partnership will see Palo Alto's Prisma AIRS incorporated into Cognizant Secure AI Services.",
-   "publisher": "Barchart",
-   "published_at": "2026-12-28T14:30:03+00:00",
-   "url": "https://www.barchart.com/story/news/9453448/cognizant-enhances-security-partnership-with-palo-alto-what-this-means-for-ctshs-security-apparatus",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "MRNA",
-   "title": "How Moderna stock soared 750% to become the S&P 500's top performer",
-   "summary": "The S&P 500's best performer so far in 2026 isn't an AI play; it's a long-neglected biotech stock that has roared on the back of progress in cancer vaccines.",
-   "publisher": "Yahoo Finance",
-   "published_at": "2026-12-28T14:27:15+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/article/how-moderna-stock-soared-750-to-become-the-sp-500s-top-performer-142715824.html",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "USO",
-   "title": "Sector Update: Energy Stocks Mostly Higher Pre-Bell Monday",
-   "summary": "Energy stocks were mostly higher premarket Monday, with the State Street Energy Select Sector SPDR E",
-   "publisher": "MT Newswires",
-   "published_at": "2026-12-28T14:19:21+00:00",
-   "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-mostly-higher-141921904.html",
-   "scope": "stock",
-   "topic": "保有中"
-  },
-  {
-   "symbol": "EQT",
-   "title": "5 Major Energy M&A Deals of 2026 and What Lies Ahead in 2027",
-   "summary": "DVN, EQT, CEG, SHEL and WMB struck major 2026 deals. See how shale, gas infrastructure and power demand may shape 2027.",
-   "publisher": "Zacks",
-   "published_at": "2026-12-28T14:14:00+00:00",
-   "url": "https://finance.yahoo.com/energy/articles/5-major-energy-m-deals-141400354.html",
-   "scope": "stock",
-   "topic": "大幅安"
-  },
-  {
-   "symbol": "MRNA",
-   "title": "Moderna-Merck Cancer Vaccine Shows Potential Beyond Melanoma, Bladder Cancer, Piper Sandler Says",
-   "summary": "The firm reiterated its ‘Overweight’ rating on Moderna with a $305 price target.",
-   "publisher": "Stocktwits",
-   "published_at": "2026-12-28T14:12:23+00:00",
-   "url": "https://stocktwits.com/news-articles/markets/equity/moderna-merck-cancer-vaccine-shows-potential-beyond-melanoma-bladder-cancer-piper-sandler-says/cNdMFHSRaaR",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "LRCX",
-   "title": "Update: Shares of US Chipmakers Fall, Rare Earth Stocks Rise Premarket as Trump to Allow Export Controls Modernization Act to Become Law",
-   "summary": "(Updates with additional context in the second paragraph and details about rare earth stocks in the",
-   "publisher": "MT Newswires",
-   "published_at": "2026-12-28T14:12:03+00:00",
-   "url": "https://finance.yahoo.com/technology/articles/shares-us-chipmakers-fall-rare-141203027.html",
-   "scope": "stock",
-   "topic": "大幅高"
-  },
-  {
-   "symbol": "TKO",
-   "title": "4 Film & Television Production Stocks to Watch on Solid Industry Trends",
-   "summary": "Film and television production and distribution companies like TKO, NWSA, IMAX and CURI are thriving despite heavy spending on original programming and exclusive rights.",
-   "publisher": "Zacks",
-   "published_at": "2026-12-28T14:11:00+00:00",
-   "url": "https://finance.yahoo.com/media-advertising/articles/4-film-television-production-stocks-141100088.html",
-   "scope": "stock",
-   "topic": "52週高値圏"
-  },
-  {
-   "symbol": "HPE",
-   "title": "A 64-Year-Old Who Bought 1,000 Super Micro Shares at $4 Just Watched a Dilution Plan Send It Down 6%. Here’s What’s Left of His $23,000 Gain",
-   "summary": "Super Micro wants permission to print hundreds of millions of new shares, and a February vote will decide how much of the AI windfall longtime holders keep. The filing hints at why the company needs the cash, and one rival escapes the sting.",
-   "publisher": "24/7 Wall St.",
-   "published_at": "2026-12-28T14:08:13+00:00",
-   "url": "https://247wallst.com/investing/2026/12/28/a-64-year-old-who-bought-1000-super-micro-shares-at-4-just-watched-a-dilution-plan-send-it-down-6-heres-whats-left-of-his-23000-gain/",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "HSY",
-   "title": "Is Hershey Stock Cheap Next To Its Rivals?",
-   "summary": "Hershey grows faster and keeps more of each sales dollar than the other three packaged food makers in its peer group, yet its earnings cost less than those of any rival that can be fairly compared. Its shares lost about 1% over the past year with dividends, while its largest rival returned more than 20%. So is Hershey's stock priced for the business it actually runs.",
-   "publisher": "Trefis",
-   "published_at": "2026-12-28T13:40:06+00:00",
-   "url": "https://www.trefis.com/stock/hsy/articles/638943/is-hershey-stock-cheap-next-to-its-rivals/2026-12-28",
-   "scope": "stock",
-   "topic": "大幅高"
-  },
-  {
-   "symbol": "APA",
-   "title": "Venture Global Secures New 20-Year LNG Sales Agreement With Marubeni",
-   "summary": "VG deepens its ties with Japan through a 20-year LNG agreement with Marubeni, expanding its contracted sales portfolio.",
-   "publisher": "Zacks",
-   "published_at": "2026-12-28T13:25:00+00:00",
-   "url": "https://finance.yahoo.com/energy/articles/venture-global-secures-20-lng-132500411.html",
-   "scope": "stock",
-   "topic": "買い候補"
-  },
-  {
-   "symbol": "APA",
-   "title": "Can Williams Turn Rising Data Center Demand Into Earnings Growth?",
-   "summary": "WMB's $17 billion power portfolio opens a new avenue for earnings growth, but rising capital spending puts project returns and leverage in focus.",
-   "publisher": "Zacks",
-   "published_at": "2026-12-28T13:22:00+00:00",
-   "url": "https://finance.yahoo.com/energy/articles/williams-turn-rising-data-center-132200499.html",
+   "symbol": "TGT",
+   "title": "Walmart (WMT) Is a Great Retailer, but Its Stock Is Priced like a Tech Company",
+   "summary": "Walmart (WMT) is the world’s largest retailer, with more than 11,000 stores and around 280 million customers and members visiting each week, according to the company’s website. It has also become one of the market’s favorite safe havens over time, with a fast-growing online and advertising business on top. I think Walmart has shown over decades that it is a very well-run company, so this call comes down to price. Investors are now paying a multiple you’d normally see on a high-growth tech stock",
+   "publisher": "TipRanks",
+   "published_at": "2026-12-29T21:50:21+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-great-retailer-stock-215021468.html",
    "scope": "stock",
    "topic": "買い候補"
   },
   {
    "symbol": "FTNT",
-   "title": "Cybersecurity ETFs to Buy Before 2027 as AI Chaos Reshapes Threat Landscape",
-   "summary": "AI-driven cyberattacks are surging fast. Discover four top cybersecurity ETFs poised for long-term growth heading into 2027.",
+   "title": "Fortinet (FTNT) Increases Despite Market Slip: Here's What You Need to Know",
+   "summary": "In the most recent trading session, Fortinet (FTNT) closed at $208.01, indicating a +2.57% shift from the previous trading day.",
    "publisher": "Zacks",
-   "published_at": "2026-12-28T13:21:00+00:00",
-   "url": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-etfs-buy-2027-ai-132100408.html",
+   "published_at": "2026-12-29T21:50:04+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/fortinet-ftnt-increases-despite-market-215004790.html",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "AMD",
+   "title": "Baidu (BIDU) Stock Slides Nearly 4% as Trump’s Chip Decision Puts AI Growth at Risk",
+   "summary": "Baidu Inc. (BIDU) shares fell 3.96% to $60.90 on Monday, approaching their 52-week low, as investors sold Chinese technology stocks ahead of tighter U.S. restrictions on advanced AI chip exports. The sell-off followed President Donald Trump’s announcement on Sunday that he would allow the Export Controls Modernization Act of 2026 to become law without his signature. The legislation, which passed unanimously in both chambers of Congress, is set to become law on January 1, 2027. The timing is far",
+   "publisher": "TipRanks",
+   "published_at": "2026-12-29T21:47:57+00:00",
+   "url": "https://finance.yahoo.com/technology/ai/articles/baidu-bidu-stock-slides-nearly-214757290.html",
+   "scope": "stock",
+   "topic": "保有中"
+  },
+  {
+   "symbol": "PANW",
+   "title": "The SaaSpocalypse isn't over. It's just gone into stealth mode",
+   "summary": "Yahoo Finance Markets and Data Editor joins Deirdre Bosa Live to break down the ongoing \"stealth SaaSpocalypse,\" which software companies are still feeling the pain, and why the sector's struggles aren't getting more attention on Wall Street.",
+   "publisher": "Yahoo Finance Video",
+   "published_at": "2026-12-29T21:46:33+00:00",
+   "url": "https://finance.yahoo.com/video/the-saaspocalypse-isnt-over-its-just-gone-into-stealth-mode-214633576.html",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "COIN",
+   "title": "Why Coinbase Global, Inc. (COIN) Dipped More Than Broader Market Today",
+   "summary": "In the latest trading session, Coinbase Global, Inc. (COIN) closed at $96.4, marking a -1.71% move from the previous day.",
+   "publisher": "Zacks",
+   "published_at": "2026-12-29T21:45:04+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-coinbase-global-inc-coin-214504303.html",
+   "scope": "stock",
+   "topic": "大幅安"
+  },
+  {
+   "symbol": "GLD",
+   "title": "Wall Street's Gold Comeback Bet Hinges on One Big Risk",
+   "summary": "Gold's recovery could hinge on an unexpected AI development.",
+   "publisher": "GuruFocus.com",
+   "published_at": "2026-12-29T21:42:51+00:00",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/wall-streets-gold-comeback-bet-214251430.html",
+   "scope": "stock",
+   "topic": "52週安値圏"
+  },
+  {
+   "symbol": "COIN",
+   "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
+   "summary": "Analytics firm BitOK traced 340 test operations and at least 57 Coinbase accounts behind the Christmas Day exploit. The exchange has not said how much it lost.",
+   "publisher": "decrypt",
+   "published_at": "2026-12-29T21:36:03+00:00",
+   "url": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
+   "scope": "stock",
+   "topic": "大幅安"
+  },
+  {
+   "symbol": "MRNA",
+   "title": "US Equity Indexes End Lower as Mega-Cap Chipmakers Decline Amid Thin Trading, Bond Yields Rise",
+   "summary": "US equity indexes ended lower Tuesday as mega-cap chipmakers declined amid thin trading volumes whil",
+   "publisher": "MT Newswires",
+   "published_at": "2026-12-29T21:29:16+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-end-lower-212916008.html",
+   "scope": "stock",
+   "topic": "保有中"
+  },
+  {
+   "symbol": "DIS",
+   "title": "Netflix vs. Disney: valuation comparison and pairs trade thesis",
+   "summary": "Investing.com -- Netflix Inc (NFLX) screens as the better value. Walt Disney (DIS) looks fairly valued. The two now trade at almost the same forward P/E, but Netflix is growing about twice as fast with far higher returns. Prices are as of Dec 29, 2026, 3:49 PM EST. Other metrics carry their own stamps, mostly Sep 30, 2026.",
+   "publisher": "Investing.com",
+   "published_at": "2026-12-29T21:22:18+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-vs-disney-valuation-comparison-212218582.html",
+   "scope": "stock",
+   "topic": "52週高値圏"
+  },
+  {
+   "symbol": "CRWD",
+   "title": "Stocks Drop as Treasury Yields Rise: Stock Market Today",
+   "summary": "Treasury yields hit their highest level in weeks on worries that rising geopolitical tensions will increase the deficit.",
+   "publisher": "Kiplinger",
+   "published_at": "2026-12-29T21:10:26+00:00",
+   "url": "https://www.kiplinger.com/investing/stocks/stocks-drop-as-treasury-yields-rise-stock-market-today",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "TGT",
+   "title": "Beloved children's retailer shuts some of its California stores",
+   "summary": "Carter's, one of the country's oldest children's clothing retailers, is shuttering 40 stores, including two in California.",
+   "publisher": "LA Times",
+   "published_at": "2026-12-29T20:56:45+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/beloved-childrens-retailer-shuts-california-205645994.html",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "MRNA",
+   "title": "Sector Update: Healthcare Stocks Higher Late Afternoon",
+   "summary": "Healthcare stocks edged up late Tuesday afternoon, with the NYSE Healthcare Index gaining 0.1% and t",
+   "publisher": "MT Newswires",
+   "published_at": "2026-12-29T20:53:26+00:00",
+   "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-higher-afternoon-205326911.html",
+   "scope": "stock",
+   "topic": "保有中"
+  },
+  {
+   "symbol": "DIS",
+   "title": "Walt Disney Stock Is Priced Ahead Of Its Profits",
+   "summary": "When a stock gains about 42% in six months while the S&P 500 ends roughly flat, owners tend to assume the business behind it took off. Walt Disney's business did get better over the fiscal year that ended in early October. But since then the shares have kept climbing on the same twelve months of profit. Today's price is paying in advance for growth that management has promised and not yet reported.",
+   "publisher": "Trefis",
+   "published_at": "2026-12-29T20:30:05+00:00",
+   "url": "https://www.trefis.com/stock/dis/articles/639726/walt-disney-stock-is-priced-ahead-of-its-profits/2026-12-29",
+   "scope": "stock",
+   "topic": "52週高値圏"
+  },
+  {
+   "symbol": "FTNT",
+   "title": "CrowdStrike and Palo Alto Networks Lead Cybersecurity Stock Gains After Wyoming Declares Emergency",
+   "summary": "Wyoming Turns to National Guard After Weeks of Cyberattacks on State Systems",
+   "publisher": "GuruFocus.com",
+   "published_at": "2026-12-29T20:17:57+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-palo-alto-networks-lead-201757349.html",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "HPE",
+   "title": "This Pipeline Stock Yields Nearly 6% and Generates Almost Twice the Cash Needed to Cover Its Payout",
+   "summary": "Data centers, LNG terminals and power plants all need gas moved, and three pipeline operators collect fees whatever energy costs. One of them hides a payout cushion that dwarfs its peers, but a catch could trip up new buyers.",
+   "publisher": "24/7 Wall St.",
+   "published_at": "2026-12-29T20:17:55+00:00",
+   "url": "https://247wallst.com/investing/2026/12/29/this-pipeline-stock-yields-nearly-6-and-generates-almost-twice-the-cash-needed-to-cover-its-payout/",
+   "scope": "stock",
+   "topic": "保有中"
+  },
+  {
+   "symbol": "HOOD",
+   "title": "Judge temporarily halts stock perpetuals, finding Trump's CFTC likely overstepped",
+   "summary": "Judge halts CFTC approval of single-stock perpetuals at Coinbase, Kalshi, and Bitnomial.",
+   "publisher": "Yahoo Finance",
+   "published_at": "2026-12-29T20:13:01+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html",
+   "scope": "stock",
+   "topic": "大幅安"
+  },
+  {
+   "symbol": "HPE",
+   "title": "What Is Hewlett Packard Enterprise (HPE) Proving With Its New Multicloud Software Win?",
+   "summary": "Hewlett Packard Enterprise (NYSE:HPE) is supplying its HPE Morpheus Software to power I-NET Corp's new multicloud management platform. The I-NET Corp platform supports large scale virtual machine migrations involving thousands of VMs across AWS, Microsoft Azure, and private infrastructure. The deployment includes unified control of access permissions and spend monitoring across public cloud services and on premises environments. HPE Morpheus Software underpinning I-NET Corp's multicloud...",
+   "publisher": "Simply Wall St.",
+   "published_at": "2026-12-29T20:10:03+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/hewlett-packard-enterprise-hpe-proving-201003610.html",
+   "scope": "stock",
+   "topic": "保有中"
+  },
+  {
+   "symbol": "HOOD",
+   "title": "Coinbase's Estimated $86 Million Theft Is A Small Bill",
+   "summary": "If you own Coinbase Global stock, the Christmas Day theft probably feels like the news that matters. Coinbase's chief security officer said a bug let hackers siphon corporate cash from the exchange. An outside estimate puts the loss at about $86 million, though Coinbase hasn't given a figure. That is real money, but it comes to about a fifth of the cash the business brought in from operations in the single quarter that ended in September. For an owner, the bigger question is bitcoin, because Coi",
+   "publisher": "Trefis",
+   "published_at": "2026-12-29T19:56:49+00:00",
+   "url": "https://www.trefis.com/stock/coin/articles/639754/coinbase-s-estimated-86-million-theft-is-a-small-bill/2026-12-29",
+   "scope": "stock",
+   "topic": "大幅安"
+  },
+  {
+   "symbol": "LRCX",
+   "title": "Lam Research (LRCX) Stock May Be Near Fair Value After Export Control Law",
+   "summary": "Lam Research has enjoyed a powerful run over the past few years, and recent policy headlines have added fresh volatility, so the question now is whether the current share price lines up with the cash flows the business is expected to produce. Over the past 5 years, Lam Research has returned about 169.4%, which puts a lot of accumulated optimism on the line when you ask what its cash flows are really worth. New US export control legislation targeting advanced chip and equipment sales into...",
+   "publisher": "Simply Wall St.",
+   "published_at": "2026-12-29T19:19:42+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-lrcx-stock-may-191942395.html",
+   "scope": "stock",
+   "topic": "大幅高"
+  },
+  {
+   "symbol": "LULU",
+   "title": "Lululemon Stock Is 81% Below Its Record After a “Terrible Holiday”",
+   "summary": "Lululemon's stock bounced even as an analyst panned its holidays, but a rival is opening stores next door and tariff refunds are flattering the profits. What does the company's own reset plan reveal about when the pain ends?",
+   "publisher": "24/7 Wall St.",
+   "published_at": "2026-12-29T18:32:31+00:00",
+   "url": "https://247wallst.com/investing/2026/12/29/lululemon-stock-is-81-below-its-record-after-a-terrible-holiday/",
+   "scope": "stock",
+   "topic": "大幅高"
+  },
+  {
+   "symbol": "DIS",
+   "title": "Is Disney's spousal health cut a cost-cutting playbook for the S&P 493?",
+   "summary": "Yahoo Finance's Brian Sozzi and his panel of experts weigh in on Disney's (DIS) decision to cut healthcare coverage for some spouses and whether other companies should follow suit. \n\nToday's panel includes Laura Rippy, Alumni Ventures Managing Partner; Daniel Newman, Futurum CEO; and Mark DeCambre, MarketWatch Editor-in-Chief.",
+   "publisher": "Yahoo Finance Video",
+   "published_at": "2026-12-29T18:28:17+00:00",
+   "url": "https://finance.yahoo.com/video/is-disneys-spousal-health-cut-a-cost-cutting-playbook-for-the-sp-493-182817312.html",
+   "scope": "stock",
+   "topic": "52週高値圏"
+  },
+  {
+   "symbol": "DG",
+   "title": "Should You Worry Dollar General Stopped Talking About This?",
+   "summary": "At about 18 times its earnings over the past year, Dollar General costs less than the S&P 500 at about 22 times, so anyone paying that price should know what the company is working on now. In 2025 and early 2026, management talked up pulling self-checkout machines out of its stores. On its December 3 call, it talked up home delivery and store remodels instead. So what happened to the self-checkout story.",
+   "publisher": "Trefis",
+   "published_at": "2026-12-29T18:17:18+00:00",
+   "url": "https://www.trefis.com/stock/dg/articles/639798/should-you-worry-dollar-general-stopped-talking-about-this/2026-12-29",
+   "scope": "stock",
+   "topic": "大幅高"
+  },
+  {
+   "symbol": "USO",
+   "title": "Exchange-Traded Funds Lower as US Equities Fall After Midday",
+   "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV fell. Actively traded I",
+   "publisher": "MT Newswires",
+   "published_at": "2026-12-29T18:08:40+00:00",
+   "url": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-lower-us-180840526.html",
+   "scope": "stock",
+   "topic": "保有中"
+  },
+  {
+   "symbol": "HOOD",
+   "title": "Bitcoin's 45% crash may be masking an even bigger threat to crypto",
+   "summary": "The crypto trade that was supposed to bring institutional money pouring in is suddenly looking like a career-threatening investment.",
+   "publisher": "Yahoo Finance",
+   "published_at": "2026-12-29T18:03:53+00:00",
+   "url": "https://finance.yahoo.com/markets/crypto/article/bitcoins-45-crash-may-be-masking-an-even-bigger-threat-to-crypto-180353214.html",
+   "scope": "stock",
+   "topic": "大幅安"
+  },
+  {
+   "symbol": "TGT",
+   "title": "Costco Stock Is About to Beat Walmart for the First Time Since 2023",
+   "summary": "Walmart won the last two years, but a 10-point gap has built since May, and Walmart would need a record close to erase it. Costco's latest quarter holds a few one-time surprises that change how strong the lead really looks.",
+   "publisher": "24/7 Wall St.",
+   "published_at": "2026-12-29T18:02:32+00:00",
+   "url": "https://247wallst.com/investing/2026/12/29/costco-stock-is-about-to-beat-walmart-for-the-first-time-since-2023/",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "CRL",
+   "title": "Charles River Laboratories International: 3 Key Takeaways From Its Recent Earnings Call",
+   "summary": "Automation and digital lab tools aim for over $300 million in savings over four years, a plan that could reshape margins beyond 2026.",
+   "publisher": "Motley Fool",
+   "published_at": "2026-12-29T17:27:01+00:00",
+   "url": "https://www.fool.com/earnings/takeaways/2026/12/29/charles-river-laboratories-international-3-key-takeaways-from-its-recent-earnings-call/",
    "scope": "stock",
    "topic": "買い候補"
   },
   {
    "symbol": "MPC",
-   "title": "Can Marathon Petroleum Sustain Its Refining Margins in 2027?",
-   "summary": "MPC's refining profits soar in the third quarter of 2026, but softer 2027 earnings estimates raise questions about the sustainability of margins.",
+   "title": "Elliott Wanted to Break Up Phillips 66. The Stock Has More Than Doubled Since",
+   "summary": "Elliott's push to dismantle Phillips 66 fell short, yet the stock soared anyway. Record refining margins now fuel huge buybacks, but a single geopolitical development could erase the windfall and test whether the integrated structure Elliott attacked was the smarter bet.",
+   "publisher": "24/7 Wall St.",
+   "published_at": "2026-12-29T16:42:27+00:00",
+   "url": "https://247wallst.com/investing/2026/12/29/elliott-wanted-to-break-up-phillips-66-the-stock-has-more-than-doubled-since/",
+   "scope": "stock",
+   "topic": "保有中"
+  },
+  {
+   "symbol": "MPC",
+   "title": "4 Dividend Portfolio Stocks to Buy Now Before Their Next Payout Locks In",
+   "summary": "Four income stocks, two REITs and two MLPs, can send cash to your account every month of the year. One of them carries a tax catch that could surprise anyone holding it in an IRA.",
+   "publisher": "24/7 Wall St.",
+   "published_at": "2026-12-29T16:37:33+00:00",
+   "url": "https://247wallst.com/investing/2026/12/29/4-dividend-portfolio-stocks-to-buy-now-before-their-next-payout-locks-in/",
+   "scope": "stock",
+   "topic": "保有中"
+  },
+  {
+   "symbol": "LRCX",
+   "title": "ASML Is Down 30% From Its June High. What Will It Take to Get Back to $1,950?",
+   "summary": "Key TakeawaysASML is down 30% from its June 30 high after AI-chip selloffs that hit Applied Materials and Lam Research even harder. Over the same months, ASML raised its 2026 outlook and posted record sales.",
+   "publisher": "TIKR",
+   "published_at": "2026-12-29T16:21:01+00:00",
+   "url": "https://www.tikr.com/blog/asml-is-down-30-from-its-june-high-what-will-it-take-to-get-back-to-1950?ref=yahoofinance&tlnk=yf-261229-wc6wgwc2",
+   "scope": "stock",
+   "topic": "大幅高"
+  },
+  {
+   "symbol": "VLO",
+   "title": "Can Valero's Feedstock Flexibility Drive Stronger Profitability?",
+   "summary": "VLO's Gulf Coast network and heavy sour crude capabilities position it to benefit from wider crude discounts. Can feedstock flexibility lift margins?",
    "publisher": "Zacks",
-   "published_at": "2026-12-28T13:18:00+00:00",
-   "url": "https://finance.yahoo.com/energy/articles/marathon-petroleum-sustain-refining-margins-131800204.html",
+   "published_at": "2026-12-29T16:04:00+00:00",
+   "url": "https://finance.yahoo.com/energy/articles/valeros-feedstock-flexibility-drive-stronger-160400406.html",
+   "scope": "stock",
+   "topic": "保有中"
+  },
+  {
+   "symbol": "HOOD",
+   "title": "Wall Street Downgraded Coinbase Right After It Landed a Bank Charter. I’m Buying",
+   "summary": "Two major firms slashed their targets within days of a landmark federal approval, and one investor responded by buying more. Three overlooked numbers explain why he thinks Wall Street is staring at the wrong part of the business.",
+   "publisher": "24/7 Wall St.",
+   "published_at": "2026-12-29T15:45:57+00:00",
+   "url": "https://247wallst.com/investing/2026/12/29/wall-street-downgraded-coinbase-right-after-it-landed-a-bank-charter-im-buying/",
+   "scope": "stock",
+   "topic": "大幅安"
+  },
+  {
+   "symbol": "TKO",
+   "title": "Skydance Stock At $9 Is No Bargain Yet",
+   "summary": "It's easy to look at Skydance stock and see a bargain. The owner of Paramount took over Warner Bros. on October 6, yet its shares closed at about $9 on Monday, roughly a third below their high of the past year. What a cheap-looking price leaves out is cash. In the three months to September, Skydance kept only about 0.4% of its sales as free cash. We think that thin cash, plus the debt taken on to buy Warner Bros., is what the low price reflects. So the stock is a bargain only if Skydance can rai",
+   "publisher": "Trefis",
+   "published_at": "2026-12-29T15:45:04+00:00",
+   "url": "https://www.trefis.com/stock/skyd/articles/639881/skydance-stock-at-9-is-no-bargain-yet/2026-12-29",
+   "scope": "stock",
+   "topic": "52週高値圏"
+  },
+  {
+   "symbol": "LULU",
+   "title": "Nike vs. Lululemon: Down 48% vs. Down 56%: Which Fallen Cult Brand Actually Survives 2027?",
+   "summary": "Nike is bleeding in China while Lululemon is bleeding at home, and each has a very different plan to stop it. One stock looks cheap, the other looks safe, but a single metric may decide which one gets trusted in 2027.",
+   "publisher": "24/7 Wall St.",
+   "published_at": "2026-12-29T15:29:15+00:00",
+   "url": "https://247wallst.com/investing/2026/12/29/nike-vs-lululemon-down-48-vs-down-56-which-fallen-cult-brand-actually-survives-2027/",
+   "scope": "stock",
+   "topic": "大幅高"
+  },
+  {
+   "symbol": "TGT",
+   "title": "Is Target Stock Still Worth Holding?",
+   "summary": "If you have owned Target for years, the past year probably felt like loyalty finally paying off. Counting the dividends it paid, the stock is up about 69% over the past year. Go back five years, though, and $100,000 put into Target then is worth only about $85,000 today. We think Target is a sound business for money that can sit for years. For money you will soon live on, one strong year has not made up the ground Target lost before it.",
+   "publisher": "Trefis",
+   "published_at": "2026-12-29T15:20:05+00:00",
+   "url": "https://www.trefis.com/stock/tgt/articles/639905/is-target-stock-still-worth-holding/2026-12-29",
+   "scope": "stock",
+   "topic": "買い候補"
+  },
+  {
+   "symbol": "APA",
+   "title": "Too Late To Buy ConocoPhillips After A 55% Year?",
+   "summary": "If you own ConocoPhillips, the oil and gas producer, you may wonder whether it is too late to buy more. Most owners treat that as a question about the stock. If you will retire soon and live on this money, the bigger question is what it costs you to be wrong. A stock can be a good one and still be wrong for money you need soon.",
+   "publisher": "Trefis",
+   "published_at": "2026-12-29T15:15:32+00:00",
+   "url": "https://www.trefis.com/stock/cop/articles/639907/too-late-to-buy-conocophillips-after-a-55-year/2026-12-29",
    "scope": "stock",
    "topic": "買い候補"
   },
   {
    "symbol": "CAH",
-   "title": "3 Medical Dental Supply Stocks to Bet on Amid a Prospering Industry",
-   "summary": "MCK, CAH and WST may benefit from Medical-Dental Supplies demand, though pricing and cost pressures remain.",
+   "title": "Cardinal Health Stock Climbs 36.6% YTD: What's Driving the Rally?",
+   "summary": "CAH's 36.6% YTD rally reflects specialty growth, durable customer ties and rising earnings guidance, while tariffs and settlement costs pose risks.",
    "publisher": "Zacks",
-   "published_at": "2026-12-28T13:17:00+00:00",
-   "url": "https://finance.yahoo.com/healthcare/articles/3-medical-dental-supply-stocks-131700848.html",
+   "published_at": "2026-12-29T15:15:00+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cardinal-health-stock-climbs-36-151500638.html",
+   "scope": "stock",
+   "topic": "保有中"
+  },
+  {
+   "symbol": "LULU",
+   "title": "LULU Stock On Track For Biggest Annual Dip In 18 Years – Lululemon Could Take Until 2029 To Restore Profitability, Piper Sandler Says",
+   "summary": "According to The Fly, Piper Sandler maintains a ‘neutral’ rating and $60 price target on Lululemon Stock.",
+   "publisher": "Stocktwits",
+   "published_at": "2026-12-29T14:35:12+00:00",
+   "url": "https://stocktwits.com/news-articles/markets/equity/lulu-stock-on-track-for-biggest-annual-dip-in-8-years-lululemon-could-take-until-2029-to-restore-profitability-piper-sandler-says/cNdwvZ0RaOH",
+   "scope": "stock",
+   "topic": "大幅高"
+  },
+  {
+   "symbol": "TER",
+   "title": "TER Rides on Strong AI Infrastructure Demand: Can It Beat ALAB & KLAC?",
+   "summary": "Teradyne derives more than 60% of its third-quarter revenue from AI, and two hyperscalers' spending timelines can shape its 2027 growth.",
+   "publisher": "Zacks",
+   "published_at": "2026-12-29T14:27:00+00:00",
+   "url": "https://finance.yahoo.com/technology/ai/articles/ter-rides-strong-ai-infrastructure-142700416.html",
+   "scope": "stock",
+   "topic": "大幅高"
+  },
+  {
+   "symbol": "SLV",
+   "title": "Silver Prices Today: What Investors Need to Know About Silver’s Latest Move",
+   "summary": "Silver has slid far from its December high, and a single question about interest rates has driven nearly every move. With Fed minutes due Wednesday, one number could decide whether this small bounce survives.",
+   "publisher": "24/7 Wall St.",
+   "published_at": "2026-12-29T14:20:44+00:00",
+   "url": "https://247wallst.com/investing/2026/12/29/silver-prices-today-what-investors-need-to-know-about-silvers-latest-move-5/",
+   "scope": "stock",
+   "topic": "52週安値圏"
+  },
+  {
+   "symbol": "USO",
+   "title": "Sector Update: Energy Stocks Gain Pre-Bell Tuesday",
+   "summary": "Energy stocks were gaining premarket Tuesday, with the State Street Energy Select Sector SPDR ETF (X",
+   "publisher": "MT Newswires",
+   "published_at": "2026-12-29T14:20:14+00:00",
+   "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-gain-pre-142014974.html",
+   "scope": "stock",
+   "topic": "保有中"
+  },
+  {
+   "symbol": "DG",
+   "title": "DG vs. TGT: Which Discount Retail Stock Has More Upside?",
+   "summary": "Dollar General and Target pursue distinct growth strategies amid retail challenges. How do their operating momentum, earnings prospects and valuations compare?",
+   "publisher": "Zacks",
+   "published_at": "2026-12-29T14:17:00+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dg-vs-tgt-discount-retail-141700876.html",
+   "scope": "stock",
+   "topic": "大幅高"
+  },
+  {
+   "symbol": "MRNA",
+   "title": "The biggest stock winners of 2026",
+   "summary": "Roundhill Investments chief investment strategist Drew Pettit joins Jake Conley and Brooke DiPalma on The 8:30 to discuss one of the biggest stock winners of 2026.",
+   "publisher": "Yahoo Finance Video",
+   "published_at": "2026-12-29T14:09:32+00:00",
+   "url": "https://finance.yahoo.com/video/the-biggest-stock-winners-of-2026-140932806.html",
+   "scope": "stock",
+   "topic": "保有中"
+  },
+  {
+   "symbol": "HPE",
+   "title": "Wall Street Analysts Believe Hewlett Packard Enterprise (HPE) Could Rally 27.26%: Here's is How to Trade",
+   "summary": "The mean of analysts' price targets for Hewlett Packard Enterprise (HPE) points to a 27.3% upside in the stock. While this highly sought-after metric has not proven reasonably effective, strong agreement among analysts in raising earnings estimates does indicate an upside in the stock.",
+   "publisher": "Zacks",
+   "published_at": "2026-12-29T13:55:02+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-believe-hewlett-135502541.html",
    "scope": "stock",
    "topic": "保有中"
   },
   {
    "symbol": "CAH",
-   "title": "CAH Renews CVS Deal Through 2032: A Boost to Long-Term Stability?",
-   "summary": "Cardinal Health's CVS deal renewal through 2032 strengthens revenue visibility, but how much earnings upside does it offer amid customer concentration risks?",
+   "title": "Are Medical Stocks Lagging  Biogen (BIIB) This Year?",
+   "summary": "Here is how Biogen Inc. (BIIB) and Cardinal Health (CAH) have performed compared to their sector so far this year.",
    "publisher": "Zacks",
-   "published_at": "2026-12-28T13:13:00+00:00",
-   "url": "https://finance.yahoo.com/healthcare/articles/cah-renews-cvs-deal-2032-131300007.html",
+   "published_at": "2026-12-29T13:40:02+00:00",
+   "url": "https://finance.yahoo.com/healthcare/articles/medical-stocks-lagging-biogen-biib-134002680.html",
    "scope": "stock",
    "topic": "保有中"
+  },
+  {
+   "symbol": "MPC",
+   "title": "Trump’s Energy Secretary Sees Gas “Well Below $3 a Gallon.” That’s a Squeeze on Exxon and Chevron",
+   "summary": "Key TakeawaysEnergy Secretary Chris Wright says the US will expand refining capacity and gasoline could fall “well below $3 a gallon” if there are fewer conflicts, and President Trump just signed a farm bill that makes E15 legal to sell all year. Both moves go after refiners’ gasoline profits, and ExxonMobil’s refining business earned more than its oil and gas business in the third quarter.",
+   "publisher": "TIKR",
+   "published_at": "2026-12-29T13:37:24+00:00",
+   "url": "https://www.tikr.com/blog/trumps-energy-secretary-sees-gas-well-below-3-a-gallon-thats-a-squeeze-on-exxon-and-chevron?ref=yahoofinance&tlnk=yf-261229-pw3m2whw",
+   "scope": "stock",
+   "topic": "保有中"
+  },
+  {
+   "symbol": "LRCX",
+   "title": "Is It Worth Investing in Lam Research (LRCX) Based on Wall Street's Bullish Views?",
+   "summary": "The average brokerage recommendation (ABR) for Lam Research (LRCX) is equivalent to a Buy. The overly optimistic recommendations of Wall Street analysts make the effectiveness of this highly sought-after metric questionable. So, is it worth buying the stock?",
+   "publisher": "Zacks",
+   "published_at": "2026-12-29T13:30:04+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/worth-investing-lam-research-lrcx-133004019.html",
+   "scope": "stock",
+   "topic": "大幅高"
+  },
+  {
+   "symbol": "TER",
+   "title": "Can FormFactor Sustain Its Gross Margin Improvement Momentum?",
+   "summary": "FORM's gross margin hits 56.5%, aided by one-time gains. Can higher yields and lower manufacturing costs keep margins improving?",
+   "publisher": "Zacks",
+   "published_at": "2026-12-29T13:27:00+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/formfactor-sustain-gross-margin-improvement-132700084.html",
+   "scope": "stock",
+   "topic": "大幅高"
   }
  ],
  "world_news": [
   {
-   "symbol": "SPY",
-   "title": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage —  BE, NVDA, ASML, AAPL, IONQ In Focus",
-   "summary": "President Donald Trump on Monday directed targeted military strikes against Cuba",
-   "publisher": "Stocktwits",
-   "published_at": "2026-12-29T00:19:50+00:00",
-   "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-slip-as-geopolitics-take-centerstage-be-nvda-asml-aapl-ionq-in-focus/cNdwBrIRaaS",
-   "topic": "米国株全体",
-   "scope": "macro"
-  },
-  {
-   "symbol": "QQQ",
-   "title": "The Big Short Investor Steve Eisman Warns You Can Be Right About AI and Still Lose a Lot of Money",
-   "summary": "The internet really did change the world, and plenty of investors still got crushed. Steve Eisman sees the same trap in AI, and it may already be hiding inside the index funds sitting in your retirement accounts.",
-   "publisher": "24/7 Wall St.",
-   "published_at": "2026-12-29T00:07:17+00:00",
-   "url": "https://247wallst.com/investing/2026/12/28/the-big-short-investor-steve-eisman-warns-you-can-be-right-about-ai-and-still-lose-a-lot-of-money/",
-   "topic": "ハイテク",
-   "scope": "macro"
-  },
-  {
    "symbol": "GLD",
-   "title": "At 61, He Put $80,000 Into Wheaton Precious Metals, a Company That Buys Gold From Other People’s Mines. Now 70, He Has About $510,100 and a Dividend Twice as Big",
-   "summary": "At 61, a retiree put $80,000 into Wheaton Precious Metals and took every dividend in cash. Now 70, his shares are worth about $510,100 and his yearly dividends have more than doubled.",
+   "title": "His Father Paid About $8,411 for 15 Gold Coins in 2006 and Hid Them in a Hollowed-Out Book. His 67-Year-Old Son Found Them Worth $54,551, and One Coin Covers a Year of Medicare Part B",
+   "summary": "A 67-year-old found 15 American Buffalo gold coins in his late father's hollowed-out book. Selling one would cover his standard Medicare Part B premiums and deductible for all of 2027.",
    "publisher": "24/7 Wall St.",
-   "published_at": "2026-12-28T23:46:00+00:00",
-   "url": "https://247wallst.com/personal-finance/2026/12/28/at-61-he-put-80000-into-wheaton-precious-metals-a-company-that-buys-gold-from-other-peoples-mines-now-70-he-has-about-510100-and-a-dividend-twice-as-big/",
+   "published_at": "2026-12-29T23:41:00+00:00",
+   "url": "https://247wallst.com/personal-finance/2026/12/29/his-father-paid-about-8411-for-15-gold-coins-in-2006-and-hid-them-in-a-hollowed-out-book-his-67-year-old-son-found-them-worth-54551-and-one-coin-covers-a-year-of-medicare-part-b/",
    "topic": "金・実物資産",
    "scope": "macro"
   },
   {
    "symbol": "SPY",
-   "title": "Home Depot or Lowe’s? $1,000 in the Smaller Rival Came Out More Than $300 Ahead Over the Past Decade",
-   "summary": "A decade ago, one home improvement giant looked like the clear leader while the other scrambled to keep pace. A CEO overhaul, aggressive buybacks, and a housing slump rewrote that story, and the scoreboard may surprise you.",
-   "publisher": "24/7 Wall St.",
-   "published_at": "2026-12-28T21:55:07+00:00",
-   "url": "https://247wallst.com/investing/2026/12/28/home-depot-or-lowes-1000-in-the-smaller-rival-came-out-more-than-300-ahead-over-the-past-decade/",
+   "title": "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini —  NVDA, GOOG, SBUX, SPCX, COIN In Focus",
+   "summary": "The S&P 500 and Nasdaq 100 dropped for the second straight session amid thin year-end trading volumes.",
+   "publisher": "Stocktwits",
+   "published_at": "2026-12-29T22:53:25+00:00",
+   "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-most-in-a-week-after-cyberattack-targets-google-s-gemini-nvda-goog-sbux-spcx-coin-in-focus/cNdDIwbRafX",
    "topic": "米国株全体",
    "scope": "macro"
   },
   {
-   "symbol": "^GSPC",
-   "title": "The bull market looks strong, but an earnings shock could send stocks tumbling",
-   "summary": "Be very mindful of the risks now facing markets.",
-   "publisher": "Yahoo Finance",
-   "published_at": "2026-12-28T21:28:00+00:00",
-   "url": "https://finance.yahoo.com/markets/article/the-bull-market-looks-strong-but-an-earnings-shock-could-send-stocks-tumbling-212800122.html",
+   "symbol": "GLD",
+   "title": "Wall Street's Gold Comeback Bet Hinges on One Big Risk",
+   "summary": "Gold's recovery could hinge on an unexpected AI development.",
+   "publisher": "GuruFocus.com",
+   "published_at": "2026-12-29T21:42:51+00:00",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/wall-streets-gold-comeback-bet-214251430.html",
+   "topic": "金・実物資産",
+   "scope": "macro"
+  },
+  {
+   "symbol": "SPY",
+   "title": "The S&P 500 Curse? 2026’s New Members Are Down 6% on Average",
+   "summary": "Axiom is about to join the S&P 500, and the index keeps adding stocks right after their biggest runs. Does that timing quietly cost SPY owners, or is the real damage happening somewhere investors rarely look?",
+   "publisher": "24/7 Wall St.",
+   "published_at": "2026-12-29T21:32:32+00:00",
+   "url": "https://247wallst.com/investing/2026/12/29/the-sp-500-curse-2026s-new-members-are-down-6-on-average/",
    "topic": "米国株全体",
+   "scope": "macro"
+  },
+  {
+   "symbol": "XLE",
+   "title": "Sector Update: Energy Stocks Gain Late Afternoon",
+   "summary": "Energy stocks were higher late Tuesday afternoon, with the NYSE Energy Sector Index rising 1.1% and",
+   "publisher": "MT Newswires",
+   "published_at": "2026-12-29T21:01:30+00:00",
+   "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-gain-afternoon-210130758.html",
+   "topic": "エネルギー",
+   "scope": "macro"
+  },
+  {
+   "symbol": "XLF",
+   "title": "Sector Update: Financial Stocks Lower Late Afternoon",
+   "summary": "Financial stocks were softer in late Tuesday afternoon trading, with the NYSE Financial Index decrea",
+   "publisher": "MT Newswires",
+   "published_at": "2026-12-29T21:00:56+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-lower-afternoon-210056793.html",
+   "topic": "金融",
    "scope": "macro"
   },
   {
    "symbol": "XLK",
    "title": "Sector Update: Tech Stocks Fall Late Afternoon",
-   "summary": "Tech stocks declined late Monday afternoon, with the State Street Technology Select Sector SPDR ETF",
+   "summary": "Tech stocks were lower late Tuesday afternoon, with the State Street Technology Select Sector SPDR E",
    "publisher": "MT Newswires",
-   "published_at": "2026-12-28T20:58:20+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-afternoon-205820779.html",
+   "published_at": "2026-12-29T20:56:53+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-afternoon-205653723.html",
    "topic": "テクノロジー",
    "scope": "macro"
   },
   {
-   "symbol": "XLF",
-   "title": "Sector Update: Financial Stocks Edge Lower Late Afternoon",
-   "summary": "Financial stocks edged lower in late Monday afternoon trading, with the NYSE Financial Index and the",
-   "publisher": "MT Newswires",
-   "published_at": "2026-12-28T20:57:37+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-edge-lower-205737325.html",
-   "topic": "金融",
-   "scope": "macro"
-  },
-  {
    "symbol": "XLE",
-   "title": "Sector Update: Energy Stocks Rise Late Afternoon",
-   "summary": "Energy stocks rose late Monday afternoon, with the NYSE Energy Sector Index up 0.4% and the State St",
+   "title": "Sector Update: Energy",
+   "summary": "Energy stocks were higher late Tuesday afternoon, with the NYSE Energy Sector Index rising 1.1% and",
    "publisher": "MT Newswires",
-   "published_at": "2026-12-28T20:53:10+00:00",
-   "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-afternoon-205310631.html",
+   "published_at": "2026-12-29T20:43:09+00:00",
+   "url": "https://finance.yahoo.com/energy/articles/sector-energy-204309534.html",
    "topic": "エネルギー",
    "scope": "macro"
   },
   {
-   "symbol": "QQQ",
-   "title": "Moving $500,000 From an S&P 500 Fund Into JEPQ at the End of 2022 Would Have Paid About $282,000 in Checks. The Cost So Far Is About $36,000",
-   "summary": "A retiree swapped his S&P 500 fund for a high-yield covered-call ETF and has banked a small fortune in monthly checks. Four years later, the real scorecard tells a different story, and the tax bill could make it worse.",
+   "symbol": "SPY",
+   "title": "How Long Can a Comeback Take? $1,000 in Harley-Davidson From 2006 Is Still Worth Less Than $800 After a More Than 50% Rally This Year",
+   "summary": "Harley-Davidson survived a credit crunch, tariff fights and a bankrupt electric spinoff, and its new CEO has the stock roaring. Yet two decades of patient holders still sit underwater while the S&P 500 soared. Can the next chapter finally close the gap?",
    "publisher": "24/7 Wall St.",
-   "published_at": "2026-12-28T20:06:22+00:00",
-   "url": "https://247wallst.com/personal-finance/2026/12/28/moving-500000-from-an-sp-500-fund-into-jepq-at-the-end-of-2022-would-have-paid-about-282000-in-checks-the-cost-so-far-is-about-36000/",
-   "topic": "ハイテク",
+   "published_at": "2026-12-29T19:28:18+00:00",
+   "url": "https://247wallst.com/investing/2026/12/29/how-long-can-a-comeback-take-1000-in-harley-davidson-from-2006-is-still-worth-less-than-800-after-a-more-than-50-rally-this-year/",
+   "topic": "米国株全体",
    "scope": "macro"
   },
   {
-   "symbol": "XLE",
-   "title": "Sector Update: Energy Stocks Rise Monday Afternoon",
-   "summary": "Energy stocks rose Monday afternoon with the NYSE Energy Sector Index and the State Street Energy Se",
-   "publisher": "MT Newswires",
-   "published_at": "2026-12-28T18:59:11+00:00",
-   "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-monday-185911865.html",
-   "topic": "エネルギー",
-   "scope": "macro"
+   "symbol": "",
+   "topic": "FRB発表",
+   "scope": "world",
+   "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+   "summary": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+   "publisher": "FRB発表",
+   "published_at": "2026-12-29T19:00:00+00:00",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm"
   },
   {
    "symbol": "XLF",
-   "title": "Sector Update: Financial Stocks Edge Lower Monday Afternoon",
-   "summary": "Financial stocks eased in Monday afternoon trading with the NYSE Financial Index and the State Stree",
+   "title": "Sector Update: Financial Stocks Softer Tuesday Afternoon",
+   "summary": "Financial stocks eased in Tuesday afternoon trading, with the NYSE Financial Index decreasing 0.3% a",
    "publisher": "MT Newswires",
-   "published_at": "2026-12-28T18:51:59+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-edge-lower-185159109.html",
+   "published_at": "2026-12-29T18:58:22+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-softer-tuesday-185822400.html",
    "topic": "金融",
    "scope": "macro"
   },
   {
-   "symbol": "^VIX",
-   "title": "AI narratives for 2027, 10-year yields and gold ignoring Cuba strikes",
-   "summary": "StockBrokers.com Director of Investor Research Jessica Inskip,  Futurum Chief Market Strategist Shay Boloor, WOLF Financial CEO  Gav Blaxberg, join Yahoo Finance's Jake Conley to explain why Wall Street is largely shrugging off the US strikes in Cuba as a ' nothingburger,' pointing to muted moves in the Dow (DOW), falling 10-year Treasury yields, and a surprising dip in gold (GOLD) despite a 9% jump in the VIX (^VIX). \n\nPlus, which AI companies will matter in 2027, and why Anthropic (ANT) and OpenAI (OPAI.PVT) may not make the list. ",
-   "publisher": "Yahoo Finance Video",
-   "published_at": "2026-12-28T18:38:25+00:00",
-   "url": "https://finance.yahoo.com/video/ai-narratives-for-2027-10-year-yields-and-gold-ignoring-cuba-strikes-183825210.html",
-   "topic": "リスク認識",
+   "symbol": "XLE",
+   "title": "Sector Update: Energy Stocks Rise Tuesday Afternoon",
+   "summary": "Energy stocks were higher Tuesday afternoon, with the NYSE Energy Sector Index rising 1.1% and the S",
+   "publisher": "MT Newswires",
+   "published_at": "2026-12-29T18:51:43+00:00",
+   "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-tuesday-185143561.html",
+   "topic": "エネルギー",
    "scope": "macro"
   },
   {
    "symbol": "XLK",
-   "title": "Sector Update: Tech Stocks Fall Monday Afternoon",
-   "summary": "Tech stocks declined Monday afternoon, with the State Street Technology Select Sector SPDR ETF (XLK)",
+   "title": "Sector Update: Tech Stocks Fall Tuesday Afternoon",
+   "summary": "Tech stocks were lower Tuesday afternoon, with the State Street Technology Select Sector SPDR ETF (X",
    "publisher": "MT Newswires",
-   "published_at": "2026-12-28T18:35:42+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-monday-183542777.html",
+   "published_at": "2026-12-29T18:39:24+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-tuesday-183924949.html",
    "topic": "テクノロジー",
+   "scope": "macro"
+  },
+  {
+   "symbol": "QQQ",
+   "title": "Exchange-Traded Funds Lower as US Equities Fall After Midday",
+   "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV fell. Actively traded I",
+   "publisher": "MT Newswires",
+   "published_at": "2026-12-29T18:08:40+00:00",
+   "url": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-lower-us-180840526.html",
+   "topic": "ハイテク",
+   "scope": "macro"
+  },
+  {
+   "symbol": "^GSPC",
+   "title": "Buying the dip could be a dangerous stock market habit in 2027",
+   "summary": "To buy the dip next year or not. That is the big question.",
+   "publisher": "Yahoo Finance",
+   "published_at": "2026-12-29T16:56:14+00:00",
+   "url": "https://finance.yahoo.com/markets/article/buying-the-dip-could-be-a-dangerous-stock-market-habit-in-2027-165614039.html",
+   "topic": "米国株全体",
+   "scope": "macro"
+  },
+  {
+   "symbol": "^GSPC",
+   "title": "Investors who panicked in November may be kicking themselves in 2027",
+   "summary": "You may enter the new investing year with a little regret.",
+   "publisher": "Yahoo Finance",
+   "published_at": "2026-12-29T15:43:41+00:00",
+   "url": "https://finance.yahoo.com/markets/article/investors-who-panicked-in-november-may-be-kicking-themselves-in-2027-154341241.html",
+   "topic": "米国株全体",
+   "scope": "macro"
+  },
+  {
+   "symbol": "^GSPC",
+   "title": "S&P 500 breaks below its 50-Day moving average: Is it time to buy?",
+   "summary": "The S&amp;P 500 (^GSPC) has fallen below its 50-day moving average, but history suggests the technical breakdown could present a buying opportunity.\n\nYahoo Finance Executive Editor Brian Sozzi examines research from Carson Group's Ryan Detrick showing that the S&amp;P 500 was higher the following year in all eight historical instances identified in the study.",
+   "publisher": "Yahoo Finance Video",
+   "published_at": "2026-12-29T15:13:43+00:00",
+   "url": "https://finance.yahoo.com/video/sp-500-breaks-below-its-50-day-moving-average-is-it-time-to-buy-151343532.html",
+   "topic": "米国株全体",
+   "scope": "macro"
+  },
+  {
+   "symbol": "QQQ",
+   "title": "Cathie Wood’s Forgotten Fund Is Crushing the Nasdaq",
+   "summary": "While Cathie Wood's flagship fund sputters, a smaller genomics sibling has quietly outrun the market on the back of a few tiny AI-driven stocks. Its past, its valuation, and its biggest winners now tell a more complicated story.",
+   "publisher": "24/7 Wall St.",
+   "published_at": "2026-12-29T14:33:37+00:00",
+   "url": "https://247wallst.com/investing/2026/12/29/cathie-woods-forgotten-fund-is-crushing-the-nasdaq/",
+   "topic": "ハイテク",
+   "scope": "macro"
+  },
+  {
+   "symbol": "^VIX",
+   "title": "VIX Today: What Wall Street’s Fear Gauge Is Telling Investors Before the Opening Bell",
+   "summary": "Fear drained out of Wall Street in just two weeks, and a holiday-thinned market now faces an afternoon Fed release that could test whether the calm is real. Options traders are watching one threshold closely.",
+   "publisher": "24/7 Wall St.",
+   "published_at": "2026-12-29T14:25:09+00:00",
+   "url": "https://247wallst.com/investing/2026/12/29/vix-today-what-wall-streets-fear-gauge-is-telling-investors-before-the-opening-bell/",
+   "topic": "リスク認識",
+   "scope": "macro"
+  },
+  {
+   "symbol": "USO",
+   "title": "Sector Update: Energy Stocks Gain Pre-Bell Tuesday",
+   "summary": "Energy stocks were gaining premarket Tuesday, with the State Street Energy Select Sector SPDR ETF (X",
+   "publisher": "MT Newswires",
+   "published_at": "2026-12-29T14:20:14+00:00",
+   "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-gain-pre-142014974.html",
+   "topic": "原油・エネルギー",
+   "scope": "macro"
+  },
+  {
+   "symbol": "USO",
+   "title": "Oil Is Up, But Transocean's Revenue Barely Moved",
+   "summary": "When oil prices jump, most people assume an offshore driller like Transocean cashes in. Oil has certainly jumped, with Brent crude, the global benchmark, averaging about 40% more in 2026 than in 2025. Yet Transocean's revenue rose only about 2% in the first nine months of 2026. A driller is paid day rates fixed in contracts signed long before the oil move. So we think an oil jump reaches its revenue slowly and late, and buying the stock on oil news is a bet placed well ahead of the cash.",
+   "publisher": "Trefis",
+   "published_at": "2026-12-29T12:40:43+00:00",
+   "url": "https://www.trefis.com/stock/rig/articles/639765/oil-is-up-but-transocean-s-revenue-barely-moved/2026-12-29",
+   "topic": "原油・エネルギー",
+   "scope": "macro"
+  },
+  {
+   "symbol": "^VIX",
+   "title": "Stock Market News for Dec 29, 2026",
+   "summary": "Wall Street ended lower on Monday as rising geopolitical tensions weighed on market sentiment.",
+   "publisher": "Zacks",
+   "published_at": "2026-12-29T09:28:00+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-29-092800861.html",
+   "topic": "リスク認識",
+   "scope": "macro"
+  },
+  {
+   "symbol": "GLD",
+   "title": "A 63-Year-Old Cleaning Out Her Late Father’s Garage Found 35 Gold Coins in His Toolbox. He Paid About $11,197 in 2003, They’re Worth $127,286, and the Gain From His Lifetime Will Never Be Taxed",
+   "summary": "A 63-year-old found 35 American Gold Eagles in her late father's toolbox. He bought them in April 2003 for about $11,197. As of the Dec. 24, 2026 close, they were worth about $127,286.",
+   "publisher": "24/7 Wall St.",
+   "published_at": "2026-12-29T04:21:00+00:00",
+   "url": "https://247wallst.com/personal-finance/2026/12/28/a-63-year-old-cleaning-out-her-late-fathers-garage-found-35-gold-coins-in-his-toolbox-he-paid-about-11197-in-2003-theyre-worth-127286-and-the-gain-from-his-lifetime-will-never-be-taxed/",
+   "topic": "金・実物資産",
    "scope": "macro"
   },
   {
@@ -2458,46 +2560,6 @@
    "scope": "macro"
   },
   {
-   "symbol": "XLE",
-   "title": "Exchange-Traded Funds Lower as US Equities Drop After Midday",
-   "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV fell. Actively traded I",
-   "publisher": "MT Newswires",
-   "published_at": "2026-12-28T18:10:17+00:00",
-   "url": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-lower-us-181017020.html",
-   "topic": "エネルギー",
-   "scope": "macro"
-  },
-  {
-   "symbol": "^VIX",
-   "title": "Why 10-year yields and gold are ignoring the Cuba strikes",
-   "summary": "Jessica Inskip, StockBrokers.com Director of Investor Research, Shay Boloor, Futurum Chief Market Strategist, Gav Blaxberg, WOLF Financial CEO, join Yahoo Finance's Jake Conley to explain why Wall Street is largely shrugging off the U.S. strikes in Cuba as a ' nothingburger,' pointing to muted moves in the Dow (DOW), falling 10-year Treasury yields (^TNX), and a surprising dip in gold (GC=F) despite a 9% jump in the VIX (^VIX). Instead, investors remain focused on the AI trade and U.S.-China chip export controls as the primary drivers behind the Nasdaq's (^IXIC) pullback and spikes in rare ear",
-   "publisher": "Yahoo Finance Video",
-   "published_at": "2026-12-28T18:01:41+00:00",
-   "url": "https://finance.yahoo.com/video/why-10-year-yields-and-gold-are-ignoring-the-cuba-strikes-180141185.html",
-   "topic": "リスク認識",
-   "scope": "macro"
-  },
-  {
-   "symbol": "SPY",
-   "title": "What Does The Cuba Strike Mean For Stocks In 7 Days? In 5 Years?",
-   "summary": "The U.S. bombed a shipyard in the Port of Havana on Monday. You probably want to know what stocks will do this week. There is a better question. What will your savings look like in five years.",
-   "publisher": "Trefis",
-   "published_at": "2026-12-28T18:00:05+00:00",
-   "url": "https://www.trefis.com/stock/spy/articles/639233/what-does-the-cuba-strike-mean-for-stocks-in-7-days-in-5-years/2026-12-28",
-   "topic": "米国株全体",
-   "scope": "macro"
-  },
-  {
-   "symbol": "GLD",
-   "title": "Gold, Silver Or Copper For $100,000 In 2027?",
-   "summary": "Silver has lost almost two-thirds of its price since its January 2026 high. If you like a bargain, you may be asking which metal bounces first in 2027: silver, gold or copper.",
-   "publisher": "Trefis",
-   "published_at": "2026-12-28T16:20:06+00:00",
-   "url": "https://www.trefis.com/stock/gld/articles/638359/gold-silver-or-copper-for-100-000-in-2027/2026-12-28",
-   "topic": "金・実物資産",
-   "scope": "macro"
-  },
-  {
    "symbol": "TLT",
    "title": "Long-Term Treasuries Yield Nearly Twice as Much as Utility Stocks but There’s a Trade-Off",
    "summary": "A bigger yield looks like an easy win until you check which payment can be cut, which one never rises, and what your state does with each check. For retirees weighing bonds against utilities, the winner may depend on where you live.",
@@ -2506,54 +2568,359 @@
    "url": "https://247wallst.com/investing/2026/12/28/long-term-treasuries-yield-nearly-twice-as-much-as-utility-stocks-but-theres-a-trade-off/",
    "topic": "米国債・金利",
    "scope": "macro"
-  },
-  {
-   "symbol": "^GSPC",
-   "title": "How Moderna stock soared 750% to become the S&P 500's top performer",
-   "summary": "The S&P 500's best performer so far in 2026 isn't an AI play; it's a long-neglected biotech stock that has roared on the back of progress in cancer vaccines.",
-   "publisher": "Yahoo Finance",
-   "published_at": "2026-12-28T14:27:15+00:00",
-   "url": "https://finance.yahoo.com/markets/stocks/article/how-moderna-stock-soared-750-to-become-the-sp-500s-top-performer-142715824.html",
-   "topic": "米国株全体",
-   "scope": "macro"
-  },
-  {
-   "symbol": "USO",
-   "title": "Sector Update: Energy Stocks Mostly Higher Pre-Bell Monday",
-   "summary": "Energy stocks were mostly higher premarket Monday, with the State Street Energy Select Sector SPDR E",
-   "publisher": "MT Newswires",
-   "published_at": "2026-12-28T14:19:21+00:00",
-   "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-mostly-higher-141921904.html",
-   "topic": "原油・エネルギー",
-   "scope": "macro"
-  },
-  {
-   "symbol": "^GSPC",
-   "title": "The stock market's January trend could pay off big for investors in 2027",
-   "summary": "January is usually an interesting month for stocks.",
-   "publisher": "Yahoo Finance",
-   "published_at": "2026-12-28T13:18:16+00:00",
-   "url": "https://finance.yahoo.com/markets/article/the-stock-markets-january-trend-could-pay-off-big-for-investors-in-2027-131816986.html",
-   "topic": "米国株全体",
-   "scope": "macro"
-  },
-  {
-   "symbol": "GLD",
-   "title": "For 11 Years, a Nurse Spent Her Overtime on One Gold Coin a Month. Now 68, She Has 132 Coins in Her Home Safe That Cost About $182,700 and Are Worth About $482,800",
-   "summary": "A retired nurse bought one 1-ounce gold coin every month from 2010 to 2020 with her overtime. The 132 coins cost about $182,700 and were worth about $482,800 as of the Dec. 18 close.",
-   "publisher": "24/7 Wall St.",
-   "published_at": "2026-12-28T04:18:00+00:00",
-   "url": "https://247wallst.com/personal-finance/2026/12/27/for-11-years-a-nurse-spent-her-overtime-on-one-gold-coin-a-month-now-68-she-has-132-coins-in-her-home-safe-that-cost-about-182700-and-are-worth-about-482800/",
-   "topic": "金・実物資産",
-   "scope": "macro"
   }
  ],
  "filings": [],
  "edgar_fulltext": [],
  "corporate_events": {
-  "earnings": [],
-  "ex_dividends": [],
-  "alerts": []
+  "earnings": [
+   {
+    "symbol": "TXN",
+    "date": "2027-01-26",
+    "days_until": 27
+   },
+   {
+    "symbol": "LRCX",
+    "date": "2027-01-27",
+    "days_until": 28
+   },
+   {
+    "symbol": "TER",
+    "date": "2027-01-27",
+    "days_until": 28
+   },
+   {
+    "symbol": "VLO",
+    "date": "2027-01-28",
+    "days_until": 29
+   },
+   {
+    "symbol": "RVTY",
+    "date": "2027-02-01",
+    "days_until": 33
+   },
+   {
+    "symbol": "DIS",
+    "date": "2027-02-01",
+    "days_until": 33
+   },
+   {
+    "symbol": "MPC",
+    "date": "2027-02-02",
+    "days_until": 34
+   },
+   {
+    "symbol": "AMD",
+    "date": "2027-02-02",
+    "days_until": 34
+   },
+   {
+    "symbol": "PSX",
+    "date": "2027-02-02",
+    "days_until": 34
+   },
+   {
+    "symbol": "CAH",
+    "date": "2027-02-04",
+    "days_until": 36
+   },
+   {
+    "symbol": "FTNT",
+    "date": "2027-02-04",
+    "days_until": 36
+   },
+   {
+    "symbol": "HSY",
+    "date": "2027-02-04",
+    "days_until": 36
+   },
+   {
+    "symbol": "CNC",
+    "date": "2027-02-09",
+    "days_until": 41
+   },
+   {
+    "symbol": "DGX",
+    "date": "2027-02-09",
+    "days_until": 41
+   },
+   {
+    "symbol": "HUM",
+    "date": "2027-02-10",
+    "days_until": 42
+   },
+   {
+    "symbol": "HOOD",
+    "date": "2027-02-10",
+    "days_until": 42
+   },
+   {
+    "symbol": "COIN",
+    "date": "2027-02-11",
+    "days_until": 43
+   },
+   {
+    "symbol": "MRNA",
+    "date": "2027-02-12",
+    "days_until": 44
+   },
+   {
+    "symbol": "PANW",
+    "date": "2027-02-16",
+    "days_until": 48
+   },
+   {
+    "symbol": "EXE",
+    "date": "2027-02-16",
+    "days_until": 48
+   },
+   {
+    "symbol": "CRL",
+    "date": "2027-02-17",
+    "days_until": 49
+   },
+   {
+    "symbol": "TRGP",
+    "date": "2027-02-18",
+    "days_until": 50
+   },
+   {
+    "symbol": "EQT",
+    "date": "2027-02-23",
+    "days_until": 55
+   },
+   {
+    "symbol": "APA",
+    "date": "2027-02-24",
+    "days_until": 56
+   },
+   {
+    "symbol": "TKO",
+    "date": "2027-02-24",
+    "days_until": 56
+   },
+   {
+    "symbol": "VTRS",
+    "date": "2027-02-25",
+    "days_until": 57
+   }
+  ],
+  "ex_dividends": [
+   {
+    "symbol": "CAH",
+    "date": "2027-01-04",
+    "days_until": 5,
+    "amount": null
+   },
+   {
+    "symbol": "DG",
+    "date": "2027-01-05",
+    "days_until": 6,
+    "amount": null
+   },
+   {
+    "symbol": "DGX",
+    "date": "2027-01-12",
+    "days_until": 13,
+    "amount": null
+   },
+   {
+    "symbol": "APA",
+    "date": "2027-01-22",
+    "days_until": 23,
+    "amount": null
+   },
+   {
+    "symbol": "RVTY",
+    "date": "2027-01-22",
+    "days_until": 23,
+    "amount": null
+   }
+  ],
+  "alerts": [
+   {
+    "symbol": "CAH",
+    "date": "2027-02-04",
+    "days_until": 36,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "MRNA",
+    "date": "2027-02-12",
+    "days_until": 44,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "MPC",
+    "date": "2027-02-02",
+    "days_until": 34,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "AMD",
+    "date": "2027-02-02",
+    "days_until": 34,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "VLO",
+    "date": "2027-01-28",
+    "days_until": 29,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "PSX",
+    "date": "2027-02-02",
+    "days_until": 34,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "APA",
+    "date": "2027-02-24",
+    "days_until": 56,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "PANW",
+    "date": "2027-02-16",
+    "days_until": 48,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "VTRS",
+    "date": "2027-02-25",
+    "days_until": 57,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "FTNT",
+    "date": "2027-02-04",
+    "days_until": 36,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "CRL",
+    "date": "2027-02-17",
+    "days_until": 49,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "CNC",
+    "date": "2027-02-09",
+    "days_until": 41,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "HUM",
+    "date": "2027-02-10",
+    "days_until": 42,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "TRGP",
+    "date": "2027-02-18",
+    "days_until": 50,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "RVTY",
+    "date": "2027-02-01",
+    "days_until": 33,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "TXN",
+    "date": "2027-01-26",
+    "days_until": 27,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "DGX",
+    "date": "2027-02-09",
+    "days_until": 41,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "LRCX",
+    "date": "2027-01-27",
+    "days_until": 28,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "TER",
+    "date": "2027-01-27",
+    "days_until": 28,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "HSY",
+    "date": "2027-02-04",
+    "days_until": 36,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "EXE",
+    "date": "2027-02-16",
+    "days_until": 48,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "HOOD",
+    "date": "2027-02-10",
+    "days_until": 42,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "EQT",
+    "date": "2027-02-23",
+    "days_until": 55,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "COIN",
+    "date": "2027-02-11",
+    "days_until": 43,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "TKO",
+    "date": "2027-02-24",
+    "days_until": 56,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   },
+   {
+    "symbol": "DIS",
+    "date": "2027-02-01",
+    "days_until": 33,
+    "risk": "決算跨ぎ",
+    "note": "保有期間(60日)の中に決算がある"
+   }
+  ]
  },
  "correlation": {
   "pairs": [
@@ -2579,17 +2946,21 @@
  },
  "concentration": {
   "held_by_sector": {
-   "Health Care": 1,
-   "ETF": 1
-  },
-  "held_plus_candidates_by_sector": {
    "Health Care": 2,
-   "ETF": 2,
-   "Energy": 4,
+   "ETF": 1,
+   "Energy": 3,
    "Information Technology": 2
   },
+  "held_plus_candidates_by_sector": {
+   "Health Care": 3,
+   "ETF": 2,
+   "Energy": 7,
+   "Information Technology": 4
+  },
   "warnings": [
-   "Energy に 4 銘柄が集中"
+   "Health Care に 3 銘柄が集中",
+   "Energy に 7 銘柄が集中",
+   "Information Technology に 4 銘柄が集中"
   ]
  },
  "paper": {
@@ -2719,12 +3090,8 @@
   "losing_streak": 10,
   "skipped": false,
   "log": [
-   "新規 MRNA 242.44 × 0.9420株 ($228)",
-   "新規 MPC 367.91 × 0.6207株 ($228)",
-   "新規 AMD 473.58 × 0.4822株 ($228)",
-   "新規 VLO 368.29 × 0.6201株 ($228)",
-   "新規 HPE 49.69 × 4.5962株 ($228)",
-   "新規 PSX 254.53 × 0.6271株 ($160)"
+   "2026-12-28 はすでに処理済みのため、何もしません",
+   "相場フィルタが不通過のため、新規建ては見送ります"
   ]
  },
  "positions": [
@@ -3659,6 +4026,10 @@
    ],
    [
     "2026-12-29",
+    1822.76
+   ],
+   [
+    "2026-12-30",
     1822.76
    ]
   ],
