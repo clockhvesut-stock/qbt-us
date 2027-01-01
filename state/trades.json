@@ -374,5 +374,19 @@
   "bars_held": 58,
   "exit_reason": "手仕舞いシグナル",
   "book": "rule"
+ },
+ {
+  "symbol": "AMD",
+  "entry_date": "2026-12-28",
+  "exit_date": "2026-12-30",
+  "entry_price": 473.5786,
+  "exit_price": 479.3462,
+  "shares": 0.4822,
+  "dividends": 0.0,
+  "pnl": 2.78,
+  "pnl_pct": 0.0122,
+  "bars_held": 2,
+  "exit_reason": "手仕舞いシグナル",
+  "book": "rule"
  }
 ]
